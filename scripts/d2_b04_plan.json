@@ -1,0 +1,497 @@
+[
+  {
+    "key": "hn633-1001193-bd11001e85",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Khi cơ sở dữ liệu chưa trả về giấy chứng sinh, có những dạng tệp nào cho dòng giấy chứng sinh trong hồ sơ khai sinh? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Với dòng giấy chứng sinh, phương án cho chọn văn bản điện tử hoặc bản sao điện tử có chứng thực nếu chưa lấy được thông tin qua kết nối.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.001193, tr. PDF 10",
+        "page": 10,
+        "anchor": "Giấy chứng sinh; trường hợp không có Giấy chứng sinh thì nộp văn bản của người làm chứng xác nhận về việc sinh; nếu không có người làm chứng thì phải có giấy cam đoan về việc sinh. x Thông tin đư ợc lấy từ các cơ sở dữ liệu được kết nối - Cá nhân không ph ải nộp tài liệu này khi cơ sở dữ liệu đã được kết nối - CSDL hộ tịch điện tử - Cơ sở dữ liệu y tế - Cơ sở dữ liệu bảo hiểm xã hội - Kho dữ liệu điện tử của cá nhân trên H ệ thống Trường h ợp th ông tin chưa l ấy đư ợc t ừ cơ s ở dữ liệu được k ết n ối thì lựa chọn 1 trong 02 hình thức sau: - Văn bản điện tử1 - Bản sao đi ện t ử có chứng thực2"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1001193-028d74a298",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Tôi có một văn bản điện tử dùng cho hồ sơ khai sinh. Điều kiện nào liên quan đến tính toàn vẹn và khả năng đọc lại để văn bản có giá trị như bản chính? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Thông tin phải được bảo đảm toàn vẹn từ khi khởi tạo và có thể truy cập, sử dụng dưới dạng hoàn chỉnh để tham chiếu.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.001193, tr. PDF 10",
+        "page": 10,
+        "anchor": "Theo quy định tại Điều 10, Điều 13 Luật Giao dịch điện tử năm 2023 và Điều 4 Nghị định số 137/2024/NĐ-CP, văn bản điện tử được sử dụng và có giá trị pháp lý như bản gốc (bản chính) khi thông tin được bảo đảm tính toàn vẹn kể từ khi khởi tạo và có thể truy cập, sử dụng được dưới dạng hoàn chỉnh để tham chiếu"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1001193-7909c48abe",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Muốn tái sử dụng kết quả thủ tục đã được cấp dưới dạng điện tử trong hồ sơ khai sinh, tôi cần kiểm tra những dấu hiệu nào của kết quả đó? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Kết quả phải được cơ quan có thẩm quyền ký số, ban hành hợp lệ và lưu trên hệ thống giải quyết thủ tục hoặc trong kho dữ liệu điện tử cá nhân, tổ chức.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.001193, tr. PDF 10",
+        "page": 10,
+        "anchor": "Đối với kết quả giải quyết TTHC, văn bản điện tử phải được cơ quan có thẩm quyền ký số, ban hành hợp lệ và lưu trữ trên Hệ thống thông tin giải quyết TTHC hoặc Kho quản lý dữ liệu điện tử của cá nhân, tổ chức để phục vụ việc tái sử dụng"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1001193-f2ce3d2053",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Tôi chỉ có ảnh chụp giấy đang cầm. Với thành phần hồ sơ khai sinh ghi rõ được nộp “bản sao điện tử”, ảnh nào được phương án chấp nhận? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Đối với thành phần cho phép hình thức này theo quy định chuyên ngành, có thể quét hoặc chụp rõ nét từ bản chính hoặc bản sao chứng thực.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.001193, tr. PDF 11",
+        "page": 11,
+        "anchor": "Riêng với thành phần quy định là \"bản sao điện tử\", theo quy định của pháp luật chuyên ngành, chấp nhận bản sao điện tử bằng cách quét (scan) hoặc chụp ảnh rõ nét từ bản chính (hoặc bản sao chứng thực) sang định dạng, không yêu cầu công chứng, chứng thực điện tử"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1001193-95e35a6b39",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Với bản sao điện tử tự chụp dùng cho hồ sơ khai sinh, ai chịu trách nhiệm về thông tin đã khai và gửi? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Cá nhân, tổ chức kê khai chịu trách nhiệm trước pháp luật về tính trung thực, chính xác và hợp pháp của thông tin trong hồ sơ, tài liệu.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.001193, tr. PDF 11",
+        "page": 11,
+        "anchor": "Cá nhân, tổ chức chịu trách nhiệm hoàn toàn trước pháp luật về tính trung thực, chính xác và hợp pháp của thông tin kê khai trong hồ sơ, tài liệu"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1001193-bb79f0253b",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Biên bản trẻ bị bỏ rơi chưa tra được từ hệ thống. Bảng phương án khai sinh cho phép gửi biên bản này dưới những hình thức nào? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Dòng hồ sơ này cho phép chọn văn bản điện tử, bản sao điện tử có chứng thực hoặc bản sao điện tử.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.001193, tr. PDF 11",
+        "page": 11,
+        "anchor": "Trường hợp trẻ em bị bỏ rơi thì phải có biên bản về việc trẻ bị bỏ rơi do cơ quan có thẩm quyền lập. - Trường hợp khai sinh cho trẻ em sinh ra do mang thai hộ phải có văn bản xác nhận của cơ sở y tế đã thực hiện kỹ thuật hỗ trợ sinh sản cho việc mang thai hộ x - Thời hạn thực hiện: Theo quyết định công bố của cơ quan có thẩm quyền. thông tin gi ải quyết thủ tục hành chính Trường h ợp thông tin chưa l ấy đư ợc t ừ cơ s ở dữ liệu được k ết n ối thì lựa chọn 1 trong 03 hình thức sau: - Văn bản điện tử - Bản sao đi ện t ử có chứng thực - Bản sao điện tử"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1001193-37f9beb155",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Hồ sơ khai sinh của tôi có giấy tờ đã xác thực và lưu hợp pháp trong cơ sở dữ liệu dùng chung. Khi nào cơ quan phải tự khai thác giấy tờ này? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Khi dữ liệu thuộc nguồn tin cậy đã hoàn thành kết nối, chia sẻ, cơ quan phải chủ động khai thác thay cho giấy tờ tương ứng và không yêu cầu người dân nộp lại.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.001193, tr. PDF 12",
+        "page": 12,
+        "anchor": "Đối với các thông tin, giấy tờ đã tồn tại dưới dạng thông điệp dữ liệu, được xác thực và lưu trữ hợp pháp trong các CSDL quốc gia, CSDL chuyên ngành hoặc các nền tảng số tin cậy đã hoàn thành việc kết nối, chia sẻ, cơ quan nhà nước có trách nhiệm chủ động khai thác và sử dụng thông tin dữ liệu này để thay thế cho thành phần hồ sơ tương ứng; theo đó, không yêu cầu người dân phải nộp hoặc cung cấp lại các loại giấy tờ này dưới bất kỳ hình thức nào"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1001193-9b34305d27",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Trước khi mở tờ khai khai sinh, tôi có thể chuẩn bị giấy tờ giấy như thế nào để dùng lại khi nộp trực tuyến? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Có thể quét hoặc chụp từ bản chính hoặc bản hợp pháp, rồi lưu tệp vào kho dữ liệu điện tử cá nhân trên hệ thống giải quyết thủ tục hoặc ví giấy tờ số trên VNeID.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.001193, tr. PDF 14",
+        "page": 14,
+        "anchor": "Chủ động scan hoặc chụp ảnh các giấy tờ bản giấy từ bản chính hoặc bản hợp pháp để chuyển đổi sang định dạng điện tử. Sau đó, th ực hiện tải lên và lưu tr ữ các tài liệu này tại Kho quản lý dữ liệu điện tử của cá nhân trên Hệ thống thông tin gi ải quyết TTHC hoặc ví giấy tờ số trên VNeID để sẵn sàng sử dụng"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1001193-779b44f232",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Tôi mở biểu mẫu khai sinh nhưng chỉ thấy một số ô được điền sẵn. Phương án lấy dữ liệu nào để điền các ô này? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Khi công dân đăng nhập bằng tài khoản định danh điện tử, hệ thống hỗ trợ lấy dữ liệu dân cư và dữ liệu chuyên ngành đã kết nối, chia sẻ thành công tại thời điểm khai.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.001193, tr. PDF 14",
+        "page": 14,
+        "anchor": "Cá nhân thực hiện sử dụng tài khoản định danh điện tử để đăng nhập Cổng Dịch vụ công Quốc gia và truy cập vào Hệ thống thông tin giải quyết thủ tục hành chính (TTHC); tại đây, hệ thống sẽ hỗ trợ trích xuất và tự động điền thông tin vào biểu mẫu điện tử (E-form) từ các cơ sở dữ liệu (CSDL) quốc gia về dân cư và các CSDL chuyên ngành đã đư ợc kết nối, chia sẻ thành công tại thời điểm khai báo"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1001193-91c956586d",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Tờ khai khai sinh trực tuyến thiếu một số thông tin chưa có trên hệ thống. Tôi hoàn thiện phần còn thiếu như thế nào? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Người khai có thể tự điền phần thiếu và đính kèm tệp điện tử phù hợp với thành phần hồ sơ. Phần đã được hệ thống xác thực không cần cung cấp lại.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.001193, tr. PDF 14",
+        "page": 14,
+        "anchor": "Trường hợp thông tin hoặc thành phần hồ sơ chưa có sẵn trên các hệ thống dữ liệu, hoặc người dân có nhu cầu lựa chọn hình thức nộp khác theo quy định pháp luật, người thực hiện có thể tự khai báo các nội dung còn thiếu và chủ động đính kèm tệp tin bản điện tử, bản chứng thực điện tử hoặc bản sao điện tử được định dạng sao chụp (scan) từ bản chính để hoàn thiện hồ sơ trực tuyến mà không phải cung cấp lại các thông tin đã được hệ thống xác thực"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1001193-a0f9d45394",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Hồ sơ khai sinh đã được hệ thống xác nhận hợp lệ. Bộ phận tiếp nhận có thẩm định lại nội dung chuyên môn trước khi chuyển hồ sơ không? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Theo phương án, bộ phận tiếp nhận chuyển ngay hồ sơ điện tử cho cơ quan chuyên môn thẩm định. Bộ phận tiếp nhận không thẩm định nội dung chuyên môn hoặc đối chiếu lại dữ liệu đã được hệ thống tự động xác thực.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.001193, tr. PDF 14",
+        "page": 14,
+        "anchor": "Công chức/người lao động tiếp nhận có trách nhiệm chuyển hồ sơ trên môi trường điện tử đến cơ quan chuyên môn để thẩm định ngay sau khi hệ thống xác nhận tính hợp lệ; tuyệt đối không thực hiện thẩm định nội dung chuyên môn, không đối chiếu lại các dữ liệu đã được hệ thống tự động xác thực và không"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1001193-bc68cfc106",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Dữ liệu gốc hiển thị sai khi nộp khai sinh. Ngoài bổ sung hồ sơ hiện tại, cán bộ tiếp nhận phải hướng dẫn việc gì? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Cán bộ thông báo rõ lý do trên hệ thống để người dân bổ sung và đề nghị người dân cập nhật, điều chỉnh thông tin trong cơ sở dữ liệu gốc.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.001193, tr. PDF 14",
+        "page": 14,
+        "anchor": "Trường hợp không khai thác được thông tin từ hệ thống hoặc dữ liệu khai thác được không đầy đủ, không chính xác so với yêu cầu, cán bộ phải thông báo rõ lý do trên h ệ thống để người dân bổ sung thành phần hồ sơ, đồng thời đề nghị cá nhân thực hiện cập nhật, điều chỉnh lại thông tin trong các CSDL gốc theo quy định pháp luật"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1001193-d3376aca25",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Trong bước thẩm định khai sinh điện tử, hệ thống hỗ trợ phát hiện vấn đề gì ở dữ liệu, giấy phép? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Hệ thống đối soát với cơ sở dữ liệu chuyên ngành, xác thực hiệu lực giấy phép và gắn cờ rủi ro nếu phát hiện.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.001193, tr. PDF 15",
+        "page": 15,
+        "anchor": "Hệ thống: Tự động thực hiện việc kiểm tra, đối soát dữ liệu và xác thực tính hiệu lực của giấy phép trong hồ sơ với các cơ sở dữ liệu chuyên ngành (như trạng thái giấy phép, thông tin định danh...) và gắn cờ rủi ro (nếu có"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1001193-0010e68a8d",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Hồ sơ khai sinh điện tử đã đủ điều kiện. Việc ký và vào sổ được làm theo thứ tự nào trong phương án? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Công chức soạn kết quả và trình lãnh đạo ký số. Sau đó thực hiện văn thư điện tử, vào sổ và cấp số để ban hành.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.001193, tr. PDF 15",
+        "page": 15,
+        "anchor": "Khi hồ sơ đủ điều kiện, công chức soạn thảo kết quả, trình lãnh đạo thực hiện ký số, và thực hiện quy trình văn thư điện tử (vào sổ, cấp số) để ban hành kết quả giải quyết"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1001193-092f5ccdfa",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Nếu cần bản giấy của kết quả khai sinh, phương án trả kết quả dự kiến những cách giao nào? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Khi pháp luật yêu cầu trả bản giấy hoặc người dân có nhu cầu, phương án dự kiến trả trực tiếp tại chi nhánh Trung tâm Phục vụ hành chính công hoặc qua bưu chính.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.001193, tr. PDF 15",
+        "page": 15,
+        "anchor": "Trong trường hợp pháp luật quy định phải trả bản giấy hoặc người dân có nhu cầu, việc trả kết quả sẽ được thực hiện trực tiếp tại chi nhánh Trung tâm Phục vụ hành chính công hoặc qua dịch vụ bưu chính"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1001193-f9c1d98569",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Khi kết thúc hồ sơ khai sinh, việc ghi trạng thái hoàn thành và lưu kết quả mang lại lợi ích gì cho lần nộp sau? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Kết quả được lưu vào cơ sở dữ liệu chuyên ngành và kho điện tử cá nhân để tự động điền thông tin và tái sử dụng hồ sơ ở thủ tục sau.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.001193, tr. PDF 15",
+        "page": 15,
+        "anchor": "Hệ thống tự động cập nhật trạng thái hồ sơ là \"hoàn thành\" và lưu trữ kết quả giải quyết vào các cơ sở dữ liệu chuyên ngành cùng Kho quản lý dữ liệu điện tử của cá nhân. Việc này nhằm phục vụ cho việc tự động điền thông tin và tái sử dụng hồ sơ trong các lần thực hiện thủ tục hành chính tiếp theo của công dân"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1001193-e398c08c0d",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Một yêu cầu bổ sung hồ sơ khai sinh có được xử lý theo luồng riêng bên ngoài hệ thống theo phương án điện tử không? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Phương án yêu cầu xử lý thống nhất trên hệ thống, kể cả yêu cầu bổ sung, thông báo và trả kết quả, tránh phát sinh quy trình song song bên ngoài.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.001193, tr. PDF 15",
+        "page": 15,
+        "anchor": "không phát sinh quy trình xử lý song song ngoài hệ thống; mọi yêu cầu bổ sung, thông báo, trả kết quả phải được thực hiện thống nhất trên Hệ thống nhằm bảo đảm minh bạch"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1004884-6b85eadabe",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Khi đăng ký lại khai sinh, ngoài tính chính xác của thông tin, người điền biểu mẫu điện tử cam đoan gì về giấy khai sinh cũ và hồ sơ hiện có? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Người khai cam đoan không còn bản chính giấy khai sinh, đã nộp đủ giấy tờ hiện có và chịu trách nhiệm trước pháp luật về cam đoan.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.004884, tr. PDF 24",
+        "page": 24,
+        "anchor": "Mẫu hộ tịch điện tử tương tác đăng ký lại khai sinh, trong đó có cam đoan các thông tin cung c ấp là đúng s ự thật, không còn bản chính Giấy khai sinh, đã nộp đủ các giấy tờ hiện có và chịu hoàn toàn trách nhi ệm trước pháp lu ật về nội dung cam đoan của mình"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1004884-83b856134e",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Nếu lịch sử khai sinh chưa tra được, các giấy tờ chứng minh nội dung đăng ký lại có được nộp dưới dạng bản sao điện tử thông thường theo bảng phương án không? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Có. Với nhóm giấy tờ chứng minh nội dung khai sinh ở dòng 2, bảng cho phép văn bản điện tử, bản sao điện tử có chứng thực hoặc bản sao điện tử.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.004884, tr. PDF 24",
+        "page": 24,
+        "anchor": "Bản sao toàn bộ hồ sơ, giấy tờ của người yêu cầu hoặc hồ sơ, giấy tờ, tài liệu khác trong đó có thông tin liên quan đ ến nội dung khai sinh, gồm: + Bản sao Giấy khai sinh do cơ quan có thẩm quyền của Việt Nam cấp hợp lệ (bản sao được chứng thực từ bản chính, bản sao được cấp từ Sổ đăng ký khai sinh); Bản chính hoặc bản sao giấy tờ có giá trị thay thế Giấy khai sinh được cấp trước năm 1945 ở miền Bắc và trước năm 1975 ở miền Nam. + Trường hợp người yêu c ầu không có gi ấy tờ nêu trên thì phải nộp bản sao giấy tờ do cơ quan, tổ chức có thẩm quyền của Việt Nam c ấp hợp lệ như: Thẻ căn cước công dân /Thẻ x Thông tin đư ợc lấy từ các cơ sở dữ liệu đ ược kết nối - Cá nhân không phải nộp tài liệu này khi cơ sở dữ liệu đã được kết nối - Thời hạn thực hiện: Theo - CSDL h ộ tịch điện tử - Kho d ữ liệu điện t ử của cá nhân trên H ệ thống thông tin giải quy ết th ủ tục hành chính Trường hợp thông tin chưa lấy được từ cơ s ở dữ liệu được k ết n ối thì lựa ch ọn 1 trong 03 hình thức sau: - Văn bản điện tử - Bản sao đi ện tử có chứng thực - Bản sao điện tử"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1001022-6c73c2e44f",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Khi không lấy được chứng cứ quan hệ cha con từ dữ liệu liên thông, bản chụp thường của giấy giám định có nằm trong hai hình thức mà phương án liệt kê không? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Bảng đối với chứng cứ quan hệ cha, mẹ, con liệt kê văn bản điện tử hoặc bản sao điện tử có chứng thực. Bản chụp thông thường không nằm trong hai hình thức này.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.001022, tr. PDF 38",
+        "page": 38,
+        "anchor": "Chứng cứ chứng minh quan hệ cha, con hoặc quan hệ mẹ, con gồm: + Văn bản của cơ quan y tế, cơ quan giám định hoặc cơ quan khác có thẩm quyền xác nhận quan hệ cha con, quan hệ mẹ con + Trường hợp không có văn bản nêu trên thì phải có văn bản cam đoan của các bên nhận cha, mẹ, con về mối quan hệ cha, mẹ, con và có ít nhất hai người làm chứng về mối quan hệ cha, mẹ, con x Thông tin được lấy từ các cơ sở dữ liệu được kết nối - Cá nhân không phải n ộp tài li ệu này khi cơ s ở dữ liệu đã đư ợc k ết nối - CSDL h ộ tịch đi ện tử - Cơ sở dữ liệu y tế - Kho dữ liệu điện tử của cá nhân trên H ệ thống thông tin gi ải quyết th ủ tục hành chính Trường h ợp thông tin chưa lấy được từ cơ sở dữ liệu được kết nối thì lựa ch ọn 1 trong 0 2 hình thức sau: - Văn bản điện tử - Bản sao đi ện t ử có chứng thực"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1000689-7c2f539f85",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Khi vừa nhận con vừa khai sinh trong cùng hồ sơ, tôi phải kiểm thông tin trên những biểu mẫu điện tử nào? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Phương án liệt kê cả mẫu điện tử đăng ký khai sinh và mẫu điện tử đăng ký nhận cha, mẹ, con.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.000689, tr. PDF 50",
+        "page": 50,
+        "anchor": "Tờ khai đăng ký khai sinh; -Tờ khai đăng ký nhận cha, mẹ, con -Mẫu hộ tịch điện tử tương tác đăng ký khai sinh; -Mẫu hộ tịch điện tử tương tác đăng ký nh ận cha, mẹ, con x Điện t ử hóa thành phần hồ sơ tự động, điền dữ liệu vào E - Form t ừ cơ s ở dữ liệu dùng chung; - CSDL hộ tịch điện tử - VNeID - Cơ sở dữ liệu dân cư Đơn đề nghị dưới dạng E-Form điện tử"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1004772-0c282e6326",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Tôi đã có hồ sơ cá nhân nhưng chưa từng được khai sinh. Nếu kho dữ liệu không có văn bản cam đoan việc này, phương án cho phép gửi văn bản theo dạng nào? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Có thể nộp văn bản cam đoan chưa được đăng ký khai sinh dưới dạng văn bản điện tử hoặc bản sao điện tử có chứng thực.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.004772, tr. PDF 64",
+        "page": 64,
+        "anchor": "Văn bản cam đoan của người yêu cầu về việc chưa được đăng ký khai sinh x Thông tin đư ợc lấy từ các cơ sở dữ liệu được kết nối - Cá nhân không ph ải nộp tài liệu này khi cơ sở dữ liệu đã được kết nối - Thời hạn thực hiện: Theo quyết định công bố của cơ quan có thẩm quyền. - Kho dữ liệu điện tử của tổ chức/cá nhân trên H ệ thống thông tin giải quyết thủ tục hành chính Trường hợp thông tin chưa lấy đư ợc t ừ cơ sở dữ liệu được kết nối thì lựa chọn 1 trong 02 hình thức sau: - Văn bản điện tử - Bản sao điện tử có chứng thực"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1004746-290a43ca42",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-ket-hon",
+    "question_text": "Tôi đăng ký lại kết hôn, không còn bản sao giấy chứng nhận cũ và dữ liệu chưa kết nối. Có thể gửi bản sao điện tử của giấy tờ cá nhân thay thế không? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Có thể gửi bản sao điện tử của hồ sơ, giấy tờ cá nhân có thông tin liên quan đến nội dung đăng ký kết hôn. Dòng hồ sơ này cũng cho phép văn bản điện tử hoặc bản sao điện tử có chứng thực.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.004746, tr. PDF 90",
+        "page": 90,
+        "anchor": "Bản sao Gi ấy chứng nhận kết hôn đư ợc cấp trước đây. Nếu không có bản sao Giấy chứng nhận kết hôn thì nộp bản sao hồ sơ, giấy tờ cá nhân có các thông tin liên quan đến nội dung đăng ký kết hôn x Thông tin đư ợc lấy từ các cơ sở dữ liệu được kết nối - Cá nhân không ph ải nộp tài liệu này khi cơ sở dữ liệu đã được kết nối - Thời hạn thực hiện: Theo quyết định công bố của cơ quan có thẩm quyền. - CSDL hộ tịch điện tử - Kho dữ liệu điện tử của cá nhân trên H ệ thống thông tin gi ải quyết thủ tục hành chính Trường hợp thông tin chưa lấy đư ợc t ừ cơ s ở dữ liệu được kết nối thì lựa chọn 1 trong 03 hình thức sau: - Văn bản điện tử - Bản sao điện tử có chứng thực - Bản sao điện tử"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1000656-1dbf7efd89",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Tôi chưa nộp bản giấy báo tử, nhưng xã đã khai thác được dữ liệu điện tử có ký số của giấy báo tử. Phương án khai tử xử lý bản giấy thế nào? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Người yêu cầu không phải nộp giấy báo tử bản giấy khi cơ quan đã khai thác được dữ liệu điện tử có ký số của giấy này.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.000656, tr. PDF 102",
+        "page": 102,
+        "anchor": "Giấy báo tử hoặc giấy tờ thay thế Giấy báo tử do cơ quan có thẩm quyền cấp. Trường hợp người yêu cầu đã nộp bản điện tử Giấy báo tử hoặc cơ quan đăng ký hộ tịch đã khai thác được dữ liệu đi ện t ử có ký s ố của Gi ấy báo tử thì không phải nộp bản giấy"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1000656-1f20acfb82",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Khi đăng ký khai tử, những nguồn dữ liệu nào được phương án liệt kê để tìm thông tin giấy báo tử trước khi yêu cầu tệp bổ sung? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Bảng nêu cơ sở dữ liệu hộ tịch điện tử, y tế, bảo hiểm xã hội và kho dữ liệu điện tử của tổ chức, cá nhân trên hệ thống giải quyết thủ tục hành chính.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.000656, tr. PDF 102",
+        "page": 102,
+        "anchor": "Giấy báo tử hoặc giấy tờ thay thế Giấy báo tử do cơ quan có thẩm quyền cấp. Trường hợp người yêu cầu đã nộp bản điện tử Giấy báo tử hoặc cơ quan đăng ký hộ tịch đã khai thác được dữ liệu đi ện t ử có ký s ố của Gi ấy báo tử thì không phải nộp bản giấy x Thông tin đư ợc lấy từ các cơ sở dữ liệu được kết nối - Cá nhân , t ổ chức không ph ải n ộp tài liệu này khi cơ s ở dữ liệu đã đư ợc kết nối - Thời h ạn th ực hiện: Theo quy ết định công bố của cơ - CSDL h ộ tịch điện tử - Cơ sở dữ liệu y tế - Cơ s ở dữ liệu b ảo hiểm xã hội - Kho dữ liệu điện tử của tổ chức/cá nhân trên H ệ thống thông tin giải quyết thủ tục hành chính Trường h ợp thông tin chưa lấy được từ cơ sở dữ liệu được kết nối thì l ựa chọn 1 trong 02 hình thức sau: - Văn bản điện tử - Bản sao đi ện t ử có chứng thực"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1004837-70f69eef07",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Tôi được cử làm giám hộ, hệ thống chưa tìm thấy văn bản cử. Bảng phương án cho phép nộp tệp gì cho chính văn bản đó? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Có thể cung cấp văn bản cử người giám hộ dưới dạng văn bản điện tử hoặc bản sao điện tử có chứng thực.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.004837, tr. PDF 129",
+        "page": 129,
+        "anchor": "Văn bản cử người giám h ộ theo quy đ ịnh của Bộ luật Dân sự đối với trường hợp đăng ký giám hộ cử x Thông tin đư ợc l ấy t ừ các cơ sở dữ liệu được kết nối - Cá nhân không ph ải nộp tài liệu này khi cơ sở dữ liệu đã được kết nối - Thời hạn thực hiện: Theo quyết định công b ố của cơ quan có thẩm quyền. - CSDL h ộ tịch điện tử - Kho dữ liệu điện tử của cá nhân trên Hệ thống thông tin giải quy ết th ủ tục hành chính Trường hợp thông tin chưa l ấy đư ợc t ừ cơ sở dữ liệu đư ợc k ết nối thì l ựa ch ọn 1 trong 0 2 hình th ức sau: - Văn bản điện tử - Bản sao đi ện t ử có chứng thực"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1004845-207735f7e8",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Giấy tờ làm căn cứ chấm dứt giám hộ của tôi đã có trong kho điện tử. Phương án khai thác từ đâu và xử lý ra sao nếu vẫn chưa lấy được? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Bảng nêu cơ sở dữ liệu hộ tịch điện tử và kho dữ liệu điện tử cá nhân. Nếu chưa lấy được, có thể chọn văn bản điện tử hoặc bản sao điện tử có chứng thực.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.004845, tr. PDF 142",
+        "page": 142,
+        "anchor": "Giấy tờ làm căn cứ chấm dứt giám hộ theo quy định của Bộ luật Dân sự x Thông tin được lấy từ các cơ sở dữ liệu được kết nối - Cá nhân không phải n ộp tài li ệu này khi cơ s ở dữ liệu đã đư ợc k ết nối - Thời h ạn th ực hiện: Theo quy ết định công b ố của - CSDL hộ tịch điện tử - Kho d ữ liệu điện t ử của cá nhân trên H ệ thống thông tin giải quy ết th ủ tục hành chính Trường h ợp thông tin chưa l ấy được từ cơ sở dữ liệu được kết nối thì lựa chọn 1 trong 02 hình thức sau: - Văn bản điện tử - Bản sao điện tử có chứng thực"
+      }
+    ]
+  },
+  {
+    "key": "hn633-3000323-862e3e1529",
+    "record_version": "1",
+    "procedure_family_id": "giam-sat-giam-ho",
+    "question_text": "Khi đăng ký người giám sát giám hộ, giấy tờ về thỏa thuận cử hoặc chọn người giám sát có được phương án ưu tiên tra cứu trước khi yêu cầu nộp không? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Có. Phương án dự kiến khai thác thỏa thuận từ dữ liệu hộ tịch điện tử, kho cá nhân đã kết nối. Nếu chưa lấy được, có thể nộp văn bản điện tử hoặc bản sao điện tử có chứng thực.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 3.000323, tr. PDF 155",
+        "page": 155,
+        "anchor": "Văn b ản là căn c ứ chứng minh vi ệc tho ả thuận cử/chọn người giám sát giám h ộ theo quy định của Bộ luật Dân sự x Thông tin đư ợc l ấy từ các cơ s ở dữ liệu được kết nối - Cá nhân không phải nộp tài liệu này khi cơ s ở dữ liệu đã được kết nối - Thời hạn thực hiện: Theo quy ết đ ịnh công bố của cơ quan có thẩm quyền. - CSDL hộ tịch điện tử - Kho d ữ liệu điện t ử của /cá nhân trên H ệ thống thông tin gi ải quyết th ủ tục hành chính Trường h ợp thông tin chưa lấy được từ cơ sở dữ liệu đư ợc k ết n ối thì l ựa chọn 1 trong 02 hình thức sau: - Văn bản điện tử - Bản sao điện tử có chứng thực"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1004859-69f10d0584",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Khi hồ sơ cải chính có chứng cứ trong cơ sở dữ liệu đã kết nối, người dân có phải gửi lại tệp chứng cứ không? Nếu không tra được thì dùng dạng nào? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Phương án cho khai thác chứng cứ thay cho việc nộp lại. Nếu chưa lấy được thông tin, người dân có thể gửi văn bản điện tử hoặc bản sao điện tử có chứng thực.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.004859, tr. PDF 167",
+        "page": 167,
+        "anchor": "Giấy tờ liên quan đến việc thay đổi, cải chính, bổ sung thông tin hộ tịch, xác định lại dân tộc x Thông tin đư ợc l ấy từ các cơ s ở dữ liệu được kết nối - Cá nhân không phải nộp tài liệu này khi cơ s ở dữ liệu đã được kết nối - Thời hạn thực hiện: Theo quy ết đ ịnh công bố của cơ quan có thẩm quyền. - CSDL hộ tịch điện tử - Kho d ữ liệu đi ện t ử của cá nhân trên H ệ thống thông tin gi ải quyết thủ tục hành chính Trường h ợp thông tin chưa lấy được từ cơ sở dữ liệu đư ợc k ết n ối thì l ựa chọn 1 trong 02 hình thức sau: - Văn bản điện tử - Bản sao điện tử có chứng thực"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1000419-164c21f31a",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Trong phương án khai tử lưu động, dữ liệu cư trú dùng để đối chiếu nơi ở của người đi khai hay của người đã mất? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Dòng hồ sơ này dùng cơ sở dữ liệu cư trú để chứng minh nơi cư trú cuối cùng của người chết.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.000419, tr. PDF 210",
+        "page": 210,
+        "anchor": "Giấy tờ có giá trị chứng minh nơi cư trú cuối cùng của người chết x Cơ sở dữ liệu về cư trú"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1004873-cf69241836",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Tôi đã ly hôn trong nước và xin xác nhận tình trạng hôn nhân. Những thông tin nào giúp cơ quan tra cứu bản án hoặc quyết định ly hôn? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Người yêu cầu cung cấp cơ quan cấp, số và ngày, tháng, năm ban hành bản án hoặc quyết định ly hôn. Phương án tính đến việc khai thác dữ liệu thay cho nộp lại tài liệu.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.004873, tr. PDF 215",
+        "page": 215,
+        "anchor": "Trường h ợp ngư ời yêu c ầu xác nh ận tình trạng hôn nhân đã có v ợ/đã có chồng nhưng đã ly hôn tại Tòa án nhân dân có thẩm quyền hoặc vợ/chồng đã chết và đã đăng ký khai tử tại cơ quan đăng ký hộ tịch có thẩm quyền thì người yêu cầu có trách nhiệm cung cấp thông tin về giấy tờ (cơ quan cấp/đăng ký, số, ngày tháng năm ban hành B ản án/Quy ết đ ịnh ly hôn/Giấy ch ứng t ử/Trích l ục khai t ử); n ếu thuộc trường hợp quy định tại khoản 2 Điều 37 của Nghị định này thì cung c ấp thông tin tương ứng của Trích lục ghi chú ly hôn; cơ quan đăng ký hộ tịch có trách nhiệm tra cứu, khai thác thông tin của các giấy tờ này thông qua kết nối với Cơ sở dữ liệu hộ tịch điện tử, Cơ sở dữ liệu quốc gia về dân cư x Thông tin đư ợc l ấy từ các cơ s ở dữ liệu được kết nối - Cá nhân, t ổ chức không ph ải n ộp tài liệu này khi cơ sở dữ liệu đã được kết nối - Thời hạn thực hiện: Theo quy ết đ ịnh công bố của cơ quan có thẩm quyền. - CSDL hộ tịch điện tử - Cơ sở dữ liệu tòa án - Kho d ữ liệu đi ện t ử của tổ chức/cá nhân trên H ệ thống thông tin gi ải quy ết th ủ tục hành chính Trường h ợp thông tin chưa lấy được từ cơ sở dữ liệu đư ợc k ết n ối thì l ựa chọn 1 trong 02 hình thức sau: - Văn bản điện tử - Bản sao điện tử có chứng thực"
+      }
+    ]
+  },
+  {
+    "key": "hn633-1004873-b6df20942a",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Xin cấp lại giấy xác nhận tình trạng hôn nhân để dùng vào mục đích khác, tôi thấy có tệp của giấy cũ trong kho. Bảng phương án ghi hình thức gì ở riêng dòng giấy cũ? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Dòng hồ sơ này ghi bản gốc giấy xác nhận tình trạng hôn nhân đã cấp trước đó khi xin cấp lại để dùng vào mục đích khác hoặc khi giấy đã hết hạn.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 1.004873, tr. PDF 216",
+        "page": 216,
+        "anchor": "Trường hợp cá nhân yêu cầu cấp lại Giấy xác nhận tình trạng hôn nhân để sử dụng vào mục đích khác ho ặc do Gi ấy xác nh ận tình tr ạng hôn nhân đã h ết thời hạn sử dụng theo quy định thì phải nộp lại Giấy xác nhận tình trạng hôn nhân đã được cấp trước đó. x Bản g ốc Giấy xác nh ận tình trạng hôn nhân đã được cấp trước đó 5"
+      }
+    ]
+  },
+  {
+    "key": "hn633-2000635-1f3345b54b",
+    "record_version": "1",
+    "procedure_family_id": "trich-luc",
+    "question_text": "Khi cơ quan yêu cầu cấp bản sao giấy khai sinh, có dùng đúng tờ khai như cá nhân hay phải giải thích lý do trong văn bản yêu cầu? (Theo phương án tại Quyết định 633 của Hà Nội.)",
+    "claims": [
+      {
+        "text": "Theo bảng thành phần, cá nhân dùng tờ khai. Cơ quan, tổ chức dùng văn bản yêu cầu cấp bản sao và nêu rõ lý do.",
+        "evidence_id": "HN-QD-633",
+        "locator": "Phụ lục II.B, mã 2.000635, tr. PDF 221",
+        "page": 221,
+        "anchor": "Tờ khai đ ề nghị bản sao Trích l ục h ộ tịch trong trường hợp ngư ời yêu c ầu là cá nhân hoặc Văn bản yêu cầu cấp bản sao Trích l ục hộ tịch, bản sao Gi ấy khai sinh nêu rõ lý do trong trường hợp người yêu c ầu là cơ quan, tổ chức -Mẫu điện tử tương tác yêu c ầu cấp bản sao"
+      }
+    ]
+  }
+]

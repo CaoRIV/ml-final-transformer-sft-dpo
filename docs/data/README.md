@@ -4,7 +4,7 @@
 
 ## Đọc theo thứ tự
 
-1. [Hiệu lực và quyền dùng nguồn D.1](source-audit.md), [sổ nguồn, URL và hash](source-ledger.json).
+1. Để soạn D.2, dùng [bản chốt D.1 ngày 02/12/2026, mục 6](source-audit.md#6-bản-chốt-nguồn-ngày-02122026) và [sổ tra mã thủ tục, trang nguồn và SHA-256](source-ledger-d1-20261202.json). [Sổ ban đầu](source-ledger.json) phục vụ tái lập pilot.
 2. [Mẫu 20 QA nghiên cứu: vị trí, bằng chứng và cách review](admin-pilot.md), [báo cáo kiểm cấu trúc](admin-pilot-report.json).
 3. [Provenance/audit Truyện Kiều](char-corpus.md), [báo cáo số đo thực](char-corpus-audit-report.json).
 4. [Văn bản đồng ý và phiếu khảo sát](consent-and-survey.md).
@@ -93,6 +93,52 @@ python scripts/prepare_d2_qa.py check --ledger docs/data/source-ledger-b03.json 
 
 `prepare` tạo JSONL, nguồn, manifest và mẫu phân tầng; hai CSV xem nhanh ở trên là bản xuất từ JSONL. [Sổ nguồn b03](source-ledger-b03.json) kế thừa bằng chứng của D.1, không đổi sổ đã ghim của release-01. B03 là **ứng viên**, chưa có biên bản phát hành và không nằm trong quyền đưa release-01 lên Kaggle. Hai lô đã kiểm thủ công giữ nguyên, không tự chuyển quyết định vào bản này.
 
+**Hai câu Hưng trả `rework`:** [Bản sửa để rà lại](../../scripts/d2_b03_rework_hung.json) thay đúng hai `items` theo `key` trong recipe b03, giữ `qa_id`/split, nâng `record_version` lên `2` và đặt `dataset_version` thành `d2-official-main-b03-r2`. Không thay bản b03 đã phát phiếu. [Phiếu hai dòng cho Hưng](../../data/review/d2/d2-official-main-b03-r2/phieu-ra-hung-rework-v2.csv) dùng cho lần kiểm mới. Đọc bản hiển thị PDF tại trang 177, điểm (ii), và trang 366, dòng “Không bị mất năng lực hành vi dân sự”; lớp chữ trích xuất ở hai trang bị mất ký tự. Hai bản ghi này chưa được duyệt và không tính là hai QA mới.
+
+### Tập chính D.2 — lô ứng viên b04
+
+B04 bổ sung **81 QA train**: 53 về chứng thực chữ ký người dịch và 28 về **phương án** theo Quyết định 633, không khẳng định các kênh dự kiến đang vận hành. [Bản cấu phần](../../scripts/d2_main_b04.json) loại năm ý đã có ở b03 và tích hợp hai bản sửa của Hưng (không tính là câu mới). Tổng **475 train + 6 validation**; giữ nguyên split của các họ cũ. Chỉ pilot được phát hành cho SFT.
+
+- [81 câu mới](../../data/review/d2/d2-official-main-b04/qa-moi-b04.csv) · [Phiếu mẫu phân tầng b04](../../data/review/d2/d2-official-main-b04/candidate/manual-review.csv): 99 train + 2 validation, chưa điền. [Phiếu ưu tiên 19 dòng](../../data/review/d2/d2-official-main-b04/review-priority.csv) chứa 17 câu mới và 2 câu sửa trong mẫu; không thay phiếu đầy đủ.
+- [Phiếu b03 đã gộp](../../data/review/d2/d2-official-main-b04/b03-manual-review-merged.csv): đúng 84 dòng mẫu, 80 train + 2 validation được duyệt, 2 `rework`. Chỉ khớp b03; không chép nhãn, thời điểm hoặc biên bản sang b04. Với cờ `b03-pl163-span-anchor`, rà các đoạn nguồn cùng kiểu trước khi chốt tập chính.
+- Bước khảo sát chạy riêng theo [mục 3](#3-thu-và-khóa-user_test-độc-lập); hiện chưa có `USER_TEST`. Tất cả CSV/schema dữ liệu cục bộ giữ ngoài Git.
+
+Tái tạo từ gốc repo, trên CPU, với thư mục đầu ra mới:
+
+```powershell
+$lot = 'data/review/d2/d2-official-main-b04'
+$ledger = 'docs/data/source-ledger-d1-20261202.json'
+python scripts/prepare_d2_qa.py compose --spec scripts/d2_main_b04.json --output "$lot/recipes.json"
+python scripts/prepare_d2_qa.py prepare --stage main --ledger $ledger --recipes "$lot/recipes.json" --output "$lot/candidate"
+python scripts/prepare_d2_qa.py check --ledger $ledger --recipes "$lot/recipes.json" --candidate "$lot/candidate" --review "$lot/candidate/manual-review.csv"
+```
+
+`check` vẫn chặn vì thiếu QA train, quyết định kiểm mẫu b04 và biên bản. Việc đoạn dẫn khớp bản PDF đã lưu không chứng minh mọi câu đã được kiểm thủ công hoặc đã hết trùng nghĩa.
+
+### Tập chính D.2 — bản chốt ứng viên b05
+
+B05 chốt **798 QA ứng viên có trích dẫn**: 792 train, 6 validation. Bổ sung 317 câu train, giữ 481 câu và split của b04. Họ phân chia di sản được bổ sung vào train, chỉ trong phạm vi tài sản không phải đất và không tranh chấp. Chính văn bổ sung về nhân thân, khai sinh, khai tử và giám hộ là [Bộ luật Dân sự 91/2015/QH13, Công báo số 1243+1244](https://congbao.chinhphu.vn/van-ban/luat-so-91-2015-qh13-18397/12965.htm), ghim trong [sổ bổ sung](source-ledger-d1-b05-supplement.json). Không trộn họ validation, holdout hay câu hỏi khảo sát vào train.
+
+- [CSV toàn bộ b05](../../data/review/d2/d2-official-main-b05/qa-tong-hop-b05.csv) · [CSV 317 câu mới](../../data/review/d2/d2-official-main-b05/qa-moi-b05.csv) · [Phiếu kiểm của b05](../../data/review/d2/d2-official-main-b05/candidate/manual-review.csv). Các file nằm ngoài Git.
+- Phiếu b05 chưa có quyết định của người kiểm. Duyệt 24/24 ở pilot và 82/84 phiếu đạt ở b03 là bằng chứng của từng bản cũ, không cộng dồn hoặc chuyển nhãn sang b05. Các lô nháp không chốt không được cộng vào 798.
+- Đây là mốc dừng biên soạn, không phải `main_sft_ready`. Công cụ kiểm vị trí và trùng chuẩn hóa, không thay người kiểm nội dung. Tập chính không tải lên Kaggle; `USER_TEST` chưa có và được quản lý riêng.
+
+Từ gốc repo, tải đúng các bản nguồn cần dùng ở sổ D.1 và sổ bổ sung vào `snapshot_path` rồi chạy trên CPU. Bỏ qua lệnh dựng b04 nếu `recipes.json` b04 đã có; không xoá hay ghi đè phiếu.
+
+```powershell
+$b04 = 'data/review/d2/d2-official-main-b04'
+$b05 = 'data/review/d2/d2-official-main-b05'
+if (-not (Test-Path "$b04/recipes.json")) {
+    python scripts/prepare_d2_qa.py compose --spec scripts/d2_main_b04.json --output "$b04/recipes.json"
+}
+python scripts/prepare_d2_qa.py compose-ledger --supplement docs/data/source-ledger-d1-b05-supplement.json --output "$b05/source-ledger.json"
+python scripts/prepare_d2_qa.py compose --spec scripts/d2_main_b05.json --output "$b05/recipes.json"
+python scripts/prepare_d2_qa.py prepare --stage main --ledger "$b05/source-ledger.json" --recipes "$b05/recipes.json" --output "$b05/candidate"
+python scripts/prepare_d2_qa.py check --ledger "$b05/source-ledger.json" --recipes "$b05/recipes.json" --candidate "$b05/candidate" --review "$b05/candidate/manual-review.csv"
+```
+
+Khi dựng lại, `candidate/qa.jsonl` là tập ứng viên đầy đủ; các CSV ngoài `candidate/` chỉ để đọc. `check` trả mã `2` vì chưa đạt ngưỡng số lượng, thiếu phiếu duyệt và thiếu biên bản.
+
 ### 1. Tạo và xem QA ứng viên trên CPU
 
 Python 3.11+ và `pypdf==6.21.4`; không cần PyTorch/Colab/Kaggle. Nếu thiếu bộ đọc PDF, cài `python -m pip install pypdf==6.21.4` trong môi trường dữ liệu riêng. Lấy từng bản chính văn trong recipe theo `url` và lưu đúng `snapshot_path` trong `d1_review.evidence` của [sổ nguồn](source-ledger.json); với `BTP-2163`, lấy archive được dẫn, giải nén đúng `member` của `appendix` và giữ tên trong `appendix.snapshot_path`. Công cụ không tải mạng, không dùng HTML/video pilot để thay thế khi thiếu PDF/DOCX; dừng nếu SHA-256 không khớp.
@@ -163,7 +209,7 @@ Các đường dẫn trong dòng thứ hai là tham số cần thay bằng đư�
 ## Việc nhóm thực hiện tiếp
 
 - Hà tổng hợp các quyết định/văn bản còn thiếu; nhóm rà soát nguồn, quyền và các QA nháp. Không lấy kết quả AI làm quota kiểm thủ công.
-- Thế/Hưng chuẩn bị chấm độc lập sau khi có SFT thật; Hà phân xử sau khi khóa nhãn. Không chia đôi cặp cho hai người.
+- [D.4 — quy trình Kaggle và khóa hai phiếu](d4-dpo.md): Thế và Hưng chấm độc lập cùng các cặp; Hà đo đồng thuận trước phân xử. Phiếu kiểm QA D.2 không phải phiếu ưu tiên D.4.
 - Xác nhận hình thức đồng ý theo quy định áp dụng, lịch, kênh liên hệ, kho riêng và thời hạn rút trước khi mời người khảo sát. Chưa phát hành biểu mẫu công khai.
 - Không dùng câu hỏi test để bổ sung QA train/validation, prompt DPO hoặc chọn cấu hình. Không đưa consent/dữ liệu người vào Git hoặc API ngoài.
 

@@ -1,5 +1,9 @@
 # Nhật ký hỗ trợ AI — nguyên liệu cho phụ lục
 
+## 02/12/2026 · Chốt nguồn D.1 cho D.2
+
+AI đối chiếu văn bản gốc, ghi URL, phiên bản, SHA-256 và trang cho 47 mã thủ tục. AI phân loại theo phạm vi dữ liệu và đề xuất phân bổ 2.000 câu theo tám nhóm. Việc kiểm trang nguồn và dựng lại lô b03 là kiểm bằng phần mềm. Phiên này chỉ bổ sung chứng cứ và tài liệu D.1. [Bảng bàn giao và giới hạn](../data/source-audit.md#6-bản-chốt-nguồn-ngày-02122026).
+
 Đây là ghi nhận hỗ trợ, không phải xác nhận nhóm đã đáp ứng quy định tài khoản AI. Đề gốc phần II trang2 ghi: “Không dùng bản AI miễn phí”. Nhóm cần bảo đảm công cụ sử dụng phù hợp; không diễn giải quy định này thành cấm Colab miễn phí.
 
 ## Phiên chuẩn bị hồ sơ tuần1
@@ -197,3 +201,69 @@ Khi lập báo cáo cuối, chuyển nhật ký này thành phụ lục khai bá
 
 - AI biên tập README sau khi nhóm hợp nhất mã: phân biệt các phiếu D.2/D.4, pilot và tập chính, dữ liệu nhận riêng và tệp có trong Git; dẫn tới báo cáo, datasheet, model card và hướng dẫn chạy. Không thay đổi dữ liệu, quyết định người kiểm hay kết quả thí nghiệm.
 - Theo yêu cầu của nhóm, AI viết lại README dưới dạng trang giới thiệu kho nghiên cứu: hướng dẫn chạy từ bản clone, phạm vi A–D, kết quả và giới hạn của SFT pilot. Phần phân công được dẫn về tài liệu tiến độ; không thay đổi mã hoặc số liệu.
+
+## Chuẩn hóa mã lý do trên phiếu b03
+
+- AI tạo bản dẫn xuất ngoài Git từ phiếu RV_THE, ánh xạ ghi chú đã có sang mã lý do cho 42 dòng mẫu. Các quyết định, ghi chú và thời điểm là của người kiểm; các mã được bổ sung sau, không phải lần kiểm nguồn mới hoặc đánh giá độc lập thứ hai. Bản gốc được giữ nguyên.
+
+## D.4 — công cụ tạo cặp, đo đồng thuận và huấn luyện
+
+- AI triển khai và chuẩn bị hướng dẫn Kaggle cho sinh cặp từ checkpoint SFT, kiểm phiếu độc lập, tính đồng thuận trước phân xử, phát hành tập ưu tiên và huấn luyện DPO. Ví dụ trong kiểm thử chỉ kiểm mã; không dùng thay nhãn người chấm, không sinh số liệu thực nghiệm hoặc tuyên bố đã hoàn thành D.4/G5.
+
+## Chốt bản độc lập Phần B
+
+- Nhóm xác nhận đã chốt B.1–B.6. AI biên tập phần mở đầu, bỏ nhãn bản nháp, đồng bộ ghi chú tiến độ và biên dịch PDF; không đổi nội dung chứng minh hay điền kết quả rà soát cá nhân.
+
+## Chốt A.4 và C.1
+
+- Theo yêu cầu của nhóm, AI cập nhật ma trận và báo cáo để tách A.4 đã kiểm trên CPU khỏi G5 chưa có kết quả trên minibatch thật; ghi rõ C.1 được chốt với đầu vào minh họa của nhóm. Không tạo số liệu, không sửa mã tính toán và không ghi nhận giảng viên đã duyệt bộ số.
+
+## Dàn trang và biên dịch báo cáo tổng
+
+- AI giảm ngắt trang cưỡng bức, rút mục lục, chỉnh khoảng cách và xử lý dòng tràn; biên dịch và kiểm PDF theo giới hạn trang của đề. Không bỏ chứng minh, không thay số liệu hay xác nhận các hạng mục còn thiếu của Phần D.
+
+## D.4 — chấm cuốn chiếu trước khi có tập chính
+
+- AI hỗ trợ lọc những câu train đã có quyết định thật trên phiếu b03, viết notebook sinh hai đáp án bằng SFT và công cụ khóa/gộp lô. Kiểm thử phần mềm dùng dữ liệu giả tách riêng. Không sinh nhãn thay Thế/Hưng, không xác nhận quyền upload, không ghi kết quả DPO khi chưa chạy.
+
+## Bìa UTC và biên tập văn phong
+
+- AI dàn trang bìa bằng biểu trưng và thông tin do nhóm cung cấp, biên tập văn phong học thuật, đồng bộ phần tóm tắt và giới hạn với bằng chứng hiện có, rồi biên dịch và kiểm PDF. Mã sinh viên chỉ có trong bản cục bộ; không phát sinh số liệu, nhãn hoặc kết quả thí nghiệm.
+
+## Chia chương báo cáo
+
+- AI chuyển bố cục sang sáu chương, tách phụ lục và tài liệu tham khảo, cập nhật mục lục/tham chiếu và biên dịch lại PDF. Không thay đổi chứng minh hay kết quả thực nghiệm.
+
+## D.2 — hai câu Hưng yêu cầu sửa
+
+- AI đối chiếu bản hiển thị Phụ lục 163/QĐ-BTP tại trang 177 và 366, sửa nội dung và đoạn dẫn của hai bản ghi, chuẩn bị phiếu phiên bản 2 để Hưng kiểm lại. Phiếu `rework` gốc được giữ nguyên; AI không điền quyết định kiểm định của Hưng.
+
+## Biên tập và bảng thuật ngữ báo cáo
+
+- AI rút các phần lặp, biên tập văn phong, bổ sung bảng thuật ngữ theo cách dùng trong đề tài và kiểm PDF. Giữ sáu chứng minh, phép tính, kết quả đã ghi nhận và phụ lục khai báo; không xác nhận thay nhóm hoặc bổ sung kết quả thực nghiệm.
+
+## Chốt A–C và rút gọn đường dẫn trong PDF
+
+- Theo xác nhận của nhóm, AI cập nhật trạng thái duyệt A–C, thay đường dẫn nội bộ bằng tham chiếu đến các mục liên quan và giữ lệnh tái lập chính. Không thay số liệu, kết quả Phần D hoặc phạm vi khai báo AI.
+
+## 02/12/2026 · Thí nghiệm DPO dùng nhãn tổng hợp
+
+- Theo yêu cầu tự động hóa của nhóm, AI viết luồng SFT tự chấm hai đáp án với tham chiếu và thứ tự đảo, rồi dùng nhãn nhất quán cho DPO thử nghiệm. Đã chuẩn bị cục bộ đầu vào 73 câu train và 6 câu validation. Việc tạo gói chưa sinh nhãn, chưa huấn luyện và chưa đánh giá chất lượng trả lời. Nhãn mô hình có mục riêng trong manifest và không được cộng vào số phiếu người chấm của D.4/D.5.
+
+## D.2 — tập ứng viên b04
+
+- AI hỗ trợ gộp recipe b03 và hai bản sửa, loại năm ý hỏi đã có, kiểm tra đoạn dẫn bằng các snapshot D.1 đã ghim và tạo mẫu để người thật kiểm. Gộp phiếu b03 theo mã QA, khôi phục số thứ tự từ bảng phân công và giữ nguyên quyết định của Thế/Hưng. Không điền nhãn b04, không ký biên bản hay tự tạo dữ liệu khảo sát.
+
+## D.2 — chốt tập ứng viên b05
+
+- AI hỗ trợ soạn QA từ chính văn đã lưu, bổ sung điều khoản có định vị từ Bộ luật Dân sự, lọc chồng ý, ghép recipe và tạo phiếu kiểm. Không đưa các lô nháp chưa chốt vào số liệu. AI không duyệt thay người kiểm, không tạo câu hỏi khảo sát, không phát hành hoặc huấn luyện trên b05.
+
+## D.3 — so cấu hình và chạy lặp trên pilot
+
+- AI chuẩn bị lựa chọn rank, alpha, learning rate, số epoch bằng validation và tổng hợp 5 seed độc lập; kiểm cổng dữ liệu và luồng tổng hợp trên CPU. Chỉ dùng release-01 đã duyệt. Không sinh kết quả huấn luyện, không sửa nhãn và không đưa b05 hoặc dữ liệu khảo sát vào huấn luyện.
+- Sau lượt Kaggle do nhóm chạy, AI kiểm hash gói và tính lại lựa chọn, NLL/PPL, trung bình và SD mẫu từ JSON nhóm gửi; cập nhật LaTeX, README, model card và tiến độ. Không chạy lại GPU hay xác nhận trực tiếp trọng số adapter.
+
+## D.4 — thí điểm với nhãn mô hình
+
+- AI hỗ trợ nối notebook và CLI với đúng release-01, tái dùng luồng sinh và tự chấm A/B hai thứ tự. Hồ sơ phân biệt nhãn mô hình với phiếu người thật, không gán số cặp đạt trước khi chạy và không tính vào 500 cặp của đề.
+- AI đóng bản notebook nhập thẳng vào Kaggle, nhúng ZIP chỉ chứa mã có SHA-256 và cấu hình sẵn chế độ pilot. Không nhúng QA, checkpoint hoặc thông tin đăng nhập; không tự đăng tải hay chạy GPU khi chưa có phiên Kaggle truy cập được.

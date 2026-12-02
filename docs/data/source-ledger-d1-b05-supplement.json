@@ -1,0 +1,28 @@
+{
+  "audit_version": "d1-hanoi-2026-12-02-b05",
+  "base_ledger": "source-ledger-d1-20261202.json",
+  "base_sha256": "0950eb36ed5f7024938b0ef6b1c44458c2afff67ba444fe47d386a937d8729f1",
+  "scope_note": "Bổ sung chính văn Công báo về khai sinh, khai tử, nhân thân, giám hộ và giám sát giám hộ cho QA ứng viên trong nước tại Hà Nội. Không suy từ Bộ luật Dân sự ra thời hạn xử lý hồ sơ, mức thu hoặc kênh đang vận hành; không thay đổi validation, holdout hay quyền công bố.",
+  "evidence": [
+    {
+      "evidence_id": "CB-BLDS-2015-P1",
+      "document_number": "91/2015/QH13",
+      "issued_on": "2015-11-24",
+      "effective_from": "2017-01-01",
+      "locator": "Công báo số 1243+1244, Điều 26–30, 46–63, 68–73",
+      "publication_page": "https://congbao.chinhphu.vn/van-ban/luat-so-91-2015-qh13-18397/12965.htm",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyMvZDHmLExRqqYdacdYeFd4GwomCE4vvRlBXSX_AvxPP3fNTCS5DktCF9JVDsVwq&file_name=91_2015_QH13(13017).pdf",
+      "retrieved_at_utc": "2026-12-02T04:05:43.616565+00:00",
+      "snapshot_path": ".cache/admin-source-audit/d1/CB-BLDS-2015-P1.pdf",
+      "snapshot_sha256": "e8a97fb2f060f944a7d87716176de06e9fbd1d8049006797fea8185f253b5a6e",
+      "pdf_pages": 94
+    }
+  ],
+  "family_evidence": {
+    "cai-chinh-ho-tich": ["CB-BLDS-2015-P1"],
+    "dang-ky-khai-sinh": ["CB-BLDS-2015-P1"],
+    "dang-ky-khai-tu": ["CB-BLDS-2015-P1"],
+    "giam-ho": ["CB-BLDS-2015-P1"],
+    "giam-sat-giam-ho": ["CB-BLDS-2015-P1"]
+  }
+}

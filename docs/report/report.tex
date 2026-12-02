@@ -1,8 +1,8 @@
 % Báo cáo cuối kỳ — Đề tài 9.
 % Biên dịch: tectonic docs/report/report.tex (hoặc XeLaTeX ba lượt để ổn định mục lục).
 % Nguồn nội dung: docs/report/sections/*.tex
-\documentclass[11pt,a4paper]{article}
-\usepackage[margin=22mm,headheight=14pt]{geometry}
+\documentclass[11pt,a4paper,openany]{report}
+\usepackage[margin=20mm,headheight=14pt]{geometry}
 \usepackage{fontspec}
 \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
 % Không đặt \setmonofont để tránh phụ thuộc thêm font; \texttt dùng font mặc định.
@@ -10,24 +10,40 @@
 \usepackage{booktabs}
 \usepackage{longtable}
 \usepackage{array}
+\usepackage{graphicx}
 \usepackage{fancyhdr}
 \usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xurl}
 \usepackage[unicode,hidelinks]{hyperref}
 \usepackage{bookmark}
 
 \hypersetup{pdftitle={Đề tài 9 — Kiến trúc Transformer và tinh chỉnh mô hình ngôn ngữ},pdflang={vi-VN}}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\parskip}{3pt plus 1pt minus 1pt}
 \setlength{\emergencystretch}{2em}
-\linespread{1.08}
+\linespread{1.04}
 \raggedbottom
+\setlist{topsep=3pt,itemsep=1pt,parsep=0pt,partopsep=0pt}
+% Chương chính chảy liên tục; phần đầu và phụ lục vẫn tách trang.
+\titleclass{\chapter}{straight}
+\titleformat{\chapter}[hang]{\normalfont\LARGE\bfseries}
+  {\chaptertitlename~\thechapter.}{0.6em}{}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection}{0.8em}{}
+\titlespacing*{\chapter}{0pt}{25pt plus 4pt minus 3pt}{13pt}
+\titlespacing*{\section}{0pt}{15pt plus 3pt minus 2pt}{6pt}
+\titlespacing*{\subsection}{0pt}{9pt plus 2pt minus 1pt}{4pt}
+\setcounter{tocdepth}{1}
+\renewcommand{\chaptername}{Chương}
+\renewcommand{\appendixname}{Phụ lục}
 \renewcommand{\contentsname}{Mục lục}
-\renewcommand{\refname}{Tài liệu tham khảo}
+\renewcommand{\bibname}{Tài liệu tham khảo}
 \renewcommand{\headrulewidth}{0.3pt}
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{\small Đề tài 9 — Báo cáo cuối kỳ}
-\fancyhead[R]{\small Bản nháp chưa nhóm duyệt}
+\fancyhead[R]{\small Machine Learning}
 \fancyfoot[C]{\thepage}
 
 % Ký hiệu dùng chung với docs/theory/part-b.tex
@@ -58,72 +74,86 @@
 \begin{document}
 
 %====================================================================
+\hypersetup{pageanchor=false}
 \begin{titlepage}
 \centering
-\vspace*{18mm}
-
-{\large BÁO CÁO BÀI TẬP LỚN\par}
-{\large HỌC MÁY CƠ BẢN\par}
-
-\vspace{20mm}
-{\LARGE\bfseries Đề tài 9\par}
-\vspace{4mm}
-{\LARGE\bfseries Kiến trúc Transformer và tinh chỉnh\\[2mm] mô hình ngôn ngữ\par}
+\vspace*{12mm}
+{\large\bfseries TRƯỜNG ĐẠI HỌC GIAO THÔNG VẬN TẢI\par}
+\vspace{2mm}
+{\normalsize\bfseries KHOA ĐÀO TẠO QUỐC TẾ\par}
+\vspace{5mm}
+\rule{38mm}{0.5pt}\par
 
 \vspace{8mm}
-{\large\itshape Ứng dụng: trợ lý hỏi đáp thủ tục hộ tịch\\ và chứng thực tại Hà Nội\par}
+\includegraphics[width=38mm]{assets/utc-logo.png}\par
+\vfill
 
-\vspace{24mm}
-\begin{tabular}{rl}
-\textbf{Nhóm thực hiện:} & Cao Văn Hà (trưởng nhóm)\\
- & Hà Mạnh Thế\\
- & Trần Duy Hưng\\[4mm]
-\textbf{Đề gốc:} & Bản ngày 12/11/2026, Đề tài 9, tr.~18--19\\[4mm]
-\textbf{Hạn hoàn thành:} & 23h59 ngày 01/12/2026\\
-\textbf{Vấn đáp:} & 03/12/2026\\
-\end{tabular}
+{\Large\bfseries BÁO CÁO BÀI TẬP LỚN\par}
+\vspace{2mm}
+{\large Học phần: Machine Learning\par}
+\vspace{9mm}
+{\large\bfseries ĐỀ TÀI 9\par}
+\vspace{4mm}
+{\LARGE\bfseries KIẾN TRÚC TRANSFORMER VÀ\\[2mm]
+TINH CHỈNH MÔ HÌNH NGÔN NGỮ\par}
+\vspace{5mm}
+{\large\itshape Ứng dụng: Trợ lý hỏi đáp thủ tục hộ tịch và chứng thực tại Hà Nội\par}
 
 \vfill
-\begin{minipage}{0.86\textwidth}
-\small
-\textbf{Trạng thái tài liệu.} Đây là bản nháp có hỗ trợ AI, chưa được nhóm xác nhận là
-bản nộp. Mỗi mục đều ghi nhãn \dalam, \motphan{} hoặc \chualam{} theo bằng chứng
-thực tế trong kho mã. Những phần chưa có kết quả thực nghiệm không được trình bày
-như đã hoàn thành. Phạm vi hỗ trợ AI khai báo tại Phụ lục~\ref{sec:phu-luc-ai}.
+\InputIfFileExists{student-ids.local.tex}{}{}
+\begin{minipage}{0.68\textwidth}
+\large
+\textbf{Giảng viên:} Phạm Văn Khánh\par
+\vspace{5mm}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}
+\textbf{Sinh viên thực hiện} & \ifdefined\CoverHaId\textbf{Mã sinh viên}\fi\\
+\midrule
+Cao Văn Hà (trưởng nhóm) & \ifdefined\CoverHaId\CoverHaId\fi\\
+Trần Duy Hưng & \ifdefined\CoverHungId\CoverHungId\fi\\
+Hà Mạnh Thế & \ifdefined\CoverTheId\CoverTheId\fi\\
+\end{tabular*}
 \end{minipage}
 
-\vspace{10mm}
+\vfill
+{\large Hà Nội, năm 2026\par}
+\vspace*{9mm}
 \end{titlepage}
 
 %====================================================================
 \pagenumbering{roman}
-\tableofcontents
-\clearpage
+\hypersetup{pageanchor=true}
 \input{sections/00-tom-tat}
+\clearpage
+\begingroup
+\small
+\setlength{\parskip}{0pt}
+\tableofcontents
+\endgroup
+\clearpage
+\input{sections/00-thuat-ngu}
 \clearpage
 \pagenumbering{arabic}
 
 \input{sections/01-gioi-thieu}
 \clearpage
 \input{sections/02-phan-a}
-\clearpage
 \input{sections/03-phan-b}
-\clearpage
 \input{sections/04-phan-c}
 \clearpage
 \input{sections/05-phan-d}
 \clearpage
+\chapter{Tái lập, đạo đức và giới hạn}
 \input{sections/06-tai-lap}
-\clearpage
 \input{sections/07-dao-duc}
-\clearpage
 \input{sections/08-gioi-han}
 \clearpage
 \input{sections/09-phu-luc-ai}
 
 %====================================================================
-\clearpage
 \begin{thebibliography}{9}
+\phantomsection
+\addcontentsline{toc}{chapter}{Tài liệu tham khảo}
+\raggedright
 \bibitem{de}
 Phạm Văn Khánh. \emph{Danh mục 20 bài tập lớn: Học máy cơ bản, mô hình ngôn ngữ lớn,
 học tăng cường và tích hợp}. Bản ngày 12/11/2026, 46 trang; Đề tài 9, tr.~18--19.
@@ -151,7 +181,7 @@ bản \href{https://arxiv.org/abs/2305.18290v3}{arXiv:2305.18290v3}.
 
 \bibitem{qwen}
 Qwen Team. \emph{Qwen2.5-1.5B-Instruct}. Model card trên Hugging Face, giấy phép
-Apache-2.0; revision được khóa trong \texttt{scripts/} của kho mã.
+Apache-2.0. Phiên bản mô hình dùng trong phép tính được nêu ở Mục~\ref{sec:c3}.
 \end{thebibliography}
 
 \end{document}

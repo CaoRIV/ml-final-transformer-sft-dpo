@@ -1,0 +1,497 @@
+[
+  {
+    "key": "guard-reg-appointed",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Đăng ký giám hộ cử phải nộp văn bản nào?",
+    "claims": [
+      {
+        "text": "Phải nộp văn bản cử người giám hộ theo Bộ luật Dân sự.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 364,
+        "locator": "Phần I.A.19, tr. PDF 364",
+        "anchor": "Văn bản cử người giám hộ theo quy định của Bộ luật Dân sự đối với trường hợp đăng ký giám hộ cử."
+      }
+    ]
+  },
+  {
+    "key": "guard-reg-multiple-natural",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Nếu nhiều người cùng đủ điều kiện giám hộ đương nhiên, cần nộp thêm gì?",
+    "claims": [
+      {
+        "text": "Phải nộp văn bản thỏa thuận cử một người làm giám hộ đương nhiên.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 364,
+        "locator": "Phần I.A.19, tr. PDF 364",
+        "anchor": "Trường hợp có nhiều người cùng đủ điều kiện làm giám hộ đương nhiên thì nộp thêm văn bản thỏa thuận về việc cử một người làm giám hộ đương nhiên."
+      }
+    ]
+  },
+  {
+    "key": "guard-reg-one-set",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Hồ sơ đăng ký giám hộ gồm bao nhiêu bộ?",
+    "claims": [
+      {
+        "text": "Gồm 01 bộ.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 366,
+        "locator": "Phần I.A.19, tr. PDF 366",
+        "anchor": "3.3 Số lượng hồ sơ 01 bộ"
+      }
+    ]
+  },
+  {
+    "key": "guard-reg-result-electronic",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Bản điện tử Trích lục đăng ký giám hộ được tự động gửi về những nơi nào?",
+    "claims": [
+      {
+        "text": "Được gửi về Kho dữ liệu điện tử cá nhân, email, thiết bị số hoặc điện thoại của người yêu cầu.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 366,
+        "locator": "Phần I.A.19, tr. PDF 366",
+        "anchor": "Bản điện tử sẽ tự động gửi về Kho quản lý dữ liệu điện tử của cá nhân/địa chỉ thư điện tử/thiết bị số/điện thoại của người yêu cầu"
+      }
+    ]
+  },
+  {
+    "key": "guard-end-revocation",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Nếu không cung cấp được giấy tờ hoặc giấy tờ bị tẩy xóa, sửa chữa, làm giả trong thủ tục chấm dứt giám hộ thì sao?",
+    "claims": [
+      {
+        "text": "Cơ quan có thẩm quyền hủy bỏ kết quả đăng ký chấm dứt giám hộ.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 400,
+        "locator": "Phần I.A.21, tr. PDF 400",
+        "anchor": "có thẩm quyền hủy bỏ kết quả đăng ký chấm dứt giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "guard-end-one-set",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Hồ sơ đăng ký chấm dứt giám hộ gồm bao nhiêu bộ?",
+    "claims": [
+      {
+        "text": "Gồm 01 bộ.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 400,
+        "locator": "Phần I.A.21, tr. PDF 400",
+        "anchor": "3.3 Số lượng hồ sơ 01 bộ"
+      }
+    ]
+  },
+  {
+    "key": "guard-end-no-condition",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Phần yêu cầu, điều kiện thực hiện thủ tục chấm dứt giám hộ ghi gì?",
+    "claims": [
+      {
+        "text": "Ghi không có yêu cầu, điều kiện.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 400,
+        "locator": "Phần I.A.21, tr. PDF 400",
+        "anchor": "3.8 Yêu cầu, điều kiện thực hiện TTHC: Không có"
+      }
+    ]
+  },
+  {
+    "key": "supervise-reg-result-forms",
+    "record_version": "1",
+    "procedure_family_id": "giam-sat-giam-ho",
+    "question_text": "Kết quả đăng ký giám sát việc giám hộ gồm những dạng Trích lục nào?",
+    "claims": [
+      {
+        "text": "Gồm Trích lục bản chính, bản sao nếu yêu cầu, và bản điện tử.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 433,
+        "locator": "Phần I.A.23, tr. PDF 433",
+        "anchor": "Trích lục đăng ký đăng ký giám sát việc giám hộ (bản chính), bản sao Trích lục đăng ký giám sát việc giám hộ"
+      }
+    ]
+  },
+  {
+    "key": "supervise-reg-form-authentication",
+    "record_version": "1",
+    "procedure_family_id": "giam-sat-giam-ho",
+    "question_text": "Trước khi hoàn tất biểu mẫu điện tử đăng ký giám sát, người yêu cầu phải thực hiện gì trên hệ thống?",
+    "claims": [
+      {
+        "text": "Phải đăng nhập và thực hiện xác thực điện tử theo quy định.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 442,
+        "locator": "Phần I.A.23, tr. PDF 442",
+        "anchor": "ngư ời yêu cầu trước đó đã đăng nh ập vào hệ thống, thực hiện xác thực điện tử theo quy định"
+      }
+    ]
+  },
+  {
+    "key": "supervise-end-no-condition",
+    "record_version": "1",
+    "procedure_family_id": "giam-sat-giam-ho",
+    "question_text": "Yêu cầu, điều kiện thực hiện thủ tục chấm dứt giám sát việc giám hộ được nêu thế nào?",
+    "claims": [
+      {
+        "text": "Không có yêu cầu, điều kiện thực hiện.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 447,
+        "locator": "Phần I.A.24, tr. PDF 447",
+        "anchor": "3.3 Yêu cầu, điều kiện thực hiện TTHC: Không có"
+      }
+    ]
+  },
+  {
+    "key": "correction-basis-document",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Hồ sơ thay đổi, cải chính hoặc bổ sung thông tin hộ tịch cần nộp loại giấy tờ căn cứ nào?",
+    "claims": [
+      {
+        "text": "Phải nộp giấy tờ làm căn cứ thay đổi, cải chính hoặc bổ sung thông tin hộ tịch.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 459,
+        "locator": "Phần I.A.25, tr. PDF 459",
+        "anchor": "Giấy tờ làm căn cứ thay đổi, cải chính, bổ sung thông tin hộ tịch."
+      }
+    ]
+  },
+  {
+    "key": "correction-eligibility-review",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Khi xử lý trực tiếp yêu cầu thay đổi/cải chính/bổ sung, công chức chỉ ghi sổ khi thấy những điều kiện nào?",
+    "claims": [
+      {
+        "text": "Chỉ khi việc đó có cơ sở, phù hợp pháp luật và hồ sơ đầy đủ, hợp lệ, đúng quy định.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 464,
+        "locator": "Phần I.A.25, tr. PDF 464",
+        "anchor": "có cơ sở, phù hợp với quy định của pháp luật dân sự và pháp luật có liên quan, hồ sơ đầy đủ, hợp lệ, đúng quy đ ịnh"
+      }
+    ]
+  },
+  {
+    "key": "correction-form-requestor-relation",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Mẫu điện tử cải chính yêu cầu khai quan hệ nào của người yêu cầu?",
+    "claims": [
+      {
+        "text": "Khai quan hệ với người có nội dung thay đổi, cải chính, bổ sung hoặc xác định lại dân tộc.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 469,
+        "locator": "Phần I.A.25, tr. PDF 469",
+        "anchor": "Quan hệ với người được thay đổi, cải chính, bổ sung thông tin hộ tịch, xác định lại dân tộc."
+      }
+    ]
+  },
+  {
+    "key": "correction-form-subject-birth-split",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Ngày sinh của người có nội dung thay đổi trên mẫu điện tử được nhập ra sao?",
+    "claims": [
+      {
+        "text": "Ngày, tháng, năm sinh được tách thành ba trường thông tin riêng.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 469,
+        "locator": "Phần I.A.25, tr. PDF 469",
+        "anchor": "Ngày, tháng, năm sinh (tách biệt riêng 03 trường thông tin ngày, tháng, năm);"
+      }
+    ]
+  },
+  {
+    "key": "correction-form-prior-record",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Mẫu điện tử cải chính phải khai dữ liệu nào của giấy tờ hộ tịch đã đăng ký?",
+    "claims": [
+      {
+        "text": "Khai tên loại giấy tờ, số, quyển số và ngày, tháng, năm đăng ký.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 469,
+        "locator": "Phần I.A.25, tr. PDF 469",
+        "anchor": "Tên loại Giấy tờ hộ tịch đã đăng ký (số, quyển số, ngày, tháng, năm đăng ký);"
+      }
+    ]
+  },
+  {
+    "key": "correction-form-content-reason-separate",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Trong mẫu điện tử, nội dung đề nghị và lý do thay đổi/cải chính có phải là hai trường riêng?",
+    "claims": [
+      {
+        "text": "Có; mẫu tách trường nội dung đề nghị và trường lý do.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 469,
+        "locator": "Phần I.A.25, tr. PDF 469",
+        "anchor": "Nội dung đề nghị thay đổi, cải chính hộ tịch, bổ sung thông hộ tịch, xác định lại dân tộc; (16) Lý do thay đổi, cải chính hộ tịch"
+      }
+    ]
+  },
+  {
+    "key": "correction-form-copy-choice",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Mẫu điện tử cải chính ghi yêu cầu bản sao thế nào?",
+    "claims": [
+      {
+        "text": "Có ô chọn Có/Không cho yêu cầu cấp bản sao.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 469,
+        "locator": "Phần I.A.25, tr. PDF 469",
+        "anchor": "Đề nghị cấp bản sao: □ Có"
+      }
+    ]
+  },
+  {
+    "key": "correction-form-online-result-destinations",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Chọn nhận kết quả trực tuyến trong mẫu cải chính thì bản điện tử có thể gửi tới đâu?",
+    "claims": [
+      {
+        "text": "Có thể gửi vào Kho dữ liệu cá nhân, email, thiết bị số hoặc điện thoại của người yêu cầu.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 470,
+        "locator": "Phần I.A.25, tr. PDF 470",
+        "anchor": "bản điện tử sẽ được gửi về Kho quản lý dữ liệu của cá nhân/địa chỉ thư điện tử/thiết bị số/điện thoại của người yêu cầu"
+      }
+    ]
+  },
+  {
+    "key": "correction-form-postal-address",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Nếu chọn nhận kết quả cải chính qua bưu chính, mẫu yêu cầu thêm gì?",
+    "claims": [
+      {
+        "text": "Phải cung cấp địa chỉ nơi nhận.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 470,
+        "locator": "Phần I.A.25, tr. PDF 470",
+        "anchor": "Bưu chính (cung cấp địa chỉ nơi nhận)."
+      }
+    ]
+  },
+  {
+    "key": "correction-form-completion-time",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Mẫu điện tử tương tác ghi nhận thời điểm hoàn tất thông tin ở độ chi tiết nào?",
+    "claims": [
+      {
+        "text": "Ghi nhận giờ, phút, giây, ngày, tháng, năm hoàn tất cung cấp thông tin.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 470,
+        "locator": "Phần I.A.25, tr. PDF 470",
+        "anchor": "Mẫu điện tử tương tác ghi nhận thời gian (giờ, phút, giây, ngày, tháng, năm) hoàn tất việc cung cấp thông tin"
+      }
+    ]
+  },
+  {
+    "key": "correction-paper-ethnicity-opinion",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Tờ khai giấy yêu cầu ý kiến khi xác định lại dân tộc cho người ở độ tuổi nào?",
+    "claims": [
+      {
+        "text": "Ghi ý kiến của người được xác định lại dân tộc nếu từ đủ 15 đến dưới 18 tuổi.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 467,
+        "locator": "Phần I.A.25, tr. PDF 467",
+        "anchor": "xác định lại dân tộc (nếu người đó từ đủ 15 tuổi đến dưới 18 tuổi)"
+      }
+    ]
+  },
+  {
+    "key": "correction-paper-parent-opinion",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Khi đổi họ, chữ đệm, tên cho người dưới 18 tuổi, tờ khai giấy dành mục ý kiến cho ai?",
+    "claims": [
+      {
+        "text": "Dành mục ý kiến của cha và mẹ.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 467,
+        "locator": "Phần I.A.25, tr. PDF 467",
+        "anchor": "Ý kiến của cha và mẹ (nếu thay đổi họ, chữ đệm, tên cho người dưới 18 tuổi)"
+      }
+    ]
+  },
+  {
+    "key": "correction-note-residence-order",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Nếu buộc khai nơi cư trú trên tờ khai cải chính, thứ tự địa chỉ được ghi thế nào?",
+    "claims": [
+      {
+        "text": "Ghi thường trú; nếu không có thì tạm trú; nếu không có cả hai thì nơi ở hiện tại.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 468,
+        "locator": "Phần I.A.25, tr. PDF 468",
+        "anchor": "ghi theo nơi đăng ký thường trú; nếu không có nơi đăng ký thường trú thì ghi theo nơi đăng ký tạm trú; trường hợp không có nơi đăng ký thường trú và nơi đăng ký tạm trú thì ghi theo nơi ở hiện tại."
+      }
+    ]
+  },
+  {
+    "key": "correction-note-replacement-id",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Không có số định danh hoặc thẻ căn cước thì tờ khai cải chính ghi giấy tờ gì thay thế?",
+    "claims": [
+      {
+        "text": "Ghi giấy tờ hợp lệ thay thế như hộ chiếu hoặc chứng minh nhân dân.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 468,
+        "locator": "Phần I.A.25, tr. PDF 468",
+        "anchor": "ghi giấy tờ hợp lệ thay thế (hộ chiếu, chứng minh nhân dân,...)."
+      }
+    ]
+  },
+  {
+    "key": "correction-note-copy-mark",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Muốn xin bản sao trên tờ khai giấy thì phải thao tác gì và ghi gì?",
+    "claims": [
+      {
+        "text": "Đánh dấu X vào ô và ghi rõ số lượng bản sao.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 468,
+        "locator": "Phần I.A.25, tr. PDF 468",
+        "anchor": "Đề nghị đánh dấu X vào ô nếu có yêu cầu cấp bản sao và ghi rõ số lượng."
+      }
+    ]
+  },
+  {
+    "key": "correction-followup-birth-marriage",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Sau khi thay đổi/cải chính liên quan khai sinh hoặc kết hôn, công chức ghi và đóng dấu ra sao?",
+    "claims": [
+      {
+        "text": "Ghi nội dung vào Giấy khai sinh hoặc Giấy chứng nhận kết hôn; với bổ sung ghi mục tương ứng và đóng dấu nội dung bổ sung.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 466,
+        "locator": "Phần I.A.25, tr. PDF 466",
+        "anchor": "ghi nội dung thay đổi, cải chính hộ tịch vào Giấy khai sinh, Giấy chứng nhận kết hôn; bổ sung thông tin hộ tịch vào mục tương ứng và đóng dấu vào nội dung bổ sung."
+      }
+    ]
+  },
+  {
+    "key": "correction-notify-prior-commune",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Cải chính không ở nơi đã đăng ký trước đây thì UBND xã phải thông báo cho đâu và kèm gì?",
+    "claims": [
+      {
+        "text": "Thông báo bằng văn bản kèm bản sao trích lục đến UBND nơi đăng ký trước để ghi vào Sổ hộ tịch.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 466,
+        "locator": "Phần I.A.25, tr. PDF 466",
+        "anchor": "phải thông báo bằng văn bản kèm theo bản sao trích lục hộ tịch đến UBND nơi đăng ký hộ tịch trước đây để ghi vào Sổ hộ tịch."
+      }
+    ]
+  },
+  {
+    "key": "correction-prior-representative",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Nếu nơi đăng ký hộ tịch trước đây là Cơ quan đại diện, UBND xã gửi thông báo qua cơ quan nào?",
+    "claims": [
+      {
+        "text": "Gửi Bộ Ngoại giao để chuyển tới Cơ quan đại diện ghi vào Sổ hộ tịch.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 466,
+        "locator": "Phần I.A.25, tr. PDF 466",
+        "anchor": "thông báo bằng văn bản kèm theo bản sao trích lục hộ tịch đến Bộ Ngoại giao để chuyển đến Cơ quan đại diện ghi vào Sổ hộ tịch."
+      }
+    ]
+  },
+  {
+    "key": "supervision-law-authority-ward",
+    "record_version": "1",
+    "procedure_family_id": "giam-sat-giam-ho",
+    "question_text": "Cơ quan nào đăng ký giám sát việc giám hộ theo nơi cư trú?",
+    "claims": [
+      {
+        "text": "UBND cấp xã nơi cư trú của người được giám hộ thực hiện đăng ký.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 18,
+        "locator": "Điều 28a khoản 1, tr. PDF 18",
+        "anchor": "Ủy ban nhân dân cấp xã nơi cư trú của người được giám hộ thực hiện đăng ký giám sát việc giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "supervision-law-end-authority",
+    "record_version": "1",
+    "procedure_family_id": "giam-sat-giam-ho",
+    "question_text": "Chấm dứt giám sát việc giám hộ do UBND cấp xã nào thực hiện?",
+    "claims": [
+      {
+        "text": "UBND cấp xã đã đăng ký giám sát việc giám hộ thực hiện việc chấm dứt.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 18,
+        "locator": "Điều 28a khoản 2, tr. PDF 18",
+        "anchor": "Ủy ban nhân dân cấp xã đã đăng ký giám sát việc giám hộ thực hiện đăng ký chấm dứt giám sát việc giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "supervision-law-register-record",
+    "record_version": "1",
+    "procedure_family_id": "giam-sat-giam-ho",
+    "question_text": "Khi hồ sơ đăng ký giám sát đủ điều kiện, công chức ghi vào đâu và báo cáo ai?",
+    "claims": [
+      {
+        "text": "Công chức ghi vào Sổ hộ tịch và báo cáo Chủ tịch UBND cấp xã cấp trích lục.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 18,
+        "locator": "Điều 28b khoản 2, tr. PDF 18",
+        "anchor": "công chức tư pháp - hộ tịch ghi vào Sổ hộ tịch, báo cáo Chủ tịch Ủy ban nhân dân cấp xã cấp trích lục cho người yêu cầu."
+      }
+    ]
+  },
+  {
+    "key": "supervision-law-end-procedure",
+    "record_version": "1",
+    "procedure_family_id": "giam-sat-giam-ho",
+    "question_text": "Trình tự đăng ký chấm dứt giám sát việc giám hộ được thực hiện theo quy định nào?",
+    "claims": [
+      {
+        "text": "Thực hiện tương tự khoản 2 Điều 28b của Nghị định.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 18,
+        "locator": "Điều 28c khoản 2, tr. PDF 18",
+        "anchor": "Trình tự đăng ký chấm dứt giám sát việc giám hộ được thực hiện tương tự quy định tại khoản 2 Điều 28b của Nghị định này."
+      }
+    ]
+  },
+  {
+    "key": "supervision-law-forms-annex",
+    "record_version": "1",
+    "procedure_family_id": "giam-sat-giam-ho",
+    "question_text": "Các tờ khai, sổ và trích lục liên quan đến giám sát việc giám hộ được ban hành kèm theo đâu?",
+    "claims": [
+      {
+        "text": "Được ban hành theo Phụ lục kèm theo Nghị định.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 18,
+        "locator": "Điều 28c khoản 3, tr. PDF 18",
+        "anchor": "Tờ khai, các biểu mẫu Sổ, Trích lục hộ tịch liên quan đến đăng ký giám sát việc giám h ộ, đăng ký chấm dứt giám sát việc giám hộ được ban hành theo Phụ lục kèm theo Nghị định này."
+      }
+    ]
+  }
+]

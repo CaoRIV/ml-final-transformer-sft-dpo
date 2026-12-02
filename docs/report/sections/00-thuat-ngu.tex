@@ -1,0 +1,40 @@
+\chapter*{Bảng thuật ngữ}
+\phantomsection
+\addcontentsline{toc}{chapter}{Bảng thuật ngữ}
+
+\begingroup
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.29\textwidth}>{\raggedright\arraybackslash}p{0.67\textwidth}@{}}
+\toprule
+\textbf{Thuật ngữ} & \textbf{Ý nghĩa và cách dùng trong đề tài} \\
+\midrule
+\textbf{LLM}\newline Large Language Model & Mô hình ngôn ngữ lớn. Qwen2.5-1.5B-Instruct là mô hình nền của lượt SFT thí điểm; khác với mô hình ký tự nhỏ tự huấn luyện ở A.2. \\
+\addlinespace
+\textbf{Q, K, V}\newline Query, Key, Value & Truy vấn $Q$ so khớp với khóa $K$ để tính trọng số chú ý; giá trị $V$ là nội dung được lấy trung bình có trọng số. Mặt nạ nhân quả chặn các vị trí tương lai. \\
+\addlinespace
+\textbf{PE}\newline Positional Encoding & Mã hóa vị trí token. Mỗi cặp sin--cos cùng tần số biến một độ dịch vị trí thành phép quay trong hai chiều (B.3). \\
+\addlinespace
+\textbf{SFT}\newline Supervised Fine-Tuning & Tinh chỉnh có giám sát trên cặp câu hỏi--đáp mẫu. Mục tiêu ở D.3 là tăng xác suất các token của đáp án mẫu, không phải học từ nhãn so sánh hai đáp án. \\
+\addlinespace
+\textbf{LoRA}\newline Low-Rank Adaptation & Tinh chỉnh bằng cập nhật hạng thấp $\Delta W=(\alpha/r)BA$. Trọng số nền đóng băng; chỉ học hai ma trận nhỏ. Sau huấn luyện có thể gộp cập nhật vào lớp tuyến tính tương thích. \\
+\addlinespace
+\textbf{QLoRA}\newline Quantized LoRA & Dùng LoRA trên mô hình nền đã lượng tử hóa và đóng băng; adapter vẫn được học ở độ chính xác cao hơn. Lượt thí điểm dùng trọng số nền NF4 4 bit ở các lớp được lượng tử hóa. \\
+\addlinespace
+\textbf{NF4}\newline 4-bit NormalFloat & Kiểu biểu diễn 4 bit được thiết kế cho trọng số gần phân phối chuẩn. Lượng tử hóa kép còn nén các hệ số tỷ lệ; 4 bit không có nghĩa toàn bộ mô hình và trạng thái huấn luyện đều chiếm 4 bit mỗi tham số. \\
+\addlinespace
+\textbf{DPO}\newline Direct Preference Optimization & Tối ưu trực tiếp từ cặp đáp án được ưu tiên và không được ưu tiên cho cùng câu hỏi. Mất mát dùng chênh lệch log-tỷ số giữa chính sách đang học và mô hình tham chiếu cố định (A.4, B.5). \\
+\addlinespace
+\textbf{KL}\newline Kullback--Leibler divergence & Độ phân kỳ có hướng giữa hai phân phối. Trong dẫn xuất DPO, hạng $\beta\KL(\pi\|\pref)$ phạt chính sách $\pi$ lệch khỏi mô hình tham chiếu $\pref$. \\
+\addlinespace
+\textbf{NLL và PPL}\newline Negative Log-Likelihood; Perplexity & NLL là log-xác suất âm của quan sát. PPL là hàm mũ của NLL trung bình trên các token được chấm. Chỉ so sánh PPL trên cùng dữ liệu, tokenizer và quy tắc chấm; PPL thấp không chứng minh đáp án đúng nguồn. \\
+\addlinespace
+\textbf{MAC và FLOP}\newline Multiply--Accumulate; Floating-Point Operation & MAC là một phép nhân--cộng. Bài C.2 quy đổi 1 MAC thành 2 FLOP cho các tích ma trận, không tính toàn bộ chi phí huấn luyện. \\
+\addlinespace
+\textbf{QA}\newline Question--Answer & Một cặp câu hỏi--đáp, kèm nguồn đối chiếu ở D.2. Khác với một cặp ưu tiên ở D.4, gồm hai đáp án cho cùng câu hỏi và nhãn so sánh. \\
+\addlinespace
+\textbf{Train, validation, test} & Tập huấn luyện cập nhật trọng số; tập kiểm định chọn cấu hình; tập kiểm thử chỉ dùng đánh giá cuối. Ở Phần D, tập kiểm thử phải lấy từ khảo sát độc lập. \\
+\addlinespace
+\textbf{RAG}\newline Retrieval-Augmented Generation & Truy xuất văn bản khi nhận câu hỏi rồi đưa đoạn tìm được vào ngữ cảnh sinh đáp án. Báo cáo xem RAG là hướng cập nhật căn cứ pháp lý, chưa triển khai. \\
+\bottomrule
+\end{tabular}
+\endgroup

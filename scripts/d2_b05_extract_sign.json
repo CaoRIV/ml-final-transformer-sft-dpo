@@ -1,0 +1,542 @@
+[
+  {
+    "key": "b05-trich-luc-individual-form",
+    "record_version": "1",
+    "procedure_family_id": "trich-luc",
+    "question_text": "Cá nhân nộp trực tiếp hoặc qua bưu chính xin bản sao trích lục dùng biểu mẫu nào?",
+    "claims": [
+      {
+        "text": "Dùng Tờ khai đề nghị bản sao Trích lục hộ tịch theo mẫu.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 627,
+        "locator": "Mục 3.2, tr. PDF 627",
+        "anchor": "Tờ khai đề nghị bản sao Trích lục hộ tịch theo mẫu trong trường hợp người yêu cầu là cá nhân"
+      }
+    ]
+  },
+  {
+    "key": "b05-trich-luc-organization-reason",
+    "record_version": "1",
+    "procedure_family_id": "trich-luc",
+    "question_text": "Cơ quan, tổ chức xin bản sao trích lục theo đường giấy cần văn bản gì?",
+    "claims": [
+      {
+        "text": "Cần văn bản yêu cầu nêu rõ lý do.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 627,
+        "locator": "Mục 3.2, tr. PDF 627",
+        "anchor": "Văn bản yêu cầu cấp bản sao Trích lục hộ tịch, bản sao Giấy khai sinh nêu rõ lý do"
+      }
+    ]
+  },
+  {
+    "key": "b05-trich-luc-relative-authority",
+    "record_version": "1",
+    "procedure_family_id": "trich-luc",
+    "question_text": "Những người thân nào được miễn chứng thực văn bản ủy quyền khi xin trích lục?",
+    "claims": [
+      {
+        "text": "Ông bà, cha mẹ, con, vợ chồng, anh chị em ruột của người ủy quyền.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 628,
+        "locator": "Mục 3.2, tr. PDF 628",
+        "anchor": "ông, bà, cha, mẹ, con, vợ, chồng, anh, chị, em ruột của người ủy quyền thì văn bản ủy quyền không phải chứng thực."
+      }
+    ]
+  },
+  {
+    "key": "b05-trich-luc-postal-copies",
+    "record_version": "1",
+    "procedure_family_id": "trich-luc",
+    "question_text": "Gửi hồ sơ qua bưu chính thì giấy tờ phải xuất trình được gửi dạng nào?",
+    "claims": [
+      {
+        "text": "Gửi bản sao có chứng thực.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 629,
+        "locator": "Mục 3.2, tr. PDF 629",
+        "anchor": "phải gửi kèm theo bản sao có chứng thực các giấy tờ phải xuất trình"
+      }
+    ]
+  },
+  {
+    "key": "b05-trich-luc-result-counter-docs",
+    "record_version": "1",
+    "procedure_family_id": "trich-luc",
+    "question_text": "Chọn nhận kết quả tại Trung tâm/điểm tiếp nhận thì phải làm gì với thành phần hồ sơ?",
+    "claims": [
+      {
+        "text": "Phải xuất trình hoặc nộp giấy tờ thành phần.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 630,
+        "locator": "Mục 3.2, tr. PDF 630",
+        "anchor": "phải xuất trình/nộp các giấy tờ là thành phần hồ sơ theo quy định."
+      }
+    ]
+  },
+  {
+    "key": "b05-trich-luc-supplement-notice",
+    "record_version": "1",
+    "procedure_family_id": "trich-luc",
+    "question_text": "Thông báo bổ sung hồ sơ phải nêu rõ gì?",
+    "claims": [
+      {
+        "text": "Loại giấy tờ và nội dung cần bổ sung.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 632,
+        "locator": "B2(ii), tr. PDF 632",
+        "anchor": "nêu rõ loại giấy tờ, nội dung cần bổ sung"
+      }
+    ]
+  },
+  {
+    "key": "b05-trich-luc-delay-apology",
+    "record_version": "1",
+    "procedure_family_id": "trich-luc",
+    "question_text": "Không thể trả kết quả đúng hẹn thì phải lập gì?",
+    "claims": [
+      {
+        "text": "Phiếu xin lỗi và hẹn lại, nêu lý do chậm và thời gian hẹn.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 633,
+        "locator": "B3, tr. PDF 633",
+        "anchor": "lập Phiếu xin lỗi và hẹn lại ngày trả kết quả"
+      }
+    ]
+  },
+  {
+    "key": "b05-trich-luc-confirm-window",
+    "record_version": "1",
+    "procedure_family_id": "trich-luc",
+    "question_text": "Người yêu cầu có tối đa bao lâu xác nhận biểu mẫu điện tử?",
+    "claims": [
+      {
+        "text": "Tối đa một ngày.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 633,
+        "locator": "B3, tr. PDF 633",
+        "anchor": "xác nhận (tối đa một ngày)."
+      }
+    ]
+  },
+  {
+    "key": "b05-trich-luc-paper-form-agency",
+    "record_version": "1",
+    "procedure_family_id": "trich-luc",
+    "question_text": "Mục “Đã đăng ký tại” trên tờ khai ghi gì?",
+    "claims": [
+      {
+        "text": "Tên cơ quan đã đăng ký hộ tịch trước đây.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 637,
+        "locator": "Chú thích (5), tr. PDF 637",
+        "anchor": "Ghi rõ tên cơ quan đã đăng ký hộ tịch trước đây."
+      }
+    ]
+  },
+  {
+    "key": "b05-trich-luc-missing-agency",
+    "record_version": "1",
+    "procedure_family_id": "trich-luc",
+    "question_text": "Không có thông tin cơ quan đăng ký trước đây thì làm gì?",
+    "claims": [
+      {
+        "text": "Cung cấp thông tin khác phục vụ tra cứu.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 637,
+        "locator": "Chú thích (6), tr. PDF 637",
+        "anchor": "cung cấp bổ sung thông tin khác để phục vụ việc tra cứu."
+      }
+    ]
+  },
+  {
+    "key": "b05-trich-luc-copy-count",
+    "record_version": "1",
+    "procedure_family_id": "trich-luc",
+    "question_text": "Tờ khai yêu cầu ghi gì về số lượng bản sao?",
+    "claims": [
+      {
+        "text": "Ghi rõ số lượng bản sao đề nghị cấp.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 637,
+        "locator": "Chú thích (7), tr. PDF 637",
+        "anchor": "Ghi rõ số lượng bản sao đề nghị cấp."
+      }
+    ]
+  },
+  {
+    "key": "b05-trich-luc-online-delivery",
+    "record_version": "1",
+    "procedure_family_id": "trich-luc",
+    "question_text": "Kết quả trực tuyến có thể gửi về đâu?",
+    "claims": [
+      {
+        "text": "Kho dữ liệu cá nhân, email, thiết bị số hoặc điện thoại.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 638,
+        "locator": "Mục II (14), tr. PDF 638",
+        "anchor": "Kho quản lý dữ liệu của cá nhân/địa chỉ thư điện tử/thiết bị số/điện thoại"
+      }
+    ]
+  },
+  {
+    "key": "b05-trich-luc-timestamp",
+    "record_version": "1",
+    "procedure_family_id": "trich-luc",
+    "question_text": "Mẫu tương tác ghi nhận thời gian hoàn tất chi tiết nào?",
+    "claims": [
+      {
+        "text": "Giờ, phút, giây, ngày, tháng, năm.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 638,
+        "locator": "Ghi chú mẫu điện tử, tr. PDF 638",
+        "anchor": "ghi nhận thời gian (giờ, phút, giây, ngày, tháng, năm) hoàn tất"
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-legal-effect",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky",
+    "question_text": "Chữ ký đã chứng thực có giá trị gì?",
+    "claims": [
+      {
+        "text": "Chứng minh người yêu cầu đã ký và là căn cứ xác định trách nhiệm của người ký về nội dung.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 4,
+        "locator": "Điều 3 khoản 3, tr. PDF 4",
+        "anchor": "có giá trị chứng minh người yêu cầu chứng thực đã ký chữ ký đó, là căn cứ để xác định trách nhiệm của người ký"
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-representative",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky",
+    "question_text": "Ở nước ngoài, ai ký và đóng dấu việc chứng thực chữ ký?",
+    "claims": [
+      {
+        "text": "Viên chức ngoại giao hoặc lãnh sự ký chứng thực và đóng dấu Cơ quan đại diện.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 5,
+        "locator": "Điều 5 khoản 3, tr. PDF 5",
+        "anchor": "Viên chức ngoại giao, viên chức lãnh sự ký chứng thực và đóng dấu của Cơ quan đại diện."
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-outside-office",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky",
+    "question_text": "Những tình trạng nào cho phép chứng thực chữ ký ngoài trụ sở?",
+    "claims": [
+      {
+        "text": "Già yếu không đi lại được, tạm giữ/tạm giam, chấp hành án phạt tù hoặc lý do chính đáng khác.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 8,
+        "locator": "Điều 10 khoản 1, tr. PDF 8",
+        "anchor": "già yếu, không thể đi lại được, đang bị tạm giữ, tạm giam, thi hành án phạt tù hoặc có lý do chính đáng khác."
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-mandatory-attestation",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky",
+    "question_text": "Lời chứng có bắt buộc không?",
+    "claims": [
+      {
+        "text": "Có.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 8,
+        "locator": "Điều 12 khoản 1, tr. PDF 8",
+        "anchor": "Lời chứng là nội dung bắt buộc của Văn bản chứng thực."
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-register-sequence",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky",
+    "question_text": "Đổi sổ giữa năm thì số chứng thực ghi ra sao?",
+    "claims": [
+      {
+        "text": "Lấy số tiếp theo của sổ trước, không ghi lại từ 01.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 9,
+        "locator": "Điều 13 khoản 2, tr. PDF 9",
+        "anchor": "phải lấy số thứ tự tiếp theo của sổ trước, không được ghi từ số 01."
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-new-year",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky",
+    "question_text": "Sổ dùng tiếp sang năm sau bắt đầu số thế nào?",
+    "claims": [
+      {
+        "text": "Việc đầu tiên năm sau bắt đầu 01.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 9,
+        "locator": "Điều 13 khoản 2, tr. PDF 9",
+        "anchor": "chứng thực đầu tiên của năm sau sẽ ghi bắt đầu từ số 01"
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-register-code",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky",
+    "question_text": "Ký hiệu sổ chứng thực chữ ký/điểm chỉ là gì?",
+    "claims": [
+      {
+        "text": "SCT/CK,ĐC.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 10,
+        "locator": "Điều 13 khoản 4, tr. PDF 10",
+        "anchor": "Sổ chứng thực chữ ký/chứng thực điểm chỉ (SCT/CK,ĐC);"
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-retention",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky",
+    "question_text": "Hồ sơ chứng thực chữ ký thông thường lưu bao lâu?",
+    "claims": [
+      {
+        "text": "Lưu một bản trong 02 năm.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 10,
+        "locator": "Điều 14 khoản 2, tr. PDF 10",
+        "anchor": "phải lưu một bản giấy tờ, văn bản đã chứng thực; thời hạn lưu trữ là 02 (hai) năm."
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-expert-exception",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky",
+    "question_text": "Chứng thực chữ ký người giám định trên kết luận giám định có phải lưu không?",
+    "claims": [
+      {
+        "text": "Không.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 10,
+        "locator": "Điều 14 khoản 2, tr. PDF 10",
+        "anchor": "chứng thực chữ ký của người tiến hành giám định trong văn bản kết luận giám định tư pháp"
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-model-two",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky",
+    "question_text": "Mẫu lời chứng một người yêu cầu người ký cam đoan gì?",
+    "claims": [
+      {
+        "text": "Đã hiểu, tự chịu trách nhiệm nội dung và đã ký trước mặt người chứng thực.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 34,
+        "locator": "Mẫu số 2, tr. PDF 34",
+        "anchor": "cam đoan đã hiểu, tự chịu trách nhiệm về nội dung của giấy tờ, văn bản và đã ký"
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-nguoi-dich-collaborator-types",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Người đủ điều kiện có thể làm cộng tác viên dịch thuật cho những chủ thể nào?",
+    "claims": [
+      {
+        "text": "UBND cấp xã hoặc tổ chức hành nghề công chứng trong phạm vi cả nước.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 17,
+        "locator": "Điều 28 khoản 1, tr. PDF 17",
+        "anchor": "làm cộng tác viên dịch thuật của Ủy ban nhân dân cấp xã, tổ chức hành nghề công chứng trong phạm vi cả nước."
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-nguoi-dich-list-update",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Danh sách cộng tác viên đã duyệt được công khai/cập nhật thế nào?",
+    "claims": [
+      {
+        "text": "Niêm yết tại trụ sở và đăng tải, cập nhật thường xuyên trên cổng/trang Sở Tư pháp.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 17,
+        "locator": "Điều 28 khoản 3, tr. PDF 17",
+        "anchor": "niêm yết công khai danh sách cộng tác viên dịch thuật đã được Sở Tư pháp phê duyệt tại trụ sở"
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-nguoi-dich-specimen-witness",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Cộng tác viên UBND xã đăng ký chữ ký mẫu trước mặt ai?",
+    "claims": [
+      {
+        "text": "Chủ tịch UBND xã hoặc người được Chủ tịch ủy quyền.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 17,
+        "locator": "Điều 29, tr. PDF 17",
+        "anchor": "trước mặt Chủ tịch Ủy ban nhân dân cấp xã hoặc người được Chủ tịch Ủy ban nhân dân cấp xã ủy quyền"
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-nguoi-dich-collaborator-documents",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Cộng tác viên yêu cầu chứng thực phải xuất trình gì?",
+    "claims": [
+      {
+        "text": "Bản dịch và giấy tờ/văn bản cần dịch.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 18,
+        "locator": "Điều 31 khoản 1, tr. PDF 18",
+        "anchor": "phải xuất trình bản dịch và giấy tờ, văn bản cần dịch."
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-nguoi-dich-specimen-compare",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Trước chứng thực cho cộng tác viên, cán bộ phải làm gì với chữ ký?",
+    "claims": [
+      {
+        "text": "Đối chiếu chữ ký trên bản dịch với chữ ký mẫu.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 18,
+        "locator": "Điều 31 khoản 1, tr. PDF 18",
+        "anchor": "phải đối chiếu chữ ký của người dịch trên bản dịch với chữ ký mẫu"
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-nguoi-dich-self-sign",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Người tự dịch phải ký khi nào?",
+    "claims": [
+      {
+        "text": "Ký trước mặt người thực hiện chứng thực, trừ trường hợp khoản 3 Điều 24.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 18,
+        "locator": "Điều 31 khoản 2 điểm c, tr. PDF 18",
+        "anchor": "phải ký trước mặt người thực hiện chứng thực, trừ trường hợp quy định tại khoản 3 Điều 24"
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-nguoi-dich-pages-number",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Bản dịch từ hai trang phải được xử lý từng trang thế nào?",
+    "claims": [
+      {
+        "text": "Đánh số thứ tự và có chữ ký người dịch, người chứng thực.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 19,
+        "locator": "Điều 31 khoản 3, tr. PDF 19",
+        "anchor": "từng trang phải được đánh số thứ tự, có chữ ký của người dịch và người thực hiện chứng thực"
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-nguoi-dich-last-page",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Số lượng trang, tờ và lời chứng ghi ở đâu?",
+    "claims": [
+      {
+        "text": "Ở trang cuối hoặc trang liền sau trang cuối.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 19,
+        "locator": "Điều 31 khoản 3, tr. PDF 19",
+        "anchor": "ghi tại trang cuối của bản dịch hoặc trang liền sau trang cuối của bản dịch"
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-nguoi-dich-multi-sheet",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Bản dịch từ hai tờ phải làm gì?",
+    "claims": [
+      {
+        "text": "Đóng dấu giáp lai.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 19,
+        "locator": "Điều 31 khoản 3, tr. PDF 19",
+        "anchor": "nếu giấy tờ, văn bản có từ 02 tờ trở lên thì phải đóng dấu giáp lai."
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-nguoi-dich-diplomatic",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Viên chức ngoại giao/lãnh sự vừa dịch vừa chứng thực tại Cơ quan đại diện phải làm gì?",
+    "claims": [
+      {
+        "text": "Cam đoan dịch chính xác, ký, ghi rõ họ tên và đóng dấu cơ quan.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 19,
+        "locator": "Điều 31 khoản 4, tr. PDF 19",
+        "anchor": "phải cam đoan về việc đã dịch chính xác nội dung giấy tờ, văn bản; ký, ghi rõ họ tên và đóng dấu"
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-nguoi-dich-delay-writing",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Gia hạn chứng thực chữ ký người dịch cần hình thức thỏa thuận nào?",
+    "claims": [
+      {
+        "text": "Thỏa thuận bằng văn bản.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 19,
+        "locator": "Điều 33, tr. PDF 19",
+        "anchor": "có thể kéo dài hơn theo thỏa thuận bằng văn bản với người yêu cầu chứng thực."
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-nguoi-dich-certificate-code",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Số chứng thực của chữ ký người dịch dùng ký hiệu nào?",
+    "claims": [
+      {
+        "text": "SCT/CKND.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 40,
+        "locator": "Mẫu số 8, tr. PDF 40",
+        "anchor": "-SCT/CKND"
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-chu-ky-nguoi-dich-sample-wording",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Đã đăng ký chữ ký mẫu thì Mẫu số 8 bỏ cụm nào?",
+    "claims": [
+      {
+        "text": "Bỏ “trước mặt tôi”.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 40,
+        "locator": "Ghi chú (7) Mẫu số 8, tr. PDF 40",
+        "anchor": "bỏ cụm từ “trước mặt tôi”."
+      }
+    ]
+  }
+]

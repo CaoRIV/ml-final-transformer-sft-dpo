@@ -1,0 +1,14 @@
+{
+  "dataset_version": "d2-official-main-b04",
+  "base_recipes": "d2_main_b03_recipes.json",
+  "revisions": "d2_b03_rework_hung.json",
+  "additions": ["d2_b04_cert.json", "d2_b04_plan.json"],
+  "new_train_families": ["chung-thuc-chu-ky-nguoi-dich"],
+  "exclude_as_redundant": {
+    "hn633-1004884-6b85eadabe": "ks-reregister-online-declaration",
+    "hn633-1000689-7c2f539f85": "nhan-cha-me-con-a7-direct-forms",
+    "hn633-1000656-1dbf7efd89": "khai-tu-normal-death-notice-electronic",
+    "hn633-1004873-b6df20942a": "b03-tthn-doi-muc-dich",
+    "hn633-2000635-1f3345b54b": "trich-luc-163-organization-written-request"
+  }
+}

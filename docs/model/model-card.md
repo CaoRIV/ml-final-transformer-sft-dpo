@@ -4,10 +4,8 @@
 Cấu trúc theo *Model Cards for Model Reporting* (Mitchell và cộng sự).
 
 > **Trạng thái: CÓ ADAPTER PILOT, CHƯA CÓ MÔ HÌNH CUỐI.**
-> Đã chạy xong một lượt SFT pilot trên 24 QA đã duyệt, có adapter và số đo thật.
-> Chưa chạy trên tập chính, chưa chọn cấu hình, chưa đủ 5 seed, và **chưa huấn
-> luyện DPO**. Model card này ghi (a) những gì đã đo được, và (b) các ô còn trống,
-> đánh dấu `— chưa đo`.
+> Đã chọn cấu hình SFT pilot trên 24 QA đã duyệt và có kết quả 5 seed độc lập trên Kaggle.
+> Chưa chạy trên tập chính, chưa huấn luyện DPO và chưa đánh giá trên tập khảo sát.
 >
 > Không điền số vào các ô đó trước khi có lượt huấn luyện và đánh giá thật.
 
@@ -41,14 +39,12 @@ Hệ quả cho LoRA: trọng số Q là `1536 × 1536`, còn V là `256 × 1536`
 | Giai đoạn | Phương pháp | Trạng thái |
 |---|---|---|
 | SFT pilot (24 QA) | QLoRA NF4 double quant, FP16, adapter ở `q_proj` và `v_proj` | ✅ **đã chạy** |
-| SFT tập chính (394 QA) | như trên | **chưa chạy** |
+| SFT tập chính | như trên | **chưa chạy**; b05 chỉ là ứng viên |
 | Tối ưu ưu tiên | DPO, reference = checkpoint SFT cố định | **chưa huấn luyện** |
 
-**Cấu hình pilot đã chạy:** `r=8`, `alpha=16`, dropout 0, learning rate `1e-4`,
-batch 1, độ dài tối đa 512, 2 epoch, seed 41.
+**Cấu hình kiểm resume ban đầu:** `r=8`, `alpha=16`, LR `1e-4`, 2 epoch, seed 41.
 
-**Siêu tham số:** chọn trên **validation**, không dùng test. Hiện mới chạy **một**
-cấu hình, nên chưa có việc chọn nào diễn ra — giá trị cuối `— chưa chọn`.
+**Cấu hình chọn cho pilot:** `r=16`, `alpha=32`, LR `1e-4`, 2 epoch. Seed 40 so bốn cấu hình qua NLL trên cùng validation. Sau khi khóa cấu hình và epoch, huấn luyện độc lập seed 41–45. Các lượt giữ batch 1, dropout 0, độ dài tối đa 512. Không dùng test.
 
 **Số tham số học theo rank** (đã kiểm bằng `src/lora.py` trên meta tensor):
 
@@ -111,8 +107,8 @@ Xem [datasheet](../data/datasheet.md) để biết đầy đủ. Tóm lại:
 
 | Tập | Ngưỡng của đề | Hiện có |
 |---|---:|---:|
-| QA có trích dẫn | ≥ 2.000 | 24 ứng viên |
-| Kiểm thủ công | ≥ 20% (≥ 400) | **0 đã duyệt** |
+| QA có trích dẫn | ≥ 2.000 | 798 ứng viên b05; 24 QA pilot đã phát hành, nằm trong số này |
+| Kiểm thủ công | ≥ 20% (≥ 400) | 24/24 pilot đã duyệt; phiếu b05 chưa duyệt |
 | `USER_TEST` (khảo sát người thật) | bắt buộc | **0** |
 | Cặp ưu tiên DPO | ≥ 500, 2 người chấm độc lập | **0** |
 
@@ -163,7 +159,18 @@ Seed 41, 2/2 epoch, 1.235 token train và 388 token validation mỗi epoch; epoc
 pilot — **không** phải độ chính xác, không phải chỉ số D.5, và không so được với
 mô hình khác.
 
-### 4.2c. Hỏi thử adapter pilot — hai lỗi quan sát được
+**So cấu hình** (seed 40, epoch 2, trong số cấu hình đã thử):
+
+| Cấu hình | Validation NLL | Validation PPL |
+|---|---:|---:|
+| `rank16`: \(r=16,\ \alpha=32\), LR `1e-4` | **1,137449** | **3,118803** |
+| Baseline: \(r=8,\ \alpha=16\), LR `1e-4` | 1,247042 | 3,480035 |
+| `alpha8`: \(r=8,\ \alpha=8\), LR `1e-4` | 1,396099 | 4,039412 |
+| `lr-low`: \(r=8,\ \alpha=16\), LR `5e-5` | 1,490252 | 4,438215 |
+
+**Lặp cấu hình đã chọn ở epoch 2**, seed 41–45: NLL **1,130849 ± 0,002824**, PPL **3,098297 ± 0,008751** (trung bình ± SD mẫu; 388 token trên 6 QA validation). Dùng lại validation để đo độ dao động theo seed, không phải test độc lập hay khoảng tin cậy trên người dùng. Kết quả từ JSON Kaggle do nhóm gửi, không suy ra chất lượng câu trả lời.
+
+### 4.2c. Hỏi thử adapter rank 8 của lượt pilot ban đầu — hai lỗi quan sát được
 
 | # | Lỗi |
 |---|---|
@@ -227,8 +234,8 @@ trong danh mục của đề. Nhóm **chỉ thảo luận**, không triển khai
 
 | Hạng mục | Trạng thái |
 |---|---|
-| Peak VRAM cho SFT pilot | ✅ **đã đo**: allocated 2,402 GiB, reserved 2,725 GiB (Tesla T4, cấu hình §1.2). Là số của tiến trình, không phải tổng VRAM thiết bị |
-| Peak VRAM cho SFT tập chính | **chưa đo** (394 QA, chuỗi dài hơn) |
+| Peak VRAM cho SFT pilot | Tesla T4: lượt rank 8 cũ allocated 2,402 GiB / reserved 2,725 GiB; lượt chọn rank 16 allocated 2,412 GiB / reserved 2,723 GiB (epoch 2, seed 40). Đây là số đo PyTorch của tiến trình, không phải tổng VRAM thiết bị. |
+| Peak VRAM cho SFT tập chính | **chưa đo** |
 | Peak VRAM cho DPO | **chưa đo.** DPO cần giữ thêm reference policy |
 | Resume trên GPU thật | ✅ **đã kiểm**: resume từ `epoch-0001` tái lập đúng NLL/PPL epoch 2; chỉ hai trường peak VRAM lệch |
 | Độ dài ngữ cảnh | 512 token ở pilot; chuỗi dài nhất 197 (train) và 190 (validation) |
@@ -253,9 +260,9 @@ trong danh mục của đề. Nhóm **chỉ thảo luận**, không triển khai
 |---|---|
 | Môi trường CPU cục bộ (kiểm phần mềm) | Python 3.14.3, PyTorch 2.12.1+cpu, CUDA không khả dụng |
 | Môi trường GPU đã dùng (pilot D.3) | Tesla T4, Python 3.13.16, torch 2.11.0+cu130, CUDA 13.0; `transformers==4.57.6`, `peft==0.18.0`, `accelerate==1.12.0`, `bitsandbytes==0.48.2` |
-| Seed | 41 (pilot). Các seed còn lại **chưa chạy** |
-| Số lần chạy độc lập | ≥ 5 theo yêu cầu đề — hiện **1 seed**; resume không tính là seed thứ hai |
-| Toàn vẹn hiện vật | 4 SHA-256 khớp: manifest release-01, hai tệp Python trong ZIP mã, chat template tokenizer |
+| Seed | 40 để chọn cấu hình; 41–45 cho năm lượt huấn luyện độc lập với cấu hình đã khóa |
+| Số lần chạy độc lập | 5 trên pilot; chưa có trên tập chính. Resume rank 8 không tính vào 5 lượt |
+| Toàn vẹn hiện vật | Pilot-study: hash release-01, trainer, loader và runner khớp gói Kaggle; chưa kiểm trực tiếp file trọng số |
 
 **Đã kiểm trên CPU (không phải kết quả huấn luyện):** 7 test bộ nạp/mask qua; với
 một câu minh họa dùng tokenizer Qwen đúng revision: 71 token prompt bị che, giải mã

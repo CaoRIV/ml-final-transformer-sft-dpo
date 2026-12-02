@@ -42,20 +42,17 @@ Không có. Đây là bài tập học phần.
 
 | Tập | Nội dung | Nguồn | Ngưỡng của đề | Hiện có |
 |---|---|---|---:|---:|
-| `TRAIN` | QA có trích dẫn, sinh bán tự động từ chính văn | Văn bản quy phạm/hành chính công khai | — | 394 ứng viên |
+| `TRAIN` | QA có trích dẫn, sinh bán tự động từ chính văn | Văn bản quy phạm/hành chính công khai | — | 792 ứng viên b05 |
 | `VALIDATION` | Như train, tách hoàn toàn | Như train | — | 6 ứng viên |
 | `USER_TEST` | **Câu hỏi của người dùng thực**, thu qua khảo sát | Người tham gia có văn bản đồng ý | bắt buộc | **0** |
-| **Tổng QA** | | | **≥ 2.000** | **400 ứng viên** |
-| **Kiểm thủ công** | | | **≥ 20% (≥ 400)** | **24 đã duyệt** |
+| **Tổng QA** | | | **≥ 2.000** | **798 ứng viên b05** |
+| **Kiểm thủ công** | | | **≥ 20% (≥ 400)** | **24/24 pilot; 82/84 mẫu b03 đạt, 2 cần sửa; b05 chưa duyệt** |
 
 **Đã phát hành:** chỉ lô pilot v2 — 24 QA, duyệt 24/24, cổng trả `pilot_sft_ready`,
 đầu vào D.3 `release-valid` (18 train, 6 validation). Lô này đã dùng để chạy SFT
 pilot thật.
 
-**Tập chính (chưa phát hành):** mở rộng theo từng lô — b01 thêm 57 QA train, b02
-thêm 54, b03 thêm 265. Recipe nằm ở `scripts/d2_main_b0{1,2,3}_recipes.json`, nguồn
-bổ sung ở `docs/data/source-ledger-b03.json`. Các lô mới có cả câu **cần từ chối**
-hoặc nói rõ giới hạn nguồn.
+**Tập chính (chưa phát hành):** b01 thêm 57 QA train, b02 thêm 54, b03 thêm 265, b04 thêm 81, b05 thêm 317. [B05](README.md#tập-chính-d2--bản-chốt-ứng-viên-b05) giữ nguyên 481 câu của b04 và bổ sung câu từ nguồn D.1 cùng các điều khoản Bộ luật Dân sự về nhân thân và giám hộ. Câu dẫn phương án chỉ mô tả phương án, không xác nhận kênh đang vận hành. Không chuyển nhãn giữa các bản hoặc cộng số duyệt pilot và b03.
 
 **Lô pilot v1 (bản trước, giữ lại để tham chiếu):** 20 QA, 21 đoạn trích, 9 nguồn.
 Validator ngoại tuyến xác nhận 20/20 qua kiểm cấu trúc và 21/21 đoạn trích khớp bản
@@ -224,8 +221,8 @@ ghi ở [privacy-workflow.md](privacy-workflow.md).
 
 | # | Hạng mục | Trạng thái |
 |---|---|---|
-| 1 | ≥ 2.000 QA có trích dẫn | 400 ứng viên |
-| 2 | ≥ 20% kiểm thủ công bởi người thật | 24 đã duyệt |
+| 1 | ≥ 2.000 QA có trích dẫn | 798 ứng viên b05 |
+| 2 | ≥ 20% kiểm thủ công bởi người thật | 24/24 pilot; 82/84 mẫu b03 đạt; b05 chưa duyệt |
 | 3 | `USER_TEST` từ khảo sát người thật có consent | chưa có |
 | 4 | ≥ 500 cặp ưu tiên, 2 người chấm độc lập, có đo đồng thuận | chưa có |
 | 5 | Phát hành bộ nguồn huấn luyện (cổng D.2 chưa mở) | chưa |

@@ -59,9 +59,7 @@ Lấy **giấy bút**, giải lại từ đầu. Không chép. Giải xong thì 
 
 **Làm 3.1 và 3.2 trước.** Bốn cái sau chỉ cần đọc hiểu mạch.
 
-Khi cả 6 dòng đã điền → báo Hà để đổi trạng thái B từ "chưa duyệt" sang "đã duyệt"
-trong [ma trận yêu cầu](requirements-matrix.md) và bỏ dấu `Bản nháp` ở
-`part-b.tex` dòng 24 và 49.
+Nhóm đã xác nhận chốt Phần B; xem [ma trận yêu cầu](requirements-matrix.md). Các mục trên vẫn dùng để ôn vấn đáp hoặc ghi lại lượt tự rà. Phiếu này không ghi kết quả thay thành viên.
 
 ---
 

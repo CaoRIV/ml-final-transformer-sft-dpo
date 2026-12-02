@@ -1,4 +1,4 @@
-\section{Phần B --- Chứng minh lý thuyết}
+\chapter{Phần B --- Chứng minh lý thuyết}
 \label{sec:phan-b}
 
 Mục này chứng minh sáu mệnh đề của Đề tài 9 \cite[tr.~18]{de}. Mỗi mệnh đề nêu
@@ -6,11 +6,8 @@ giả thiết, kích thước các đối tượng, các bước suy luận và 
 không cần đầu vào của Phần~C. Mọi logarit là logarit tự nhiên. Ví dụ số trong mục
 này chỉ để minh họa.
 
-Bản độc lập của mục này nằm ở \texttt{docs/theory/part-b.tex} và biên dịch riêng
-được.
-
 %--------------------------------------------------------------------
-\subsection{B.1 --- Phương sai tích vô hướng và hệ số chia tỷ lệ}
+\section{B.1 --- Phương sai tích vô hướng và hệ số chia tỷ lệ}
 \label{sec:b1}
 
 \textbf{Mệnh đề.} Cho $d_k\ge 1$ và $q,k\in\R^{d_k}$. Giả sử toàn bộ $2d_k$ thành
@@ -19,7 +16,7 @@ $1$. Khi đó $\Var(q^\top k)=d_k$. Hệ số $1/\sqrt{d_k}$ giữ phương sai 
 chú ý đã chia tỷ lệ bằng $1$ trong mô hình giả thiết này
 \cite[§3.2.1, chú thích 4]{attention}.
 
-\subsubsection{Tính phương sai}
+\subsection{Tính phương sai}
 
 Đặt $Z_i=q_i k_i$ với $1\le i\le d_k$. Từ $\Var(q_i)=\E[q_i^2]-(\E[q_i])^2$ và
 $\E[q_i]=0$, suy ra $\E[q_i^2]=1$; tương tự $\E[k_i^2]=1$. Vì $q_i$ và $k_i$ độc
@@ -45,7 +42,7 @@ lần thứ nhất để tách $\E[q_ik_i]$ thành tích hai kỳ vọng, lần 
 hiệp phương sai giữa các chỉ số khác nhau. Chỉ giả thiết ``không tương quan'' là
 không đủ cho lần thứ nhất.
 
-\subsubsection{Vì sao điều này giúp giảm bão hòa softmax?}
+\subsection{Vì sao điều này giúp giảm bão hòa softmax?}
 
 Xét $m\ge2$ điểm chú ý $z_1,\ldots,z_m$ trong một hàng, với
 $s_i=e^{z_i}/\sum_{j=1}^m e^{z_j}$. Dùng quy tắc đạo hàm thương, với
@@ -80,7 +77,7 @@ và thu nhỏ mọi chênh lệch theo cùng hệ số khi $d_k>1$.
 vị. Giả thiết ở đây là một mô hình giả định tại khởi tạo.
 
 %--------------------------------------------------------------------
-\subsection{B.2 --- Tính đẳng biến hoán vị của self-attention}
+\section{B.2 --- Tính đẳng biến hoán vị của self-attention}
 \label{sec:b2}
 
 \textbf{Mệnh đề.} Xét self-attention không mã hóa vị trí, không mặt nạ, dùng cùng
@@ -91,7 +88,7 @@ $\Attn(PX)=P\Attn(X)$.
 Đây là tính \emph{đẳng biến} (equivariance): đầu ra đổi thứ tự theo đầu vào. Nó
 khác tính \emph{bất biến} (invariance), trong đó đầu ra không đổi.
 
-\subsubsection{Theo dõi phép hoán vị đến ma trận điểm}
+\subsection{Theo dõi phép hoán vị đến ma trận điểm}
 
 Dùng $W_Q,W_K\in\R^{\dmodel\times d_k}$ và $W_V\in\R^{\dmodel\times d_v}$, với
 $n,\dmodel,d_k,d_v>0$. Đặt
@@ -106,7 +103,7 @@ $Q'=PQ$, $K'=PK$, $V'=PV$, và do đó
   S'=\frac{(PQ)(PK)^\top}{\sqrt{d_k}}=P\,\frac{QK^\top}{\sqrt{d_k}}\,P^\top=PSP^\top.
 \]
 
-\subsubsection{Hoán vị đi qua softmax theo hàng}
+\subsection{Hoán vị đi qua softmax theo hàng}
 
 Chọn quy ước $(PX)_{i,:}=X_{\tau(i),:}$ với $\tau$ là song ánh trên
 $\{1,\ldots,n\}$. Khi đó $(PSP^\top)_{ij}=S_{\tau(i),\tau(j)}$ và
@@ -134,7 +131,7 @@ Trong chú ý nhiều đầu, lập luận trên đúng cho từng đầu. Ghép
 trưng rồi nhân bên phải với $W_O$ vẫn cho đúng phép hoán vị hàng, vì ghép các
 $PH_i$ bằng $P$ nhân với ma trận ghép các $H_i$.
 
-\subsubsection{Giới hạn: mặt nạ nhân quả phá đẳng biến}
+\subsection{Giới hạn: mặt nạ nhân quả phá đẳng biến}
 
 Với mặt nạ cộng $M\in(\R\cup\{-\infty\})^{n\times n}$ có ít nhất một vị trí không
 bị che ở mỗi hàng, đặt $\Attn_M(X)=\softmax_{\mathrm{row}}(S+M)V$. Lập luận trên
@@ -166,7 +163,7 @@ chiếu bằng $0$. Điều này hợp lệ: để bác bỏ một mệnh đề 
 và kết quả dương \eqref{eq:b2-mask} vẫn được giữ nguyên bên cạnh.
 
 %--------------------------------------------------------------------
-\subsection{B.3 --- Ma trận quay khối của mã hóa vị trí hình sin}
+\section{B.3 --- Ma trận quay khối của mã hóa vị trí hình sin}
 \label{sec:b3}
 
 \textbf{Mệnh đề.} Xét vector cột $\PE(p)\in\R^{2m}$ gồm $m\ge1$ cặp đầy đủ theo
@@ -176,7 +173,7 @@ $M_\Delta\in\R^{2m\times 2m}$ chỉ phụ thuộc độ dịch $\Delta$ (với h
 định) sao cho $\PE(p+\Delta)=M_\Delta\PE(p)$ với mọi $p$. Trong Transformer gốc,
 $\omega_i=10000^{-2i/\dmodel}$ \cite[§3.5]{attention}.
 
-\subsubsection{Chứng minh cho một cặp tọa độ}
+\subsection{Chứng minh cho một cặp tọa độ}
 
 Đặt $a=p\omega_i$ và $b=\Delta\omega_i$. Công thức cộng góc cho
 \begin{align*}
@@ -198,7 +195,7 @@ bằng $\cos b\sin b-\sin b\cos b=0$; định thức bằng $\cos^2 b+\sin^2 b=1
 \eqref{eq:b3-block} là ma trận quay --- theo quy ước vector cột $(\sin,\cos)^\top$,
 nó là phép quay góc $-b$ trong mặt phẳng tọa độ chuẩn.
 
-\subsubsection{Ghép các cặp thành vector đầy đủ}
+\subsection{Ghép các cặp thành vector đầy đủ}
 
 Lấy $M_\Delta=\diag(M_{\Delta,0},\ldots,M_{\Delta,m-1})$. Vì các khối ngoài đường
 chéo bằng $0$, phép nhân tác động riêng lên từng cặp tọa độ, đúng bằng
@@ -209,13 +206,12 @@ các tần số đã cố định, \emph{không} chứa $p$ --- đây là điề
 Kết quả cho thấy độ dịch cố định có \emph{biểu diễn tuyến tính} trên PE. Nó không
 khẳng định mô hình đã học được cách khai thác biểu diễn đó.
 
-\subsubsection{Phạm vi: mệnh đề cần số chiều chẵn}
+\subsection{Phạm vi: mệnh đề cần số chiều chẵn}
 \label{sec:b3-odd}
 
-Giả thiết ``$m$ cặp đầy đủ'' là điều kiện thực sự cần, không phải quy ước trình
-bày. Cài đặt \texttt{SinusoidalPositionEncoding} của nhóm chấp nhận $\dmodel$ lẻ:
-với $\dmodel=2m+1$, mã sinh $m+1$ tần số, đặt $\sin$ vào $m+1$ cột chỉ số chẵn và
-$\cos$ vào $m$ cột chỉ số lẻ, nên
+Giả thiết ``$m$ cặp đầy đủ'' là điều kiện của mệnh đề. Bộ mã hóa vị trí ở A.1
+vẫn hỗ trợ $\dmodel$ lẻ: với $\dmodel=2m+1$, mã sinh $m+1$ tần số, đặt $\sin$
+vào $m+1$ cột chỉ số chẵn và $\cos$ vào $m$ cột chỉ số lẻ, nên
 \[
   \PE(p)=\bigl(\sin p\omega_0,\ \cos p\omega_0,\ \ldots,\
                 \sin p\omega_{m-1},\ \cos p\omega_{m-1},\
@@ -267,7 +263,7 @@ chiều lẻ, cần bỏ tọa độ $\sin$ lẻ cặp hoặc đệm lên số c
 thiết kế, không phải hệ quả của chứng minh.
 
 %--------------------------------------------------------------------
-\subsection{B.4 --- Khởi tạo, hạng, số tham số và hợp nhất LoRA}
+\section{B.4 --- Khởi tạo, hạng, số tham số và hợp nhất LoRA}
 \label{sec:b4}
 
 \textbf{Thiết lập.} Lớp tuyến tính có $W\in\R^{d\times k}$ với $d,k\ge1$, đầu vào
@@ -276,7 +272,7 @@ với $r\ge1$ nguyên và $\alpha$ cố định. Không huấn luyện bias; n�
 $b\in\R^d$, nó được cộng như nhau trong cả hai cách tính. Đặt
 $\Delta W=(\alpha/r)BA$ và $W'=W+\Delta W$ \cite[§4.1--4.2]{lora}.
 
-\subsubsection{Khởi tạo không thay đổi lớp gốc}
+\subsection{Khởi tạo không thay đổi lớp gốc}
 
 Khi $B=0_{d\times r}$, mỗi phần tử $(BA)_{ij}=\sum_{a=1}^{r}B_{ia}A_{aj}$ bằng $0$
 bất kể giá trị của $A$. Do đó $\Delta W=0_{d\times k}$ và $W'=W$. Bài báo LoRA chọn
@@ -287,7 +283,7 @@ $\partial\mathcal L/\partial A\propto B^\top(\cdot)=0$ và
 $\partial\mathcal L/\partial B\propto(\cdot)(Ah)^\top=0$, nên adapter không bao giờ
 rời khỏi điểm $0$. Vì vậy một trong hai ma trận phải khác $0$ lúc khởi tạo.
 
-\subsubsection{Hạng của cập nhật bị chặn bởi $r$}
+\subsection{Hạng của cập nhật bị chặn bởi $r$}
 
 Xem $A$ là ánh xạ $\R^k\to\R^r$ và $B$ là ánh xạ $\R^r\to\R^d$. Với mọi $h$,
 $BAh=B(Ah)\in\im(B)$. Vì $\im(B)$ sinh bởi $r$ cột của $B$,
@@ -298,7 +294,7 @@ suy ra $\rank(\Delta W)\le r$. Mệnh đề chặn hạng của \emph{phần c�
 chặn hạng của $W'$: tổng của một ma trận hạng đầy và một ma trận hạng thấp nói
 chung vẫn hạng đầy.
 
-\subsubsection{Đếm tham số thực sự được huấn luyện}
+\subsection{Đếm tham số thực sự được huấn luyện}
 
 Học trực tiếp toàn bộ $W$ cần cập nhật $dk$ hệ số. Với LoRA, $A$ có $rk$ phần tử và
 $B$ có $dr$ phần tử; vì $W$, $\alpha$ và bias không được huấn luyện, số tham số cập
@@ -310,7 +306,7 @@ nhật là
 Số này nhỏ hơn $dk$ khi $r<dk/(d+k)$; tỷ lệ chính xác so với học cả $W$ là
 $r(d+k)/(dk)$. Đây không phải tổng dung lượng mô hình, vì vẫn cần lưu trọng số gốc.
 
-\subsubsection{Hợp nhất không thêm phép tính trong lan truyền xuôi}
+\subsection{Hợp nhất không thêm phép tính trong lan truyền xuôi}
 
 Trong suy luận xác định với adapter đã cố định, hai nhánh cho cùng ánh xạ như một
 lớp tuyến tính duy nhất:
@@ -329,18 +325,15 @@ giả thiết cùng kiểu thực thi lớp tuyến tính. Nó không bao gồm 
 không bảo đảm khớp từng bit trong số học dấu phẩy động, và không tự mở rộng thành
 kết luận về độ trễ khi đổi kernel hay tái lượng tử hóa.
 
-\subsubsection{Đối chiếu với cài đặt A.3}
+\subsection{Đối chiếu với cài đặt A.3}
 
-Bốn tiểu mệnh đề trên khớp từng dòng với \texttt{src/lora.py}: $B$ khởi tạo bằng
-\texttt{new\_zeros}; hệ số \texttt{scale = alpha / rank}; lớp nền gọi
-\texttt{requires\_grad\_(False)} nên cả weight và bias bị đóng băng, đúng giả thiết
-đếm tham số \eqref{eq:b4-count}; và \texttt{merge()} dùng
-\texttt{addmm\_(B, A, alpha=scale)} trên bản sao, cho đúng
-$W+(\alpha/r)BA$ với bias gốc, như \eqref{eq:b4-merge}. Cài đặt ràng buộc thêm
-$r\le\min(d,k)$, điều mà chứng minh không cần.
+Cài đặt LoRA ở A.3 khởi tạo $B=0$ và đóng băng cả trọng số lẫn bias của lớp nền,
+đúng giả thiết của \eqref{eq:b4-count}. Khi hợp nhất, cài đặt cộng
+$(\alpha/r)BA$ vào bản sao của $W$ và giữ bias gốc, như \eqref{eq:b4-merge}.
+Cài đặt còn giới hạn $r\le\min(d,k)$; chứng minh không cần giới hạn này.
 
 %--------------------------------------------------------------------
-\subsection{B.5 --- Nghiệm tối ưu có phạt KL và hàm mất mát DPO}
+\section{B.5 --- Nghiệm tối ưu có phạt KL và hàm mất mát DPO}
 \label{sec:b5}
 
 \textbf{Thiết lập.} Cố định câu hỏi $x$. Ký hiệu $R(x,y)$ là reward của đáp án $y$
@@ -352,7 +345,7 @@ $y\notin S_x$ có KL vô hạn nên không thể là nghiệm hữu hạn. Quy �
 số xác suất bằng $0$ trong KL bằng $0$. Theo
 \cite[§3--4, phương trình (1)--(7), Phụ lục A.1--A.2]{dpo}.
 
-\subsubsection{Xây dựng một phân phối ứng viên}
+\subsection{Xây dựng một phân phối ứng viên}
 
 Viết tắt $\pi_y=\pi(y\mid x)$, $q_y=\pref(y\mid x)$, $R_y=R(x,y)$ trên $S_x$. Hàm
 mục tiêu là
@@ -371,7 +364,7 @@ các số hạng dương hữu hạn, $0<Z(x)<\infty$. Định nghĩa
 và $\pi^*(y\mid x)=0$ ngoài $S_x$. Tổng tử số trên $S_x$ chính bằng $Z(x)$, nên
 $\pi^*$ là một phân phối, dương trên toàn bộ $S_x$.
 
-\subsubsection{Chứng minh tối ưu toàn cục và tính duy nhất}
+\subsection{Chứng minh tối ưu toàn cục và tính duy nhất}
 
 Ký hiệu $\pi_y^*=\pi^*(y\mid x)$. Từ \eqref{eq:b5-gibbs},
 $\log(\pi_y^*/q_y)=R_y/\beta-\log Z(x)$. Thế vào và dùng $\sum_y\pi_y=1$:
@@ -405,7 +398,7 @@ $\log(\pi_y^*/q_y)$ bị chặn. Đẳng thức \eqref{eq:b5-central} vẫn đú
 giá trị $+\infty$, cho mục tiêu $-\infty$ chứ không tạo hiệu $\infty-\infty$. Nếu
 reward không bị chặn, phải kiểm riêng việc chuẩn hóa và tính xác định của mục tiêu.
 
-\subsubsection{Từ Bradley--Terry tới xác suất ưu tiên}
+\subsection{Từ Bradley--Terry tới xác suất ưu tiên}
 
 Xét cặp $y_w,y_l\in S_x$ cho cùng $x$, trong đó $y_w$ được ưu tiên. Mô hình
 Bradley--Terry gán
@@ -426,7 +419,7 @@ Lấy hiệu giữa hai đáp án \emph{cùng} $x$, hai hạng $\beta\log Z(x)$ 
 tham chiếu. Bước triệt tiêu \emph{không} áp dụng cho hai đáp án của hai câu hỏi
 khác nhau --- đây là lý do dữ liệu ưu tiên phải ghép theo cùng một prompt.
 
-\subsubsection{Hợp lý cực đại theo chính sách tham số hóa}
+\subsection{Hợp lý cực đại theo chính sách tham số hóa}
 
 Dùng $\pi_\theta$ thay cho $\pi^*$ chưa biết trong \eqref{eq:b5-bt}. Hai đáp án của
 mỗi cặp phải có xác suất dương dưới \emph{cả} $\pi_\theta$ và $\pref$ để log-tỷ số
@@ -458,16 +451,15 @@ giảm.
 nhất của $\pi^*$ \emph{với reward đã cho} khi tối ưu trên các phân phối. Nó không
 phải tính duy nhất của tham số $\theta$ khi học từ hữu hạn cặp.
 
-\subsubsection{Đối chiếu với cài đặt A.4}
+\subsection{Đối chiếu với cài đặt A.4}
 
-Biểu thức \eqref{eq:b5-logit} khớp đúng \texttt{src/dpo.py}: mã tính
-\texttt{margin = (pw - pl) - (rw - rl)} rồi \texttt{-logsigmoid(beta * margin)
-.mean()}, tức $-\log\sigma(z_\theta)$ lấy trung bình trên các cặp, đúng
-\eqref{eq:b5-loss}. Ràng buộc $\beta$ hữu hạn và dương trong mã tương ứng với giả
-thiết $\beta>0$ ở đây.
+Hàm mất mát ở A.4 lấy hiệu log-xác suất giữa hai đáp án của chính sách trừ đi
+hiệu tương ứng của mô hình tham chiếu. Hàm nhân hiệu này với $\beta$ hữu hạn,
+dương, rồi lấy trung bình của log-sigmoid đổi dấu trên các cặp, đúng với
+\eqref{eq:b5-logit} và \eqref{eq:b5-loss}.
 
 %--------------------------------------------------------------------
-\subsection{B.6 --- Cross-entropy, KL và perplexity}
+\section{B.6 --- Cross-entropy, KL và perplexity}
 \label{sec:b6}
 
 \textbf{Thiết lập.} Phân phối dữ liệu cố định $\pdata$ và họ phân phối mô hình
@@ -476,7 +468,7 @@ mọi $y$ sao cho $\pdata(y)>0$ khi cần giá trị hữu hạn. Hạng tử c�
 được bỏ khỏi tổng; nếu $\pdata(y)>0$ nhưng $p_\theta(y)=0$ thì cả cross-entropy và
 KL đều là $+\infty$.
 
-\subsubsection{Phân rã cross-entropy kỳ vọng}
+\subsection{Phân rã cross-entropy kỳ vọng}
 
 Đặt $S=\{y:\pdata(y)>0\}$. Theo định nghĩa,
 \begin{align*}
@@ -500,7 +492,7 @@ cực tiểu đạt được):
 Trên miền đếm được, lập luận trừ hằng số vẫn dùng được khi $H(\pdata)$ hữu hạn.
 Không được lấy hiệu $\infty-\infty$ nếu entropy dữ liệu vô hạn.
 
-\subsubsection{Phiên bản có ngữ cảnh cho dự đoán token}
+\subsection{Phiên bản có ngữ cảnh cho dự đoán token}
 
 Ký hiệu $C$ là ngữ cảnh và $Y$ là token đích. Giữ phân phối của $C$ cố định, áp
 dụng \eqref{eq:b6-decomp} cho mỗi ngữ cảnh $c$ rồi lấy kỳ vọng:
@@ -514,7 +506,7 @@ trong đó $H_{\pdata}(Y\mid C)=\E_{C}[H(\pdata(\cdot\mid C))]$ không phụ thu
 hình và hữu hạn vì từ vựng hữu hạn. Đây là phát biểu tương ứng khi mô hình ngôn ngữ
 được huấn luyện dự đoán token tiếp theo theo ngữ cảnh đúng từ dữ liệu.
 
-\subsubsection{Từ log-xác suất trung bình theo token đến PPL}
+\subsection{Từ log-xác suất trung bình theo token đến PPL}
 
 Trên tập đánh giá, gọi $(c_t,y_t)$ là ngữ cảnh và token đích ở vị trí được chấm thứ
 $t$, tổng cộng $N>0$ token. Với logarit tự nhiên và xác suất dương tại các vị trí
@@ -532,7 +524,7 @@ token thấp hơn tương đương PPL thấp hơn \emph{trên cùng thiết l�
 \emph{Ví dụ minh họa.} Hai token có xác suất đúng $1/2$ và $1/8$ cho
 $\bar H=\tfrac12(\log 2+\log 8)=\log 4$ và $\PPL=4$.
 
-\subsubsection{Quy tắc tổng hợp và phân biệt với DPO}
+\subsection{Quy tắc tổng hợp và phân biệt với DPO}
 \label{sec:b6-agg}
 
 Khi cộng qua nhiều batch hoặc nhiều câu: cộng tổng log-xác suất âm rồi chia tổng số
@@ -553,9 +545,8 @@ là xác suất của \emph{một lựa chọn} trong mô hình Bradley--Terry
 \eqref{eq:b5-bt}, và chia cho $T$ sẽ thay đổi bài toán so sánh ưu tiên theo độ dài
 đáp án.
 
-\subsubsection{Đối chiếu với cài đặt A.2}
+\subsection{Đối chiếu với cài đặt A.2}
 
-Quy tắc ở Mục~\ref{sec:b6-agg} khớp \texttt{validation\_metrics} trong
-\texttt{src/char\_lm.py}: mã tích lũy \texttt{nll\_sum} ở \texttt{float64} với
-\texttt{reduction='sum'}, chia cho \texttt{token\_count} rồi mới lấy
-\texttt{math.exp}. Docstring ghi rõ ``không lấy trung bình PPL các batch''.
+Khi kiểm định A.2, cài đặt cộng dồn log-xác suất âm bằng số thực 64 bit,
+chia cho tổng số token được chấm rồi mới lấy hàm mũ. Cách tính này thực hiện
+quy tắc ở Mục~\ref{sec:b6-agg}, không lấy trung bình PPL theo batch.

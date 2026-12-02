@@ -1,0 +1,35 @@
+{
+  "dataset_version": "d2-official-main-b03-r2",
+  "items": [
+    {
+      "key": "khai-tu-normal-incomplete-notice",
+      "record_version": "2",
+      "procedure_family_id": "dang-ky-khai-tu",
+      "question_text": "Khi hồ sơ đăng ký khai tử cần bổ sung, cán bộ tiếp nhận phải nêu rõ những gì trong thông báo cho người nộp?",
+      "claims": [
+        {
+          "text": "Cán bộ tiếp nhận phải nêu rõ loại giấy tờ và nội dung cần bổ sung để người yêu cầu hoàn thiện hồ sơ.",
+          "evidence_id": "BTP-PL-163",
+          "page": 177,
+          "locator": "Mục 15, Thủ tục đăng ký khai tử, Trình tự thực hiện, điểm (ii), tr. 177",
+          "anchor": "(ii) r ờng hợp hồ s h a ầ , hợp l thì cán b tiếp nhận hồ s thông báo h ng ời yêu cầu b sung, hoàn thi n hồ s , nêu rõ i giấy tờ, n i dung cần b sung ng ời yêu cầu b sung, hoàn thi n."
+        }
+      ]
+    },
+    {
+      "key": "marriage-mobile-capacity",
+      "record_version": "2",
+      "procedure_family_id": "dang-ky-ket-hon",
+      "question_text": "Nếu một trong hai người bị mất năng lực hành vi dân sự thì hai người có đủ điều kiện đăng ký kết hôn lưu động không?",
+      "claims": [
+        {
+          "text": "Không. Đăng ký kết hôn lưu động có điều kiện là không bị mất năng lực hành vi dân sự. Nếu một bên bị mất năng lực hành vi dân sự thì hai người không đáp ứng điều kiện này.",
+          "evidence_id": "BTP-PL-163",
+          "page": 366,
+          "locator": "Mục 31, Đăng ký kết hôn lưu động, Yêu cầu, điều kiện thực hiện thủ tục hành chính, dòng «Không bị mất năng lực hành vi dân sự», tr. 366",
+          "anchor": "- Không ị ất năng ự h nh vi n sự;"
+        }
+      ]
+    }
+  ]
+}

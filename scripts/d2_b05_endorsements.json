@@ -1,0 +1,197 @@
+[
+  {
+    "key": "b05-753-public-information-at-offices",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky",
+    "question_text": "Đến trụ sở hỏi thủ tục chứng thực chữ ký, ngoài lịch làm việc tôi có thể xem công khai những thông tin nào?",
+    "claims": [
+      {
+        "text": "Cơ quan phải niêm yết lịch làm việc, thẩm quyền, thủ tục, thời gian giải quyết, phí và chi phí chứng thực tại trụ sở.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 8,
+        "locator": "Điều 10 khoản 3, tr. PDF 8",
+        "anchor": "phải niêm yết công khai lịch làm việc, thẩm quyền, thủ tục, thời gian giải quyết và phí18, chi phí chứng thực tại trụ sở của cơ quan, tổ chức."
+      }
+    ]
+  },
+  {
+    "key": "b05-753-register-running-number-new-volume",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky",
+    "question_text": "Sổ chứng thực chữ ký đã đầy giữa năm. Quyển tiếp theo có đánh lại số việc từ 01 như khi sang năm mới không?",
+    "claims": [
+      {
+        "text": "Không. Nếu chưa hết năm mà phải sang quyển khác thì lấy số thứ tự tiếp theo của quyển trước, không quay lại số 01.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 9,
+        "locator": "Điều 13 khoản 2, tr. PDF 9",
+        "anchor": "trường hợp chưa hết năm mà sử dụng sang sổ khác thì phải lấy số thứ tự tiếp theo của sổ trước, không được ghi từ số 01."
+      }
+    ]
+  },
+  {
+    "key": "b05-753-register-pagination",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky",
+    "question_text": "Khi xem sổ chứng thực bị xen một trang trắng, quy định về thứ tự trang và dấu giáp lai trong sổ nói gì?",
+    "claims": [
+      {
+        "text": "Các trang phải ghi liên tiếp theo thứ tự, không được bỏ trống và đóng dấu giáp lai từ trang đầu đến trang cuối sổ; sổ được thực hiện theo từng năm.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 9,
+        "locator": "Điều 13 khoản 1, tr. PDF 9",
+        "anchor": "Sổ chứng thực được viết liên tiếp theo thứ tự từng trang không được bỏ trống, phải đóng dấu giáp lai từ trang đầu đến trang cuối sổ và thực hiện theo từng năm."
+      }
+    ]
+  },
+  {
+    "key": "b05-753-digital-register-monthly-print",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-giao-dich",
+    "question_text": "Đơn vị đã dùng phần mềm ghi sổ chứng thực giao dịch. Về bản in của sổ, phải làm gì hằng tháng và vào cuối năm?",
+    "claims": [
+      {
+        "text": "Hằng tháng in, đóng thành sổ và đóng dấu giáp lai; đến hết ngày 31/12 ghép thành một sổ theo từng loại việc chứng thực trong năm.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 9,
+        "locator": "Điều 13 khoản 3, tr. PDF 9",
+        "anchor": "Định kỳ hàng tháng, cơ quan, tổ chức thực hiện chứng thực phải in và đóng thành sổ, đóng dấu giáp lai; đến hết ngày 31 tháng 12 hằng năm thì ghép chung thành 01 (một) sổ chứng thực theo từng loại việc chứng thực đã thực hiện trong 01 (một) năm."
+      }
+    ]
+  },
+  {
+    "key": "b05-753-translator-loss-liability",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Nếu bản dịch sai do lỗi của người dịch và làm người yêu cầu dịch bị thiệt hại, quy định có đặt ra nghĩa vụ bồi thường cho người dịch không?",
+    "claims": [
+      {
+        "text": "Có. Người dịch gây thiệt hại do lỗi của mình phải bồi thường theo quy định pháp luật.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 28,
+        "locator": "Điều 44 khoản 3, tr. PDF 28",
+        "anchor": "Trong trường hợp người dịch gây thiệt hại cho người yêu cầu dịch do lỗi của mình thì phải bồi thường theo quy định của pháp luật."
+      }
+    ]
+  },
+  {
+    "key": "b05-753-official-loss-liability",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-giao-dich",
+    "question_text": "Nếu người thực hiện chứng thực giao dịch gây thiệt hại do lỗi của họ, Điều 44 nêu những loại hậu quả trách nhiệm nào?",
+    "claims": [
+      {
+        "text": "Người thực hiện chứng thực gây thiệt hại do lỗi của mình bị xử lý kỷ luật, bồi thường theo quy định pháp luật.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 28,
+        "locator": "Điều 44 khoản 2, tr. PDF 28",
+        "anchor": "Trong trường hợp người thực hiện chứng thực gây thiệt hại cho cá nhân, tổ chức do lỗi của mình thì sẽ bị xử lý kỷ luật, bồi thường theo quy định của pháp luật."
+      }
+    ]
+  },
+  {
+    "key": "b05-753-single-request-center-dual-signature",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky",
+    "question_text": "Lời chứng chữ ký một người tại Trung tâm Phục vụ hành chính công có cần chữ ký của người tiếp nhận hồ sơ khi người thực hiện chứng thực đã ký và đóng dấu không?",
+    "claims": [
+      {
+        "text": "Có. Mẫu 03 có một phần để người tiếp nhận ký và ghi rõ họ tên; người thực hiện chứng thực ký, ghi rõ họ tên và đóng dấu ở phần riêng.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 35,
+        "locator": "Phụ lục, Mẫu 03, tr. PDF 35",
+        "anchor": "Người tiếp nhận hồ sơ ký, ghi rõ họ, tên Người thực hiện chứng thực ký, ghi rõ họ, tên và đóng dấu Ghi chú:"
+      }
+    ]
+  },
+  {
+    "key": "b05-753-neither-sign-nor-fingerprint-declaration",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky",
+    "question_text": "Mẫu lời chứng dành cho người không ký và cũng không điểm chỉ được vẫn ghi cam đoan nào của người đó?",
+    "claims": [
+      {
+        "text": "Mẫu 07 ghi người yêu cầu không thể ký, điểm chỉ nhưng cam đoan đã hiểu và tự chịu trách nhiệm về nội dung giấy tờ, văn bản.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 39,
+        "locator": "Phụ lục, Mẫu 07, tr. PDF 39",
+        "anchor": "không thể ký, điểm chỉ được nhưng cam đoan đã hiểu, tự chịu trách nhiệm về nội dung của giấy tờ, văn bản này."
+      }
+    ]
+  },
+  {
+    "key": "b05-753-division-all-heirs-statement",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Trong lời chứng văn bản phân chia di sản, ngoài chịu trách nhiệm về nội dung văn bản, những người phân chia còn cam đoan gì về người thừa kế?",
+    "claims": [
+      {
+        "text": "Những người có tên trong văn bản cam đoan không bỏ sót người thừa kế và chịu trách nhiệm trước pháp luật về nội dung văn bản phân chia di sản.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 45,
+        "locator": "Phụ lục, Mẫu 11, tr. PDF 45",
+        "anchor": "Các ông/bà có tên trên đã cam đoan không bỏ sót người thừa kế và chịu trách nhiệm trước pháp luật về nội dung của văn bản phân chia di sản."
+      }
+    ]
+  },
+  {
+    "key": "b05-753-division-number-originals-allocated",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Từ lời chứng phân chia di sản, tôi muốn đối chiếu số bản gốc mà từng người được cấp. Mẫu 11 ghi các thông tin nào về số bản?",
+    "claims": [
+      {
+        "text": "Mẫu có chỗ ghi tổng số bản gốc, số tờ và trang của mỗi bản, số bản cấp cho từng người và nơi lưu một bản.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 45,
+        "locator": "Phụ lục, Mẫu 11, tr. PDF 45",
+        "anchor": "Văn bản phân chia di sản này được lập thành …….. bản gốc (mỗi bản gốc gồm..... tờ, …..trang), cấp cho: + ……………………….bản; + ……………………….bản; + ……………………….bản; Lưu tại ......................01 (một) bản."
+      }
+    ]
+  },
+  {
+    "key": "b05-753-refusal-shared-signature-at-time",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-tu-choi-di-san",
+    "question_text": "Nhiều người cùng đứng tên văn bản từ chối nhận di sản. Lời chứng Mẫu 14 ghi nhận việc ký riêng trước đó hay cùng ký trước mặt người chứng thực?",
+    "claims": [
+      {
+        "text": "Mẫu 14 ghi tại thời điểm chứng thực những người từ chối minh mẫn, tự nguyện và đã cùng ký vào văn bản trước mặt người thực hiện chứng thực.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 51,
+        "locator": "Phụ lục, Mẫu 14, tr. PDF 51",
+        "anchor": "Tại thời điểm chứng thực, những người từ chối nhận di sản minh mẫn, nhận thức và làm chủ được hành vi của mình, tự nguyện từ chối nhận di sản và đã cùng ký (7) vào văn bản từ chối nhận di sản này trước mặt tôi."
+      }
+    ]
+  },
+  {
+    "key": "b05-753-testament-three-signature-methods",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-di-chuc",
+    "question_text": "Người lập di chúc vừa ký vừa điểm chỉ; trong lời chứng theo Mẫu 17 ghi một trong hai hay ghi cả hai?",
+    "claims": [
+      {
+        "text": "Ghi “ký và điểm chỉ”. Ghi chú phân biệt ba cách: ký thì ghi “ký”, điểm chỉ thì ghi “điểm chỉ”, làm cả hai thì ghi “ký và điểm chỉ”.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 57,
+        "locator": "Phụ lục, Mẫu 17, ghi chú (7), tr. PDF 57",
+        "anchor": "Nếu ký thì ghi “ký”, nếu điểm chỉ thì ghi “điểm chỉ”, nếu ký và điểm chỉ thì ghi “ký và điểm chỉ”."
+      }
+    ]
+  },
+  {
+    "key": "b05-753-testament-person-responsibility",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-di-chuc",
+    "question_text": "Lập di chúc có chứng thực có chuyển trách nhiệm về nội dung sang người chứng thực không, theo lời cam đoan tại Mẫu 17?",
+    "claims": [
+      {
+        "text": "Không. Mẫu lời chứng ghi người lập tự nguyện lập di chúc và tự cam đoan chịu trách nhiệm trước pháp luật về nội dung di chúc.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 57,
+        "locator": "Phụ lục, Mẫu 17, tr. PDF 57",
+        "anchor": "đã tự nguyện lập di chúc này và đã cam đoan chịu trách nhiệm trước pháp luật về nội dung của di chúc."
+      }
+    ]
+  }
+]

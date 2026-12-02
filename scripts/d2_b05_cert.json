@@ -1,0 +1,317 @@
+[
+  {
+    "key": "b05-chung-thuc-phan-chia-di-san-capacity",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Theo Phụ lục kèm Quyết định 858/QĐ-BTP, khi chứng thực văn bản phân chia di sản, Cán bộ phải xem xét sự tự nguyện, minh mẫn và năng lực nhận thức không?",
+    "claims": [
+      {
+        "text": "Chỉ thực hiện chứng thực khi hồ sơ đầy đủ và tại thời điểm chứng thực các bên tham gia phân chia di sản tự nguyện, minh mẫn, nhận thức và làm chủ được hành vi của mình.",
+        "evidence_id": "BTP-PL-858",
+        "page": 19,
+        "locator": "Phần II.B, thủ tục chứng thực văn bản phân chia di sản, tr. PDF 19",
+        "anchor": "19 - Trình tự thực hiện: + Người yêu cầu chứng thực xuất trình một trong các giấy tờ sau: Căn cước điện tử; bản chính hoặc bản sao của Thẻ căn cước công dân hoặc Thẻ căn cước hoặc Giấy chứng nhận căn cước hoặc Hộ chiếu hoặc giấy tờ xuất nhập cảnh hoặc giấy tờ có giá trị đi lại quốc tế còn giá trị sử dụng và nộp 01 bộ hồ sơ yêu cầu chứng thực. + Người thực hiện chứng thực (hoặc người tiếp nhận hồ sơ) kiểm tra giấy tờ trong hồ sơ yêu cầu chứng thực, nếu đầy đủ, tại thời điểm chứng thực các bên tham gia phân chia di sản tự nguyện, minh mẫn và nhận thức, làm chủ được hành vi của mình thì thực hiện chứng thực. + Các bên tham gia phân chia di sản phải ký trước mặt người thực hiện chứng thực, nếu văn bản phân chia di sản có từ 02 (hai) trang trở lên thì phải ký vào từng trang. Trường hợp người yêu cầu chứng thực nộp hồ sơ tại Trung tâm Phục vụ hành chính công cấp xã thì các bên tham gia phân chia di sản phải ký trước mặt người tiếp nhận hồ sơ. + Trường hợp người yêu cầu chứng thực không ký được thì phải điểm chỉ; nếu người đó không đọc được, không nghe được, không ký, không điểm chỉ được thì phải có 02 (hai) người làm chứng. Người làm chứng phải có đủ năng lực hành vi dân sự và không có quyền, lợi ích hoặc nghĩa vụ liên quan đến giao dịch. Người làm chứng do người yêu cầu chứng thực bố trí. Trường hợp người yêu cầu chứng thực không bố trí được thì đề nghị cơ quan thực hiện chứng thực chỉ định người làm chứng. + Người thực hiện chứng thực (hoặc người tiếp nhận hồ sơ) ghi lời chứng theo mẫu quy định. Trường hợp tiếp nhận hồ sơ tại Trung tâm Phục vụ hành chính công cấp xã thì người tiếp nhận hồ sơ ký vào từng trang của văn bản phân chia di sản và ký vào dưới lời chứng theo mẫu quy định. Người thực hiện chứng thực ký vào từng trang của văn bản phân chia di sản (nếu hồ sơ không được tiếp nhận qua Trung tâm Phục vụ hành chính công cấp xã), ký, ghi rõ họ tên, đóng dấu của cơ quan thực hiện chứng thực và ghi vào sổ chứng thực. Đối với văn bản phân chia di sản có từ 02 (hai) trang trở lên, thì từng trang phải được đánh số thứ tự, có chữ ký của người yêu cầu chứng thực và người thực hiện chứng thực; số lượng trang và lời chứng được ghi tại trang cuối của văn bản phân chia di sản. Trường hợp văn bản phân chia di sản có từ 02 (hai) tờ trở lên thì phải đóng dấu giáp lai. + Trong trường hợp người yêu cầu chứng thực không thông thạo tiếng Việt thì phải có người phiên dịch. Người phiên dịch phải là người có năng lực hành vi dân sự đầy đủ theo quy định của pháp luật, thông thạo tiếng Việt và ngôn ngữ mà người yêu cầu chứng thực sử dụng. Người phiên dịch do người yêu cầu chứng thực mời hoặc do cơ quan thực hiện chứng thực chỉ định. Thù lao phiên dịch do người yêu cầu chứng thực trả. Người phiên dịch có trách nhiệm dịch đầy đủ, chính xác nội dung của văn bản phân chia di sản, nội dung lời"
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-phan-chia-di-san-witness-capacity",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Theo Phụ lục kèm Quyết định 858/QĐ-BTP, khi chứng thực văn bản phân chia di sản, Người làm chứng cần điều kiện năng lực nào?",
+    "claims": [
+      {
+        "text": "Đủ năng lực hành vi dân sự.",
+        "evidence_id": "BTP-PL-858",
+        "page": 19,
+        "locator": "Phần II.B, thủ tục chứng thực văn bản phân chia di sản, tr. PDF 19",
+        "anchor": "19 - Trình tự thực hiện: + Người yêu cầu chứng thực xuất trình một trong các giấy tờ sau: Căn cước điện tử; bản chính hoặc bản sao của Thẻ căn cước công dân hoặc Thẻ căn cước hoặc Giấy chứng nhận căn cước hoặc Hộ chiếu hoặc giấy tờ xuất nhập cảnh hoặc giấy tờ có giá trị đi lại quốc tế còn giá trị sử dụng và nộp 01 bộ hồ sơ yêu cầu chứng thực. + Người thực hiện chứng thực (hoặc người tiếp nhận hồ sơ) kiểm tra giấy tờ trong hồ sơ yêu cầu chứng thực, nếu đầy đủ, tại thời điểm chứng thực các bên tham gia phân chia di sản tự nguyện, minh mẫn và nhận thức, làm chủ được hành vi của mình thì thực hiện chứng thực. + Các bên tham gia phân chia di sản phải ký trước mặt người thực hiện chứng thực, nếu văn bản phân chia di sản có từ 02 (hai) trang trở lên thì phải ký vào từng trang. Trường hợp người yêu cầu chứng thực nộp hồ sơ tại Trung tâm Phục vụ hành chính công cấp xã thì các bên tham gia phân chia di sản phải ký trước mặt người tiếp nhận hồ sơ. + Trường hợp người yêu cầu chứng thực không ký được thì phải điểm chỉ; nếu người đó không đọc được, không nghe được, không ký, không điểm chỉ được thì phải có 02 (hai) người làm chứng. Người làm chứng phải có đủ năng lực hành vi dân sự và không có quyền, lợi ích hoặc nghĩa vụ liên quan đến giao dịch. Người làm chứng do người yêu cầu chứng thực bố trí. Trường hợp người yêu cầu chứng thực không bố trí được thì đề nghị cơ quan thực hiện chứng thực chỉ định người làm chứng. + Người thực hiện chứng thực (hoặc người tiếp nhận hồ sơ) ghi lời chứng theo mẫu quy định. Trường hợp tiếp nhận hồ sơ tại Trung tâm Phục vụ hành chính công cấp xã thì người tiếp nhận hồ sơ ký vào từng trang của văn bản phân chia di sản và ký vào dưới lời chứng theo mẫu quy định. Người thực hiện chứng thực ký vào từng trang của văn bản phân chia di sản (nếu hồ sơ không được tiếp nhận qua Trung tâm Phục vụ hành chính công cấp xã), ký, ghi rõ họ tên, đóng dấu của cơ quan thực hiện chứng thực và ghi vào sổ chứng thực. Đối với văn bản phân chia di sản có từ 02 (hai) trang trở lên, thì từng trang phải được đánh số thứ tự, có chữ ký của người yêu cầu chứng thực và người thực hiện chứng thực; số lượng trang và lời chứng được ghi tại trang cuối của văn bản phân chia di sản. Trường hợp văn bản phân chia di sản có từ 02 (hai) tờ trở lên thì phải đóng dấu giáp lai. + Trong trường hợp người yêu cầu chứng thực không thông thạo tiếng Việt thì phải có người phiên dịch. Người phiên dịch phải là người có năng lực hành vi dân sự đầy đủ theo quy định của pháp luật, thông thạo tiếng Việt và ngôn ngữ mà người yêu cầu chứng thực sử dụng. Người phiên dịch do người yêu cầu chứng thực mời hoặc do cơ quan thực hiện chứng thực chỉ định. Thù lao phiên dịch do người yêu cầu chứng thực trả. Người phiên dịch có trách nhiệm dịch đầy đủ, chính xác nội dung của văn bản phân chia di sản, nội dung lời"
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-phan-chia-di-san-sign-center",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Theo Phụ lục kèm Quyết định 858/QĐ-BTP, khi chứng thực văn bản phân chia di sản, Tại Trung tâm, việc ký phải diễn ra trước mặt ai?",
+    "claims": [
+      {
+        "text": "Người tiếp nhận hồ sơ.",
+        "evidence_id": "BTP-PL-858",
+        "page": 19,
+        "locator": "Phần II.B, thủ tục chứng thực văn bản phân chia di sản, tr. PDF 19",
+        "anchor": "19 - Trình tự thực hiện: + Người yêu cầu chứng thực xuất trình một trong các giấy tờ sau: Căn cước điện tử; bản chính hoặc bản sao của Thẻ căn cước công dân hoặc Thẻ căn cước hoặc Giấy chứng nhận căn cước hoặc Hộ chiếu hoặc giấy tờ xuất nhập cảnh hoặc giấy tờ có giá trị đi lại quốc tế còn giá trị sử dụng và nộp 01 bộ hồ sơ yêu cầu chứng thực. + Người thực hiện chứng thực (hoặc người tiếp nhận hồ sơ) kiểm tra giấy tờ trong hồ sơ yêu cầu chứng thực, nếu đầy đủ, tại thời điểm chứng thực các bên tham gia phân chia di sản tự nguyện, minh mẫn và nhận thức, làm chủ được hành vi của mình thì thực hiện chứng thực. + Các bên tham gia phân chia di sản phải ký trước mặt người thực hiện chứng thực, nếu văn bản phân chia di sản có từ 02 (hai) trang trở lên thì phải ký vào từng trang. Trường hợp người yêu cầu chứng thực nộp hồ sơ tại Trung tâm Phục vụ hành chính công cấp xã thì các bên tham gia phân chia di sản phải ký trước mặt người tiếp nhận hồ sơ. + Trường hợp người yêu cầu chứng thực không ký được thì phải điểm chỉ; nếu người đó không đọc được, không nghe được, không ký, không điểm chỉ được thì phải có 02 (hai) người làm chứng. Người làm chứng phải có đủ năng lực hành vi dân sự và không có quyền, lợi ích hoặc nghĩa vụ liên quan đến giao dịch. Người làm chứng do người yêu cầu chứng thực bố trí. Trường hợp người yêu cầu chứng thực không bố trí được thì đề nghị cơ quan thực hiện chứng thực chỉ định người làm chứng. + Người thực hiện chứng thực (hoặc người tiếp nhận hồ sơ) ghi lời chứng theo mẫu quy định. Trường hợp tiếp nhận hồ sơ tại Trung tâm Phục vụ hành chính công cấp xã thì người tiếp nhận hồ sơ ký vào từng trang của văn bản phân chia di sản và ký vào dưới lời chứng theo mẫu quy định. Người thực hiện chứng thực ký vào từng trang của văn bản phân chia di sản (nếu hồ sơ không được tiếp nhận qua Trung tâm Phục vụ hành chính công cấp xã), ký, ghi rõ họ tên, đóng dấu của cơ quan thực hiện chứng thực và ghi vào sổ chứng thực. Đối với văn bản phân chia di sản có từ 02 (hai) trang trở lên, thì từng trang phải được đánh số thứ tự, có chữ ký của người yêu cầu chứng thực và người thực hiện chứng thực; số lượng trang và lời chứng được ghi tại trang cuối của văn bản phân chia di sản. Trường hợp văn bản phân chia di sản có từ 02 (hai) tờ trở lên thì phải đóng dấu giáp lai. + Trong trường hợp người yêu cầu chứng thực không thông thạo tiếng Việt thì phải có người phiên dịch. Người phiên dịch phải là người có năng lực hành vi dân sự đầy đủ theo quy định của pháp luật, thông thạo tiếng Việt và ngôn ngữ mà người yêu cầu chứng thực sử dụng. Người phiên dịch do người yêu cầu chứng thực mời hoặc do cơ quan thực hiện chứng thực chỉ định. Thù lao phiên dịch do người yêu cầu chứng thực trả. Người phiên dịch có trách nhiệm dịch đầy đủ, chính xác nội dung của văn bản phân chia di sản, nội dung lời"
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-phan-chia-di-san-officer",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Theo Phụ lục kèm Quyết định 858/QĐ-BTP, khi chứng thực văn bản phân chia di sản, Ngoài Trung tâm, cán bộ hoàn tất ký, dấu và sổ thế nào?",
+    "claims": [
+      {
+        "text": "Ký từng trang, ghi rõ họ tên, đóng dấu và ghi sổ.",
+        "evidence_id": "BTP-PL-858",
+        "page": 20,
+        "locator": "Phần II.B, thủ tục chứng thực văn bản phân chia di sản, tr. PDF 20",
+        "anchor": "20 chứng cho người yêu cầu chứng thực và ký vào từng trang văn bản phân chia di sản với tư cách là người phiên dịch. + Không yêu cầu người yêu cầu chứng thực nộp, xuất trình bản chính thức hoặc bản sao các giấy tờ, tài liệu mà các thông tin trong các giấy tờ, tài liệu đã có dữ liệu trong các cơ sở dữ liệu được cơ quan chủ quản cơ sở dữ liệu công bố. + Người thực hiện chứng thực khai thác, sử dụng thông tin đã có trong các cơ sở dữ liệu để thay thế thành phần hồ sơ giải quyết thủ tục hành chính. Trường hợp không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, không chính xác thì cơ quan, người có thẩm quyền tiếp nhận, giải quyết thủ tục hành chính yêu cầu cá nhân, tổ chức bổ sung thành phần hồ sơ để giải quyết thủ tục hành chính; đồng thời đề nghị cá nhân, tổ chức thực hiện cập nhật, điều chỉnh thông tin trong các cơ sở dữ liệu theo quy định của pháp luật. - Cách thức thực hiện: Nộp trực tiếp hoặc qua dịch vụ bưu chính hoặc trực tuyến trên môi trường điện tử. Việc chứng thực các giao dịch liên quan đến quyền của người sử dụng đất được thực hiện tại Ủy ban nhân dân cấp xã nơi có đất, việc chứng thực các giao dịch về nhà ở được thực hiện tại Ủy ban nhân dân cấp xã nơi có nhà. - Thành phần, số lượng hồ sơ: Người yêu cầu chứng thực nộp 01 bộ hồ sơ yêu cầu chứng thực, gồm các giấy tờ sau đây: + Dự thảo văn bản phân chia di sản; + Bản chính hoặc bản sao có chứng thực hoặc bản sao điện tử được chứng thực từ bản chính của giấy chứng nhận quyền sở hữu, quyền sử dụng hoặc giấy tờ thay thế được pháp luật quy định đối với tài sản mà pháp luật quy định phải đăng ký quyền sở hữu, quyền sử dụng trong trường hợp văn bản phân chia di sản liên quan đến tài sản đó. Trường hợp nộp hồ sơ trực tiếp, người yêu cầu chứng thực có thể nộp bản sao kèm xuất trình bản chính để đối chiếu (Không yêu cầu người yêu cầu chứng thực nộp giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất khi người tiếp nhận, giải quyết thủ tục hành chính khai thác được thông tin trên Cơ sở dữ liệu quốc gia về đất đai, giai đoạn đầu áp dụng đối với đất ở). - Thời hạn giải quyết: Không quá 02 (hai) ngày làm việc, kể từ ngày nhận đủ hồ sơ yêu cầu chứng thực hoặc có thể kéo dài hơn theo thỏa thuận bằng văn bản với người yêu cầu chứng thực. Trường hợp kéo dài thời hạn giải quyết thì người tiếp nhận hồ sơ phải có phiếu hẹn ghi rõ thời gian (giờ, ngày) trả kết quả cho người yêu cầu chứng thực. - Đối tượng thực hiện thủ tục hành chính: Cá nhân, tổ chức. - Cơ quan thực hiện thủ tục hành chính: Ủy ban nhân dân cấp xã."
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-phan-chia-di-san-page-number",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Theo Phụ lục kèm Quyết định 858/QĐ-BTP, khi chứng thực văn bản phân chia di sản, Văn bản nhiều trang có phải đánh số từng trang?",
+    "claims": [
+      {
+        "text": "Nếu văn bản có từ hai trang trở lên, từng trang phải được đánh số theo thứ tự.",
+        "evidence_id": "BTP-PL-858",
+        "page": 20,
+        "locator": "Phần II.B, thủ tục chứng thực văn bản phân chia di sản, tr. PDF 20",
+        "anchor": "20 chứng cho người yêu cầu chứng thực và ký vào từng trang văn bản phân chia di sản với tư cách là người phiên dịch. + Không yêu cầu người yêu cầu chứng thực nộp, xuất trình bản chính thức hoặc bản sao các giấy tờ, tài liệu mà các thông tin trong các giấy tờ, tài liệu đã có dữ liệu trong các cơ sở dữ liệu được cơ quan chủ quản cơ sở dữ liệu công bố. + Người thực hiện chứng thực khai thác, sử dụng thông tin đã có trong các cơ sở dữ liệu để thay thế thành phần hồ sơ giải quyết thủ tục hành chính. Trường hợp không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, không chính xác thì cơ quan, người có thẩm quyền tiếp nhận, giải quyết thủ tục hành chính yêu cầu cá nhân, tổ chức bổ sung thành phần hồ sơ để giải quyết thủ tục hành chính; đồng thời đề nghị cá nhân, tổ chức thực hiện cập nhật, điều chỉnh thông tin trong các cơ sở dữ liệu theo quy định của pháp luật. - Cách thức thực hiện: Nộp trực tiếp hoặc qua dịch vụ bưu chính hoặc trực tuyến trên môi trường điện tử. Việc chứng thực các giao dịch liên quan đến quyền của người sử dụng đất được thực hiện tại Ủy ban nhân dân cấp xã nơi có đất, việc chứng thực các giao dịch về nhà ở được thực hiện tại Ủy ban nhân dân cấp xã nơi có nhà. - Thành phần, số lượng hồ sơ: Người yêu cầu chứng thực nộp 01 bộ hồ sơ yêu cầu chứng thực, gồm các giấy tờ sau đây: + Dự thảo văn bản phân chia di sản; + Bản chính hoặc bản sao có chứng thực hoặc bản sao điện tử được chứng thực từ bản chính của giấy chứng nhận quyền sở hữu, quyền sử dụng hoặc giấy tờ thay thế được pháp luật quy định đối với tài sản mà pháp luật quy định phải đăng ký quyền sở hữu, quyền sử dụng trong trường hợp văn bản phân chia di sản liên quan đến tài sản đó. Trường hợp nộp hồ sơ trực tiếp, người yêu cầu chứng thực có thể nộp bản sao kèm xuất trình bản chính để đối chiếu (Không yêu cầu người yêu cầu chứng thực nộp giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất khi người tiếp nhận, giải quyết thủ tục hành chính khai thác được thông tin trên Cơ sở dữ liệu quốc gia về đất đai, giai đoạn đầu áp dụng đối với đất ở). - Thời hạn giải quyết: Không quá 02 (hai) ngày làm việc, kể từ ngày nhận đủ hồ sơ yêu cầu chứng thực hoặc có thể kéo dài hơn theo thỏa thuận bằng văn bản với người yêu cầu chứng thực. Trường hợp kéo dài thời hạn giải quyết thì người tiếp nhận hồ sơ phải có phiếu hẹn ghi rõ thời gian (giờ, ngày) trả kết quả cho người yêu cầu chứng thực. - Đối tượng thực hiện thủ tục hành chính: Cá nhân, tổ chức. - Cơ quan thực hiện thủ tục hành chính: Ủy ban nhân dân cấp xã."
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-phan-chia-di-san-page-last",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Theo Phụ lục kèm Quyết định 858/QĐ-BTP, khi chứng thực văn bản phân chia di sản, Số lượng trang và lời chứng ghi ở đâu?",
+    "claims": [
+      {
+        "text": "Trang cuối.",
+        "evidence_id": "BTP-PL-858",
+        "page": 20,
+        "locator": "Phần II.B, thủ tục chứng thực văn bản phân chia di sản, tr. PDF 20",
+        "anchor": "20 chứng cho người yêu cầu chứng thực và ký vào từng trang văn bản phân chia di sản với tư cách là người phiên dịch. + Không yêu cầu người yêu cầu chứng thực nộp, xuất trình bản chính thức hoặc bản sao các giấy tờ, tài liệu mà các thông tin trong các giấy tờ, tài liệu đã có dữ liệu trong các cơ sở dữ liệu được cơ quan chủ quản cơ sở dữ liệu công bố. + Người thực hiện chứng thực khai thác, sử dụng thông tin đã có trong các cơ sở dữ liệu để thay thế thành phần hồ sơ giải quyết thủ tục hành chính. Trường hợp không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, không chính xác thì cơ quan, người có thẩm quyền tiếp nhận, giải quyết thủ tục hành chính yêu cầu cá nhân, tổ chức bổ sung thành phần hồ sơ để giải quyết thủ tục hành chính; đồng thời đề nghị cá nhân, tổ chức thực hiện cập nhật, điều chỉnh thông tin trong các cơ sở dữ liệu theo quy định của pháp luật. - Cách thức thực hiện: Nộp trực tiếp hoặc qua dịch vụ bưu chính hoặc trực tuyến trên môi trường điện tử. Việc chứng thực các giao dịch liên quan đến quyền của người sử dụng đất được thực hiện tại Ủy ban nhân dân cấp xã nơi có đất, việc chứng thực các giao dịch về nhà ở được thực hiện tại Ủy ban nhân dân cấp xã nơi có nhà. - Thành phần, số lượng hồ sơ: Người yêu cầu chứng thực nộp 01 bộ hồ sơ yêu cầu chứng thực, gồm các giấy tờ sau đây: + Dự thảo văn bản phân chia di sản; + Bản chính hoặc bản sao có chứng thực hoặc bản sao điện tử được chứng thực từ bản chính của giấy chứng nhận quyền sở hữu, quyền sử dụng hoặc giấy tờ thay thế được pháp luật quy định đối với tài sản mà pháp luật quy định phải đăng ký quyền sở hữu, quyền sử dụng trong trường hợp văn bản phân chia di sản liên quan đến tài sản đó. Trường hợp nộp hồ sơ trực tiếp, người yêu cầu chứng thực có thể nộp bản sao kèm xuất trình bản chính để đối chiếu (Không yêu cầu người yêu cầu chứng thực nộp giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất khi người tiếp nhận, giải quyết thủ tục hành chính khai thác được thông tin trên Cơ sở dữ liệu quốc gia về đất đai, giai đoạn đầu áp dụng đối với đất ở). - Thời hạn giải quyết: Không quá 02 (hai) ngày làm việc, kể từ ngày nhận đủ hồ sơ yêu cầu chứng thực hoặc có thể kéo dài hơn theo thỏa thuận bằng văn bản với người yêu cầu chứng thực. Trường hợp kéo dài thời hạn giải quyết thì người tiếp nhận hồ sơ phải có phiếu hẹn ghi rõ thời gian (giờ, ngày) trả kết quả cho người yêu cầu chứng thực. - Đối tượng thực hiện thủ tục hành chính: Cá nhân, tổ chức. - Cơ quan thực hiện thủ tục hành chính: Ủy ban nhân dân cấp xã."
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-phan-chia-di-san-cross-seal",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Theo Phụ lục kèm Quyết định 858/QĐ-BTP, khi chứng thực văn bản phân chia di sản, Văn bản từ hai tờ có phải đóng dấu giáp lai?",
+    "claims": [
+      {
+        "text": "Văn bản phân chia di sản có từ hai tờ trở lên phải đóng dấu giáp lai; số tờ khác với số trang in.",
+        "evidence_id": "BTP-PL-858",
+        "page": 20,
+        "locator": "Phần II.B, thủ tục chứng thực văn bản phân chia di sản, tr. PDF 20",
+        "anchor": "20 chứng cho người yêu cầu chứng thực và ký vào từng trang văn bản phân chia di sản với tư cách là người phiên dịch. + Không yêu cầu người yêu cầu chứng thực nộp, xuất trình bản chính thức hoặc bản sao các giấy tờ, tài liệu mà các thông tin trong các giấy tờ, tài liệu đã có dữ liệu trong các cơ sở dữ liệu được cơ quan chủ quản cơ sở dữ liệu công bố. + Người thực hiện chứng thực khai thác, sử dụng thông tin đã có trong các cơ sở dữ liệu để thay thế thành phần hồ sơ giải quyết thủ tục hành chính. Trường hợp không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, không chính xác thì cơ quan, người có thẩm quyền tiếp nhận, giải quyết thủ tục hành chính yêu cầu cá nhân, tổ chức bổ sung thành phần hồ sơ để giải quyết thủ tục hành chính; đồng thời đề nghị cá nhân, tổ chức thực hiện cập nhật, điều chỉnh thông tin trong các cơ sở dữ liệu theo quy định của pháp luật. - Cách thức thực hiện: Nộp trực tiếp hoặc qua dịch vụ bưu chính hoặc trực tuyến trên môi trường điện tử. Việc chứng thực các giao dịch liên quan đến quyền của người sử dụng đất được thực hiện tại Ủy ban nhân dân cấp xã nơi có đất, việc chứng thực các giao dịch về nhà ở được thực hiện tại Ủy ban nhân dân cấp xã nơi có nhà. - Thành phần, số lượng hồ sơ: Người yêu cầu chứng thực nộp 01 bộ hồ sơ yêu cầu chứng thực, gồm các giấy tờ sau đây: + Dự thảo văn bản phân chia di sản; + Bản chính hoặc bản sao có chứng thực hoặc bản sao điện tử được chứng thực từ bản chính của giấy chứng nhận quyền sở hữu, quyền sử dụng hoặc giấy tờ thay thế được pháp luật quy định đối với tài sản mà pháp luật quy định phải đăng ký quyền sở hữu, quyền sử dụng trong trường hợp văn bản phân chia di sản liên quan đến tài sản đó. Trường hợp nộp hồ sơ trực tiếp, người yêu cầu chứng thực có thể nộp bản sao kèm xuất trình bản chính để đối chiếu (Không yêu cầu người yêu cầu chứng thực nộp giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất khi người tiếp nhận, giải quyết thủ tục hành chính khai thác được thông tin trên Cơ sở dữ liệu quốc gia về đất đai, giai đoạn đầu áp dụng đối với đất ở). - Thời hạn giải quyết: Không quá 02 (hai) ngày làm việc, kể từ ngày nhận đủ hồ sơ yêu cầu chứng thực hoặc có thể kéo dài hơn theo thỏa thuận bằng văn bản với người yêu cầu chứng thực. Trường hợp kéo dài thời hạn giải quyết thì người tiếp nhận hồ sơ phải có phiếu hẹn ghi rõ thời gian (giờ, ngày) trả kết quả cho người yêu cầu chứng thực. - Đối tượng thực hiện thủ tục hành chính: Cá nhân, tổ chức. - Cơ quan thực hiện thủ tục hành chính: Ủy ban nhân dân cấp xã."
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-phan-chia-di-san-interpreter-content",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Theo Phụ lục kèm Quyết định 858/QĐ-BTP, khi chứng thực văn bản phân chia di sản, Phiên dịch phải dịch phần nào?",
+    "claims": [
+      {
+        "text": "Nội dung văn bản và lời chứng.",
+        "evidence_id": "BTP-PL-858",
+        "page": 20,
+        "locator": "Phần II.B, thủ tục chứng thực văn bản phân chia di sản, tr. PDF 20",
+        "anchor": "20 chứng cho người yêu cầu chứng thực và ký vào từng trang văn bản phân chia di sản với tư cách là người phiên dịch. + Không yêu cầu người yêu cầu chứng thực nộp, xuất trình bản chính thức hoặc bản sao các giấy tờ, tài liệu mà các thông tin trong các giấy tờ, tài liệu đã có dữ liệu trong các cơ sở dữ liệu được cơ quan chủ quản cơ sở dữ liệu công bố. + Người thực hiện chứng thực khai thác, sử dụng thông tin đã có trong các cơ sở dữ liệu để thay thế thành phần hồ sơ giải quyết thủ tục hành chính. Trường hợp không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, không chính xác thì cơ quan, người có thẩm quyền tiếp nhận, giải quyết thủ tục hành chính yêu cầu cá nhân, tổ chức bổ sung thành phần hồ sơ để giải quyết thủ tục hành chính; đồng thời đề nghị cá nhân, tổ chức thực hiện cập nhật, điều chỉnh thông tin trong các cơ sở dữ liệu theo quy định của pháp luật. - Cách thức thực hiện: Nộp trực tiếp hoặc qua dịch vụ bưu chính hoặc trực tuyến trên môi trường điện tử. Việc chứng thực các giao dịch liên quan đến quyền của người sử dụng đất được thực hiện tại Ủy ban nhân dân cấp xã nơi có đất, việc chứng thực các giao dịch về nhà ở được thực hiện tại Ủy ban nhân dân cấp xã nơi có nhà. - Thành phần, số lượng hồ sơ: Người yêu cầu chứng thực nộp 01 bộ hồ sơ yêu cầu chứng thực, gồm các giấy tờ sau đây: + Dự thảo văn bản phân chia di sản; + Bản chính hoặc bản sao có chứng thực hoặc bản sao điện tử được chứng thực từ bản chính của giấy chứng nhận quyền sở hữu, quyền sử dụng hoặc giấy tờ thay thế được pháp luật quy định đối với tài sản mà pháp luật quy định phải đăng ký quyền sở hữu, quyền sử dụng trong trường hợp văn bản phân chia di sản liên quan đến tài sản đó. Trường hợp nộp hồ sơ trực tiếp, người yêu cầu chứng thực có thể nộp bản sao kèm xuất trình bản chính để đối chiếu (Không yêu cầu người yêu cầu chứng thực nộp giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất khi người tiếp nhận, giải quyết thủ tục hành chính khai thác được thông tin trên Cơ sở dữ liệu quốc gia về đất đai, giai đoạn đầu áp dụng đối với đất ở). - Thời hạn giải quyết: Không quá 02 (hai) ngày làm việc, kể từ ngày nhận đủ hồ sơ yêu cầu chứng thực hoặc có thể kéo dài hơn theo thỏa thuận bằng văn bản với người yêu cầu chứng thực. Trường hợp kéo dài thời hạn giải quyết thì người tiếp nhận hồ sơ phải có phiếu hẹn ghi rõ thời gian (giờ, ngày) trả kết quả cho người yêu cầu chứng thực. - Đối tượng thực hiện thủ tục hành chính: Cá nhân, tổ chức. - Cơ quan thực hiện thủ tục hành chính: Ủy ban nhân dân cấp xã."
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-phan-chia-di-san-interpreter-sign",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Theo Phụ lục kèm Quyết định 858/QĐ-BTP, khi chứng thực văn bản phân chia di sản, Phiên dịch ký ở đâu?",
+    "claims": [
+      {
+        "text": "Từng trang văn bản.",
+        "evidence_id": "BTP-PL-858",
+        "page": 20,
+        "locator": "Phần II.B, thủ tục chứng thực văn bản phân chia di sản, tr. PDF 20",
+        "anchor": "20 chứng cho người yêu cầu chứng thực và ký vào từng trang văn bản phân chia di sản với tư cách là người phiên dịch. + Không yêu cầu người yêu cầu chứng thực nộp, xuất trình bản chính thức hoặc bản sao các giấy tờ, tài liệu mà các thông tin trong các giấy tờ, tài liệu đã có dữ liệu trong các cơ sở dữ liệu được cơ quan chủ quản cơ sở dữ liệu công bố. + Người thực hiện chứng thực khai thác, sử dụng thông tin đã có trong các cơ sở dữ liệu để thay thế thành phần hồ sơ giải quyết thủ tục hành chính. Trường hợp không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, không chính xác thì cơ quan, người có thẩm quyền tiếp nhận, giải quyết thủ tục hành chính yêu cầu cá nhân, tổ chức bổ sung thành phần hồ sơ để giải quyết thủ tục hành chính; đồng thời đề nghị cá nhân, tổ chức thực hiện cập nhật, điều chỉnh thông tin trong các cơ sở dữ liệu theo quy định của pháp luật. - Cách thức thực hiện: Nộp trực tiếp hoặc qua dịch vụ bưu chính hoặc trực tuyến trên môi trường điện tử. Việc chứng thực các giao dịch liên quan đến quyền của người sử dụng đất được thực hiện tại Ủy ban nhân dân cấp xã nơi có đất, việc chứng thực các giao dịch về nhà ở được thực hiện tại Ủy ban nhân dân cấp xã nơi có nhà. - Thành phần, số lượng hồ sơ: Người yêu cầu chứng thực nộp 01 bộ hồ sơ yêu cầu chứng thực, gồm các giấy tờ sau đây: + Dự thảo văn bản phân chia di sản; + Bản chính hoặc bản sao có chứng thực hoặc bản sao điện tử được chứng thực từ bản chính của giấy chứng nhận quyền sở hữu, quyền sử dụng hoặc giấy tờ thay thế được pháp luật quy định đối với tài sản mà pháp luật quy định phải đăng ký quyền sở hữu, quyền sử dụng trong trường hợp văn bản phân chia di sản liên quan đến tài sản đó. Trường hợp nộp hồ sơ trực tiếp, người yêu cầu chứng thực có thể nộp bản sao kèm xuất trình bản chính để đối chiếu (Không yêu cầu người yêu cầu chứng thực nộp giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất khi người tiếp nhận, giải quyết thủ tục hành chính khai thác được thông tin trên Cơ sở dữ liệu quốc gia về đất đai, giai đoạn đầu áp dụng đối với đất ở). - Thời hạn giải quyết: Không quá 02 (hai) ngày làm việc, kể từ ngày nhận đủ hồ sơ yêu cầu chứng thực hoặc có thể kéo dài hơn theo thỏa thuận bằng văn bản với người yêu cầu chứng thực. Trường hợp kéo dài thời hạn giải quyết thì người tiếp nhận hồ sơ phải có phiếu hẹn ghi rõ thời gian (giờ, ngày) trả kết quả cho người yêu cầu chứng thực. - Đối tượng thực hiện thủ tục hành chính: Cá nhân, tổ chức. - Cơ quan thực hiện thủ tục hành chính: Ủy ban nhân dân cấp xã."
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-phan-chia-di-san-property",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Theo Phụ lục kèm Quyết định 858/QĐ-BTP, khi chứng thực văn bản phân chia di sản, Giấy tờ tài sản có thể nộp dưới dạng nào?",
+    "claims": [
+      {
+        "text": "Bản chính, bản sao chứng thực, bản sao điện tử chứng thực hoặc giấy tờ thay thế.",
+        "evidence_id": "BTP-PL-858",
+        "page": 20,
+        "locator": "Phần II.B, thủ tục chứng thực văn bản phân chia di sản, tr. PDF 20",
+        "anchor": "20 chứng cho người yêu cầu chứng thực và ký vào từng trang văn bản phân chia di sản với tư cách là người phiên dịch. + Không yêu cầu người yêu cầu chứng thực nộp, xuất trình bản chính thức hoặc bản sao các giấy tờ, tài liệu mà các thông tin trong các giấy tờ, tài liệu đã có dữ liệu trong các cơ sở dữ liệu được cơ quan chủ quản cơ sở dữ liệu công bố. + Người thực hiện chứng thực khai thác, sử dụng thông tin đã có trong các cơ sở dữ liệu để thay thế thành phần hồ sơ giải quyết thủ tục hành chính. Trường hợp không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, không chính xác thì cơ quan, người có thẩm quyền tiếp nhận, giải quyết thủ tục hành chính yêu cầu cá nhân, tổ chức bổ sung thành phần hồ sơ để giải quyết thủ tục hành chính; đồng thời đề nghị cá nhân, tổ chức thực hiện cập nhật, điều chỉnh thông tin trong các cơ sở dữ liệu theo quy định của pháp luật. - Cách thức thực hiện: Nộp trực tiếp hoặc qua dịch vụ bưu chính hoặc trực tuyến trên môi trường điện tử. Việc chứng thực các giao dịch liên quan đến quyền của người sử dụng đất được thực hiện tại Ủy ban nhân dân cấp xã nơi có đất, việc chứng thực các giao dịch về nhà ở được thực hiện tại Ủy ban nhân dân cấp xã nơi có nhà. - Thành phần, số lượng hồ sơ: Người yêu cầu chứng thực nộp 01 bộ hồ sơ yêu cầu chứng thực, gồm các giấy tờ sau đây: + Dự thảo văn bản phân chia di sản; + Bản chính hoặc bản sao có chứng thực hoặc bản sao điện tử được chứng thực từ bản chính của giấy chứng nhận quyền sở hữu, quyền sử dụng hoặc giấy tờ thay thế được pháp luật quy định đối với tài sản mà pháp luật quy định phải đăng ký quyền sở hữu, quyền sử dụng trong trường hợp văn bản phân chia di sản liên quan đến tài sản đó. Trường hợp nộp hồ sơ trực tiếp, người yêu cầu chứng thực có thể nộp bản sao kèm xuất trình bản chính để đối chiếu (Không yêu cầu người yêu cầu chứng thực nộp giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất khi người tiếp nhận, giải quyết thủ tục hành chính khai thác được thông tin trên Cơ sở dữ liệu quốc gia về đất đai, giai đoạn đầu áp dụng đối với đất ở). - Thời hạn giải quyết: Không quá 02 (hai) ngày làm việc, kể từ ngày nhận đủ hồ sơ yêu cầu chứng thực hoặc có thể kéo dài hơn theo thỏa thuận bằng văn bản với người yêu cầu chứng thực. Trường hợp kéo dài thời hạn giải quyết thì người tiếp nhận hồ sơ phải có phiếu hẹn ghi rõ thời gian (giờ, ngày) trả kết quả cho người yêu cầu chứng thực. - Đối tượng thực hiện thủ tục hành chính: Cá nhân, tổ chức. - Cơ quan thực hiện thủ tục hành chính: Ủy ban nhân dân cấp xã."
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-phan-chia-di-san-result",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Theo Phụ lục kèm Quyết định 858/QĐ-BTP, khi chứng thực văn bản phân chia di sản, Kết quả hành chính của thủ tục là gì?",
+    "claims": [
+      {
+        "text": "Văn bản/giao dịch được chứng thực.",
+        "evidence_id": "BTP-PL-858",
+        "page": 21,
+        "locator": "Phần II.B, thủ tục chứng thực văn bản phân chia di sản, tr. PDF 21",
+        "anchor": "21 - Kết quả thực hiện thủ tục hành chính: Văn bản phân chia di sản được chứng thực. - Phí: 50.000 đồng/văn bản. - Tên mẫu đơn, mẫu tờ khai: Không. - Yêu cầu, điều kiện thực hiện thủ tục hành chính: Không. - Căn cứ pháp lý của thủ tục hành chính: + Nghị quyết số 66.7/2025/NQ-CP quy định cắt giảm, đơn giản hóa thủ tục hành chính dựa trên dữ liệu; + Nghị định số 18/2026/NĐ-CP sửa đổi, bổ sung một số nghị định để cắt giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý của Bộ Tư pháp; + Nghị định số 280/2025/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 23/2015/NĐ-CP về cấp bản sao từ sổ gốc, chứng thực bản sao từ bản chính, chứng thực chữ ký và chứng thực hợp đồng, giao dịch, được sửa đổi, bổ sung bởi Nghị định số 07/2025/NĐ-CP; + Nghị định số 23/2015/NĐ-CP về cấp bản sao từ bản chính, chứng thực chữ ký và chứng thực hợp đồng, giao dịch; + Thông tư số 01/2020/TT-BTP quy định chi tiết và hướng dẫn thi hành một số điều của Nghị định số 23/2015/NĐ-CP về cấp bản sao từ bản chính, chứng thực chữ ký và chứng thực hợp đồng, giao dịch; + Thông tư số 226/2016/TT-BTC quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí chứng thực. 5. Thủ tục chứng thực việc sửa đổi, bổ sung, hủy bỏ giao dịch - Trình tự thực hiện: + Người yêu cầu chứng thực xuất trình một trong các giấy tờ sau: Căn cước điện tử; bản chính hoặc bản sao của Thẻ căn cước công dân hoặc Thẻ căn cước hoặc Giấy chứng nhận căn cước hoặc Hộ chiếu hoặc giấy tờ xuất nhập cảnh hoặc giấy tờ có giá trị đi lại quốc tế còn giá trị sử dụng và nộp 01 bộ hồ sơ yêu cầu chứng thực. + Việc sửa đổi, bổ sung, hủy bỏ giao dịch đã được chứng thực chỉ được thực hiện khi có thỏa thuận bằng văn bản của các bên tham gia giao dịch. + Việc sửa đổi, bổ sung, hủy bỏ giao dịch được thực hiện tại cơ quan đã chứng thực giao dịch. Trường hợp sửa đổi, bổ sung, thay thế, hủy bỏ một phần hoặc toàn bộ di chúc thì có thể chứng thực tại bất kỳ cơ quan có thẩm quyền chứng thực nào; cơ quan đã thực hiện việc sửa đổi, bổ sung, thay thế, hủy bỏ một phần hoặc toàn bộ di chúc phải thông báo bằng văn bản cho cơ quan đã chứng thực trước đây về nội dung sửa đổi, bổ sung, thay thế, hủy bỏ một phần hoặc toàn bộ di chúc để ghi chú vào sổ chứng thực giao dịch."
+      }
+    ]
+  },
+  {
+    "key": "b05-chung-thuc-giao-dich-amend-method",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-giao-dich",
+    "question_text": "Theo Phụ lục kèm Quyết định 858/QĐ-BTP, yêu cầu sửa đổi, bổ sung hoặc hủy bỏ giao dịch có thể nộp bằng cách nào?",
+    "claims": [
+      {
+        "text": "Trực tiếp, bưu chính hoặc trực tuyến.",
+        "evidence_id": "BTP-PL-858",
+        "page": 23,
+        "locator": "Phần II.B, tr. PDF 23",
+        "anchor": "23 + Không yêu cầu người yêu cầu chứng thực nộp, xuất trình bản chính thức hoặc bản sao các giấy tờ, tài liệu mà các thông tin trong các giấy tờ, tài liệu đã có dữ liệu trong các cơ sở dữ liệu được cơ quan chủ quản cơ sở dữ liệu công bố. + Người thực hiện chứng thực khai thác, sử dụng thông tin đã có trong các cơ sở dữ liệu để thay thế thành phần hồ sơ giải quyết thủ tục hành chính. Trường hợp không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, không chính xác thì cơ quan, người có thẩm quyền tiếp nhận, giải quyết thủ tục hành chính yêu cầu cá nhân, tổ chức bổ sung thành phần hồ sơ để giải quyết thủ tục hành chính; đồng thời đề nghị cá nhân, tổ chức thực hiện cập nhật, điều chỉnh thông tin trong các cơ sở dữ liệu theo quy định của pháp luật. - Cách thức thực hiện: Nộp trực tiếp hoặc qua dịch vụ bưu chính hoặc trực tuyến trên môi trường điện tử. - Thành phần, số lượng hồ sơ: Người yêu cầu chứng thực nộp 01 (một) bộ hồ sơ yêu cầu chứng thực, gồm các giấy tờ sau đây: + Giao dịch đã được chứng thực; + Dự thảo giao dịch sửa đổi, bổ sung, hủy bỏ giao dịch đã được chứng thực. Trong trường hợp nội dung sửa đổi, bổ sung, hủy bỏ giao dịch có liên quan đến tài sản phải đăng ký quyền sở hữu, quyền sử dụng thì người yêu cầu chứng thực phải nộp bản sao giấy tờ chứng minh quyền sở hữu, quyền sử dụng hoặc giấy tờ thay thế được pháp luật quy định và xuất trình bản chính để đối chiếu; trừ trường hợp người lập di chúc đang bị cái chết đe dọa đến tính mạng (Không yêu cầu người yêu cầu chứng thực nộp giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất khi người tiếp nhận, giải quyết thủ tục hành chính khai thác được thông tin trên Cơ sở dữ liệu quốc gia về đất đai, giai đoạn đầu áp dụng đối với đất ở). - Thời hạn giải quyết: Thời hạn thực hiện yêu cầu chứng thực là ngay trong ngày cơ quan, tổ chức tiếp nhận yêu cầu hoặc trong ngày làm việc tiếp theo, nếu tiếp nhận yêu cầu sau 15 giờ. Trường hợp trả kết quả trong ngày làm việc tiếp theo thì người tiếp nhận hồ sơ phải có phiếu hẹn ghi rõ thời gian (giờ, ngày) trả kết quả cho người yêu cầu chứng thực. - Đối tượng thực hiện thủ tục hành chính: Cá nhân, tổ chức. - Cơ quan thực hiện thủ tục hành chính: Ủy ban nhân dân cấp xã. - Kết quả thực hiện thủ tục hành chính: Giao dịch được chứng thực. - Phí: 30.000 đồng/giao dịch. - Tên mẫu đơn, mẫu tờ khai: Không - Yêu cầu, điều kiện thực hiện thủ tục hành chính:"
+      }
+    ]
+  },
+  {
+    "key": "b05-division-no-omitted-heirs",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Theo Mẫu số 11, những người lập văn bản phân chia di sản cam đoan gì về người thừa kế?",
+    "claims": [
+      {
+        "text": "Cam đoan không bỏ sót người thừa kế.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 45,
+        "locator": "Phụ lục, Mẫu số 11, tr. PDF 45",
+        "anchor": "15 Mẫu số 11 Lời chứng chứng thực văn bản phân chia di sản Ngày ………… tháng ………. năm ……………………………… (Bằng chữ …………………………………………………..…) (1) Tại ………………………………………………………………(2). Tôi (3)………………………..……..,là (4) ………………………………. Chứng thực Văn bản phân chia di sản được lập bởi các ông/bà có tên sau đây: 1. Ông/bà ……….(5) Giấy tờ tùy thân (6) số ………….............................. 2. Ông/bà ……… (5) Giấy tờ tùy thân (6) số …………………………....... 3. Ông/bà ….……(5) Giấy tờ tùy thân (6) số ……………………………… - Các ông/bà có tên trên đã cam đoan không bỏ sót người thừa kế và chịu trách nhiệm trước pháp luật về nội dung của văn bản phân chia di sản. - Tại thời điểm chứng thực, những người phân chia di sản minh mẫn, nhận thức và làm chủ được hành vi của mình, tự nguyện phân chia di sản và đã cùng ký (7) vào văn bản phân chia di sản này trước mặt tôi. (*) (**) Văn bản phân chia di sản này được lập thành …….. bản gốc (mỗi bản gốc gồm..... tờ, …..trang), cấp cho: + ……………………….bản; + ……………………….bản; + ……………………….bản; Lưu tại ......................01 (một) bản. Số chứng thực ………….. quyển số ………… (8) -SCT/GD Người thực hiện chứng thực ký, ghi rõ họ, tên và đóng dấu Ghi chú: (1) Ghi rõ ngày, tháng, năm thực hiện chứng thực. Đối với trường hợp chứng thực ngoài trụ sở thì ghi rõ thời gian (giờ, phút), ngày, tháng, năm thực hiện chứng thực. (2) Ghi rõ địa điểm thực hiện chứng thực. Đối với trường hợp chứng thực ngoài trụ sở cơ quan, tổ chức có thẩm quyền chứng thực thì ghi rõ địa điểm thực hiện chứng thực ngoài trụ sở."
+      }
+    ]
+  },
+  {
+    "key": "b05-division-content-liability",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Theo Mẫu số 11, ai chịu trách nhiệm trước pháp luật về nội dung văn bản phân chia?",
+    "claims": [
+      {
+        "text": "Những người có tên lập văn bản.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 45,
+        "locator": "Phụ lục, Mẫu số 11, tr. PDF 45",
+        "anchor": "15 Mẫu số 11 Lời chứng chứng thực văn bản phân chia di sản Ngày ………… tháng ………. năm ……………………………… (Bằng chữ …………………………………………………..…) (1) Tại ………………………………………………………………(2). Tôi (3)………………………..……..,là (4) ………………………………. Chứng thực Văn bản phân chia di sản được lập bởi các ông/bà có tên sau đây: 1. Ông/bà ……….(5) Giấy tờ tùy thân (6) số ………….............................. 2. Ông/bà ……… (5) Giấy tờ tùy thân (6) số …………………………....... 3. Ông/bà ….……(5) Giấy tờ tùy thân (6) số ……………………………… - Các ông/bà có tên trên đã cam đoan không bỏ sót người thừa kế và chịu trách nhiệm trước pháp luật về nội dung của văn bản phân chia di sản. - Tại thời điểm chứng thực, những người phân chia di sản minh mẫn, nhận thức và làm chủ được hành vi của mình, tự nguyện phân chia di sản và đã cùng ký (7) vào văn bản phân chia di sản này trước mặt tôi. (*) (**) Văn bản phân chia di sản này được lập thành …….. bản gốc (mỗi bản gốc gồm..... tờ, …..trang), cấp cho: + ……………………….bản; + ……………………….bản; + ……………………….bản; Lưu tại ......................01 (một) bản. Số chứng thực ………….. quyển số ………… (8) -SCT/GD Người thực hiện chứng thực ký, ghi rõ họ, tên và đóng dấu Ghi chú: (1) Ghi rõ ngày, tháng, năm thực hiện chứng thực. Đối với trường hợp chứng thực ngoài trụ sở thì ghi rõ thời gian (giờ, phút), ngày, tháng, năm thực hiện chứng thực. (2) Ghi rõ địa điểm thực hiện chứng thực. Đối với trường hợp chứng thực ngoài trụ sở cơ quan, tổ chức có thẩm quyền chứng thực thì ghi rõ địa điểm thực hiện chứng thực ngoài trụ sở."
+      }
+    ]
+  },
+  {
+    "key": "b05-division-joint-sign",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Mẫu số 11 xác nhận các người phân chia đã thực hiện hành vi gì cùng nhau?",
+    "claims": [
+      {
+        "text": "Cùng ký văn bản phân chia trước người thực hiện chứng thực.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 45,
+        "locator": "Phụ lục, Mẫu số 11, tr. PDF 45",
+        "anchor": "15 Mẫu số 11 Lời chứng chứng thực văn bản phân chia di sản Ngày ………… tháng ………. năm ……………………………… (Bằng chữ …………………………………………………..…) (1) Tại ………………………………………………………………(2). Tôi (3)………………………..……..,là (4) ………………………………. Chứng thực Văn bản phân chia di sản được lập bởi các ông/bà có tên sau đây: 1. Ông/bà ……….(5) Giấy tờ tùy thân (6) số ………….............................. 2. Ông/bà ……… (5) Giấy tờ tùy thân (6) số …………………………....... 3. Ông/bà ….……(5) Giấy tờ tùy thân (6) số ……………………………… - Các ông/bà có tên trên đã cam đoan không bỏ sót người thừa kế và chịu trách nhiệm trước pháp luật về nội dung của văn bản phân chia di sản. - Tại thời điểm chứng thực, những người phân chia di sản minh mẫn, nhận thức và làm chủ được hành vi của mình, tự nguyện phân chia di sản và đã cùng ký (7) vào văn bản phân chia di sản này trước mặt tôi. (*) (**) Văn bản phân chia di sản này được lập thành …….. bản gốc (mỗi bản gốc gồm..... tờ, …..trang), cấp cho: + ……………………….bản; + ……………………….bản; + ……………………….bản; Lưu tại ......................01 (một) bản. Số chứng thực ………….. quyển số ………… (8) -SCT/GD Người thực hiện chứng thực ký, ghi rõ họ, tên và đóng dấu Ghi chú: (1) Ghi rõ ngày, tháng, năm thực hiện chứng thực. Đối với trường hợp chứng thực ngoài trụ sở thì ghi rõ thời gian (giờ, phút), ngày, tháng, năm thực hiện chứng thực. (2) Ghi rõ địa điểm thực hiện chứng thực. Đối với trường hợp chứng thực ngoài trụ sở cơ quan, tổ chức có thẩm quyền chứng thực thì ghi rõ địa điểm thực hiện chứng thực ngoài trụ sở."
+      }
+    ]
+  },
+  {
+    "key": "b05-division-original-count",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Mẫu số 11 yêu cầu ghi những thông tin nào về mỗi bản gốc?",
+    "claims": [
+      {
+        "text": "Số bản gốc, số tờ và số trang của mỗi bản.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 45,
+        "locator": "Phụ lục, Mẫu số 11, tr. PDF 45",
+        "anchor": "15 Mẫu số 11 Lời chứng chứng thực văn bản phân chia di sản Ngày ………… tháng ………. năm ……………………………… (Bằng chữ …………………………………………………..…) (1) Tại ………………………………………………………………(2). Tôi (3)………………………..……..,là (4) ………………………………. Chứng thực Văn bản phân chia di sản được lập bởi các ông/bà có tên sau đây: 1. Ông/bà ……….(5) Giấy tờ tùy thân (6) số ………….............................. 2. Ông/bà ……… (5) Giấy tờ tùy thân (6) số …………………………....... 3. Ông/bà ….……(5) Giấy tờ tùy thân (6) số ……………………………… - Các ông/bà có tên trên đã cam đoan không bỏ sót người thừa kế và chịu trách nhiệm trước pháp luật về nội dung của văn bản phân chia di sản. - Tại thời điểm chứng thực, những người phân chia di sản minh mẫn, nhận thức và làm chủ được hành vi của mình, tự nguyện phân chia di sản và đã cùng ký (7) vào văn bản phân chia di sản này trước mặt tôi. (*) (**) Văn bản phân chia di sản này được lập thành …….. bản gốc (mỗi bản gốc gồm..... tờ, …..trang), cấp cho: + ……………………….bản; + ……………………….bản; + ……………………….bản; Lưu tại ......................01 (một) bản. Số chứng thực ………….. quyển số ………… (8) -SCT/GD Người thực hiện chứng thực ký, ghi rõ họ, tên và đóng dấu Ghi chú: (1) Ghi rõ ngày, tháng, năm thực hiện chứng thực. Đối với trường hợp chứng thực ngoài trụ sở thì ghi rõ thời gian (giờ, phút), ngày, tháng, năm thực hiện chứng thực. (2) Ghi rõ địa điểm thực hiện chứng thực. Đối với trường hợp chứng thực ngoài trụ sở cơ quan, tổ chức có thẩm quyền chứng thực thì ghi rõ địa điểm thực hiện chứng thực ngoài trụ sở."
+      }
+    ]
+  },
+  {
+    "key": "b05-division-retained-copy",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Mẫu số 11 quy định lưu lại bao nhiêu bản?",
+    "claims": [
+      {
+        "text": "Một bản.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 45,
+        "locator": "Phụ lục, Mẫu số 11, tr. PDF 45",
+        "anchor": "15 Mẫu số 11 Lời chứng chứng thực văn bản phân chia di sản Ngày ………… tháng ………. năm ……………………………… (Bằng chữ …………………………………………………..…) (1) Tại ………………………………………………………………(2). Tôi (3)………………………..……..,là (4) ………………………………. Chứng thực Văn bản phân chia di sản được lập bởi các ông/bà có tên sau đây: 1. Ông/bà ……….(5) Giấy tờ tùy thân (6) số ………….............................. 2. Ông/bà ……… (5) Giấy tờ tùy thân (6) số …………………………....... 3. Ông/bà ….……(5) Giấy tờ tùy thân (6) số ……………………………… - Các ông/bà có tên trên đã cam đoan không bỏ sót người thừa kế và chịu trách nhiệm trước pháp luật về nội dung của văn bản phân chia di sản. - Tại thời điểm chứng thực, những người phân chia di sản minh mẫn, nhận thức và làm chủ được hành vi của mình, tự nguyện phân chia di sản và đã cùng ký (7) vào văn bản phân chia di sản này trước mặt tôi. (*) (**) Văn bản phân chia di sản này được lập thành …….. bản gốc (mỗi bản gốc gồm..... tờ, …..trang), cấp cho: + ……………………….bản; + ……………………….bản; + ……………………….bản; Lưu tại ......................01 (một) bản. Số chứng thực ………….. quyển số ………… (8) -SCT/GD Người thực hiện chứng thực ký, ghi rõ họ, tên và đóng dấu Ghi chú: (1) Ghi rõ ngày, tháng, năm thực hiện chứng thực. Đối với trường hợp chứng thực ngoài trụ sở thì ghi rõ thời gian (giờ, phút), ngày, tháng, năm thực hiện chứng thực. (2) Ghi rõ địa điểm thực hiện chứng thực. Đối với trường hợp chứng thực ngoài trụ sở cơ quan, tổ chức có thẩm quyền chứng thực thì ghi rõ địa điểm thực hiện chứng thực ngoài trụ sở."
+      }
+    ]
+  },
+  {
+    "key": "b05-division-outside-time",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Chứng thực ngoài trụ sở phải ghi thêm chi tiết thời gian nào trong lời chứng?",
+    "claims": [
+      {
+        "text": "Giờ, phút, ngày, tháng và năm.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 45,
+        "locator": "Phụ lục, Mẫu số 11 ghi chú (1), tr. PDF 45",
+        "anchor": "15 Mẫu số 11 Lời chứng chứng thực văn bản phân chia di sản Ngày ………… tháng ………. năm ……………………………… (Bằng chữ …………………………………………………..…) (1) Tại ………………………………………………………………(2). Tôi (3)………………………..……..,là (4) ………………………………. Chứng thực Văn bản phân chia di sản được lập bởi các ông/bà có tên sau đây: 1. Ông/bà ……….(5) Giấy tờ tùy thân (6) số ………….............................. 2. Ông/bà ……… (5) Giấy tờ tùy thân (6) số …………………………....... 3. Ông/bà ….……(5) Giấy tờ tùy thân (6) số ……………………………… - Các ông/bà có tên trên đã cam đoan không bỏ sót người thừa kế và chịu trách nhiệm trước pháp luật về nội dung của văn bản phân chia di sản. - Tại thời điểm chứng thực, những người phân chia di sản minh mẫn, nhận thức và làm chủ được hành vi của mình, tự nguyện phân chia di sản và đã cùng ký (7) vào văn bản phân chia di sản này trước mặt tôi. (*) (**) Văn bản phân chia di sản này được lập thành …….. bản gốc (mỗi bản gốc gồm..... tờ, …..trang), cấp cho: + ……………………….bản; + ……………………….bản; + ……………………….bản; Lưu tại ......................01 (một) bản. Số chứng thực ………….. quyển số ………… (8) -SCT/GD Người thực hiện chứng thực ký, ghi rõ họ, tên và đóng dấu Ghi chú: (1) Ghi rõ ngày, tháng, năm thực hiện chứng thực. Đối với trường hợp chứng thực ngoài trụ sở thì ghi rõ thời gian (giờ, phút), ngày, tháng, năm thực hiện chứng thực. (2) Ghi rõ địa điểm thực hiện chứng thực. Đối với trường hợp chứng thực ngoài trụ sở cơ quan, tổ chức có thẩm quyền chứng thực thì ghi rõ địa điểm thực hiện chứng thực ngoài trụ sở."
+      }
+    ]
+  },
+  {
+    "key": "b05-division-outside-place",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Chứng thực ngoài trụ sở phải nêu gì về địa điểm?",
+    "claims": [
+      {
+        "text": "Ghi rõ địa điểm chứng thực ngoài trụ sở.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 45,
+        "locator": "Phụ lục, Mẫu số 11 ghi chú (2), tr. PDF 45",
+        "anchor": "15 Mẫu số 11 Lời chứng chứng thực văn bản phân chia di sản Ngày ………… tháng ………. năm ……………………………… (Bằng chữ …………………………………………………..…) (1) Tại ………………………………………………………………(2). Tôi (3)………………………..……..,là (4) ………………………………. Chứng thực Văn bản phân chia di sản được lập bởi các ông/bà có tên sau đây: 1. Ông/bà ……….(5) Giấy tờ tùy thân (6) số ………….............................. 2. Ông/bà ……… (5) Giấy tờ tùy thân (6) số …………………………....... 3. Ông/bà ….……(5) Giấy tờ tùy thân (6) số ……………………………… - Các ông/bà có tên trên đã cam đoan không bỏ sót người thừa kế và chịu trách nhiệm trước pháp luật về nội dung của văn bản phân chia di sản. - Tại thời điểm chứng thực, những người phân chia di sản minh mẫn, nhận thức và làm chủ được hành vi của mình, tự nguyện phân chia di sản và đã cùng ký (7) vào văn bản phân chia di sản này trước mặt tôi. (*) (**) Văn bản phân chia di sản này được lập thành …….. bản gốc (mỗi bản gốc gồm..... tờ, …..trang), cấp cho: + ……………………….bản; + ……………………….bản; + ……………………….bản; Lưu tại ......................01 (một) bản. Số chứng thực ………….. quyển số ………… (8) -SCT/GD Người thực hiện chứng thực ký, ghi rõ họ, tên và đóng dấu Ghi chú: (1) Ghi rõ ngày, tháng, năm thực hiện chứng thực. Đối với trường hợp chứng thực ngoài trụ sở thì ghi rõ thời gian (giờ, phút), ngày, tháng, năm thực hiện chứng thực. (2) Ghi rõ địa điểm thực hiện chứng thực. Đối với trường hợp chứng thực ngoài trụ sở cơ quan, tổ chức có thẩm quyền chứng thực thì ghi rõ địa điểm thực hiện chứng thực ngoài trụ sở."
+      }
+    ]
+  },
+  {
+    "key": "b05-division-center-form",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Lời chứng văn bản phân chia di sản tại Trung tâm là Mẫu số mấy?",
+    "claims": [
+      {
+        "text": "Mẫu số 12.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 31,
+        "locator": "Phụ lục danh mục mẫu, tr. PDF 31",
+        "anchor": "Phụ lục DANH MỤC MẪU LỜI CHỨNG, MẪU SỔ CHỨNG THỰC1 (Kèm theo Nghị định số 280/2025/NĐ-CP ngày 27 tháng 10 năm 2025 của Chính phủ) STT Tên giấy tờ Ký hiệu 1. Lời chứng chứng thực bản sao từ bản chính Mẫu số 01 2. Lời chứng chứng thực chữ ký của một người trong một giấy tờ, văn bản Mẫu số 02 3. Lời chứng chứng thực chữ ký của một người trong một giấy tờ, văn bản tại Trung tâm Phục vụ hành chính công Mẫu số 03 4. Lời chứng chứng thực chữ ký, điểm chỉ của nhiều người trong một giấy tờ, văn bản Mẫu số 04 5. Lời chứng chứng thực chữ ký, điểm chỉ của nhiều người trong một giấy tờ, văn bản tại Trung tâm Phục vụ hành chính công Mẫu số 05 6. Lời chứng chứng thực điểm chỉ Mẫu số 06 7. Lời chứng chứng thực trong trường hợp người yêu cầu chứng thực không thể ký, điểm chỉ được Mẫu số 07 8. Lời chứng chứng thực chữ ký người dịch Mẫu số 08 9. Lời chứng chứng thực giao dịch Mẫu số 09 10. Lời chứng chứng thực giao dịch tại Trung tâm Phục vụ hành chính công Mẫu số 10 11. Lời chứng chứng thực văn bản phân chia di sản Mẫu số 11 12. Lời chứng chứng thực văn bản phân chia di sản tại Trung tâm Phục vụ hành chính công Mẫu số 12 13. Lời chứng chứng thực văn bản từ chối nhận di sản Mẫu số 13 14. Lời chứng chứng thực văn bản từ chối nhận di sản trong trường hợp có từ hai người trở lên cùng từ chối nhận di sản Mẫu số 14 15. Lời chứng chứng thực văn bản từ chối nhận di sản Mẫu số 15 1 Phụ lục Mẫu lời chứng, mẫu sổ chứng thực ban hành kèm theo Nghị định số 23/2015/NĐ-CP về cấp bản sao từ sổ gốc, chứng thực bản sao từ bản chính, chứng thực chữ ký và chứng thực hợp đồng, giao dịch, có hiệu lực kể từ ngày 10 tháng 4 năm 2015 được thay thế bởi Phụ lục Danh mục mẫu lời chứng, mẫu sổ chứng thực ban hành kèm theo Nghị định số 280/2025/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 23/2015/NĐ-CP về cấp bản sao từ sổ gốc, chứng thực bản sao từ bản chính, chứng thực chữ ký và chứng thực hợp đồng, giao dịch, được sửa đổi, bổ sung bởi Nghị định số 07/2025/NĐ-CP theo quy định tại khoản 2 Điều 2 của Nghị định số 280/2025/NĐ-CP, có hiệu lực kể từ ngày 01 tháng 11 năm 2025."
+      }
+    ]
+  },
+  {
+    "key": "b05-division-center-signers",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-phan-chia-di-san",
+    "question_text": "Theo Mẫu số 12, người tiếp nhận và người thực hiện chứng thực ký thế nào?",
+    "claims": [
+      {
+        "text": "Người tiếp nhận ký ghi rõ họ tên; người thực hiện chứng thực ký, ghi rõ họ tên và đóng dấu.",
+        "evidence_id": "BTP-VBHN-753",
+        "page": 47,
+        "locator": "Phụ lục, Mẫu số 12, tr. PDF 47",
+        "anchor": "17 Mẫu số 12 Lời chứng chứng thực văn bản phân chia di sản tại Trung tâm Phục vụ hành chính công Ngày………tháng………năm………….(Bằng chữ…………….) (1) Tại ....................................................................................................(2) Tôi (3)…………………………………, là ………………….....(4) Chứng thực - Văn bản phân chia di sản được lập bởi: 1. Ông/bà ….... (5) Giấy tờ tùy thân (6) số……………………………… 2. Ông/bà …… (5) Giấy tờ tùy thân (6) số……………………………… - Các ông/bà có tên trên cam đoan không bỏ sót người thừa kế và chịu trách nhiệm trước pháp luật về nội dung của văn bản phân chia di sản. - Tại thời điểm tiếp nhận hồ sơ yêu cầu và chứng thực, người phân chia di sản minh mẫn, nhận thức và làm chủ được hành vi của mình, tự nguyện phân chia di sản và đã ký (7) vào văn bản phân chia di sản này trước mặt ông/bà…………………… là người tiếp nhận hồ sơ. (*) (**) Văn bản phân chia di sản này được lập thành …….. bản gốc (mỗi bản gốc gồm..... tờ, …..trang), cấp cho: + ……………………….bản; + ……………………….bản; + ……………………….bản; Lưu tại (8) ………………………. 01 (một) bản. Số chứng thực ………….. quyển số ………… (9) -SCT/GD Người tiếp nhận hồ sơ ký, ghi rõ họ, tên Người thực hiện chứng thực ký, ghi rõ họ, tên và đóng dấu Ghi chú: (1) Ghi rõ ngày, tháng, năm thực hiện chứng thực. (2) Ghi rõ địa điểm thực hiện chứng thực. (3) Ghi rõ họ, chữ đệm và tên của người thực hiện chứng thực. (4) Ghi rõ chức danh của người thực hiện chứng thực, kèm theo tên cơ quan, tổ chức thực hiện chứng thực."
+      }
+    ]
+  }
+]

@@ -1,0 +1,527 @@
+[
+  {
+    "key": "civil-b94a8a07fb4c",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Nội dung khai tử gồm những thông tin cốt lõi nào?",
+    "claims": [
+      {
+        "text": "Họ tên, năm sinh, định danh nếu có, nơi và nguyên nhân chết, thời điểm chết.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 6,
+        "locator": "Nghị định 123/2015/NĐ-CP (VBHN 401/VBHN-BTP), tr. PDF 6",
+        "anchor": "nội dung khai tử phải bao gồm các thông tin: họ, chữ đệm, tên, năm sinh của người chết"
+      }
+    ]
+  },
+  {
+    "key": "civil-3337368c61d0",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Người chết tại cơ sở y tế do ai cấp Giấy báo tử?",
+    "claims": [
+      {
+        "text": "Thủ trưởng cơ sở y tế.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 6,
+        "locator": "Nghị định 123/2015/NĐ-CP (VBHN 401/VBHN-BTP), tr. PDF 6",
+        "anchor": "Thủ trưởng cơ sở y tế cấp Giấy báo tử"
+      }
+    ]
+  },
+  {
+    "key": "civil-4e53953a18f0",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Thi hành án tử hình dùng giấy nào thay Giấy báo tử?",
+    "claims": [
+      {
+        "text": "Giấy xác nhận thi hành án tử hình.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 6,
+        "locator": "Nghị định 123/2015/NĐ-CP (VBHN 401/VBHN-BTP), tr. PDF 6",
+        "anchor": "giấy xác nhận việc thi hành án tử hình thay Giấy báo tử"
+      }
+    ]
+  },
+  {
+    "key": "civil-a2d5117f191b",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Tòa án tuyên bố một người đã chết thì giấy gì thay Giấy báo tử?",
+    "claims": [
+      {
+        "text": "Bản án hoặc quyết định đã có hiệu lực.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 6,
+        "locator": "Nghị định 123/2015/NĐ-CP (VBHN 401/VBHN-BTP), tr. PDF 6",
+        "anchor": "Bản án, quyết định có hiệu lực của Toà án thay Giấy báo tử"
+      }
+    ]
+  },
+  {
+    "key": "civil-58e8640d6dab",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Chết do tai nạn hoặc có nghi vấn dùng giấy tờ thay Giấy báo tử nào?",
+    "claims": [
+      {
+        "text": "Xác nhận công an hoặc kết quả giám định pháp y.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 6,
+        "locator": "Nghị định 123/2015/NĐ-CP (VBHN 401/VBHN-BTP), tr. PDF 6",
+        "anchor": "văn bản xác nhận của cơ quan công an hoặc kết quả giám định"
+      }
+    ]
+  },
+  {
+    "key": "civil-a8fa5ed04e25",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Cái chết không thuộc trường hợp đặc biệt thì UBND nào cấp Giấy báo tử?",
+    "claims": [
+      {
+        "text": "UBND xã nơi người đó chết.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 6,
+        "locator": "Nghị định 123/2015/NĐ-CP (VBHN 401/VBHN-BTP), tr. PDF 6",
+        "anchor": "Ủy ban nhân dân cấp xã nơi người đó chết"
+      }
+    ]
+  },
+  {
+    "key": "civil-887379a02104",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Kết hôn giả tạo có phải là trường hợp bị cấm trong thủ tục này không?",
+    "claims": [
+      {
+        "text": "Kết hôn giả tạo thuộc các trường hợp cấm theo pháp luật hôn nhân và gia đình.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 615,
+        "locator": "Phụ lục V, mã 1.004873, tr. PDF 615",
+        "anchor": "Kết hôn giả tạo, ly hôn giả tạo"
+      }
+    ]
+  },
+  {
+    "key": "civil-e08832746a9f",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Người đang có vợ/chồng kết hôn với người khác có được chấp nhận không?",
+    "claims": [
+      {
+        "text": "Người đang có vợ hoặc chồng không được kết hôn với người khác.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 615,
+        "locator": "Phụ lục V, mã 1.004873, tr. PDF 615",
+        "anchor": "Người đang có vợ, có chồng mà kết hôn với người khác"
+      }
+    ]
+  },
+  {
+    "key": "civil-65acc616087d",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Kết hôn trong phạm vi ba đời có thuộc trường hợp cấm không?",
+    "claims": [
+      {
+        "text": "Pháp luật cấm kết hôn giữa những người có họ trong phạm vi ba đời.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 615,
+        "locator": "Phụ lục V, mã 1.004873, tr. PDF 615",
+        "anchor": "giữa những người có họ trong phạm vi ba đời"
+      }
+    ]
+  },
+  {
+    "key": "civil-3b74e7099e08",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Giấy xác nhận cho thời gian trước hôn nhân của người hiện có vợ/chồng phải nêu gì?",
+    "claims": [
+      {
+        "text": "Khoảng thời gian chưa kết hôn và thông tin hôn nhân hiện tại.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 623,
+        "locator": "Phụ lục V, mã 1.004873, tr. PDF 623",
+        "anchor": "hiện tại đang có vợ/chồng"
+      }
+    ]
+  },
+  {
+    "key": "civil-c294a60930b6",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Nếu đủ điều kiện, người yêu cầu được cấp mấy bản giấy xác nhận?",
+    "claims": [
+      {
+        "text": "Một bản.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 14,
+        "locator": "Nghị định 123/2015/NĐ-CP (VBHN 401/VBHN-BTP), tr. PDF 14",
+        "anchor": "cấp 01 bản Giấy xác nhận tình trạng hôn nhân"
+      }
+    ]
+  },
+  {
+    "key": "civil-3876cd14b55f",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Giấy xác nhận tình trạng hôn nhân phải ghi đúng hai nội dung nào?",
+    "claims": [
+      {
+        "text": "Tình trạng hôn nhân và mục đích sử dụng.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 14,
+        "locator": "Nghị định 123/2015/NĐ-CP (VBHN 401/VBHN-BTP), tr. PDF 14",
+        "anchor": "ghi đúng tình trạ ng hôn nhân của người có yêu cầu và mục đích sử dụng"
+      }
+    ]
+  },
+  {
+    "key": "civil-647f1e84a3fb",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Người từng thường trú nhiều nơi cần cung cấp thêm gì nếu có?",
+    "claims": [
+      {
+        "text": "Giấy tờ chứng minh tình trạng hôn nhân ở nơi thường trú trước đây.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 14,
+        "locator": "Nghị định 123/2015/NĐ-CP (VBHN 401/VBHN-BTP), tr. PDF 14",
+        "anchor": "giấy tờ chứng minh tình trạng h ôn nhân tại nơi thường trú trước đây"
+      }
+    ]
+  },
+  {
+    "key": "civil-6406ac9cc772",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Không tra cứu được dữ liệu của người từng ở nhiều nơi thì cơ quan cấp giấy làm gì?",
+    "claims": [
+      {
+        "text": "Phối hợp cơ quan liên quan xác minh.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 14,
+        "locator": "Nghị định 123/2015/NĐ-CP (VBHN 401/VBHN-BTP), tr. PDF 14",
+        "anchor": "phối hợp với các cơ quan có liên quan thực hiện việc xác minh"
+      }
+    ]
+  },
+  {
+    "key": "civil-a0c25311f8a7",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Có văn bản trả lời xác minh và đủ cơ sở thì UBND xã cấp giấy lúc nào?",
+    "claims": [
+      {
+        "text": "Ngay trong ngày nhận văn bản trả lời.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 14,
+        "locator": "Nghị định 123/2015/NĐ-CP (VBHN 401/VBHN-BTP), tr. PDF 14",
+        "anchor": "Ngay trong ngày nhận được văn bản trả lời"
+      }
+    ]
+  },
+  {
+    "key": "civil-6e60572c72d4",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Giấy xác nhận tình trạng hôn nhân có giá trị mấy tháng?",
+    "claims": [
+      {
+        "text": "6 tháng kể từ ngày cấp.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 14,
+        "locator": "Nghị định 123/2015/NĐ-CP (VBHN 401/VBHN-BTP), tr. PDF 14",
+        "anchor": "có giá trị 6 tháng kể từ ngày cấp"
+      }
+    ]
+  },
+  {
+    "key": "civil-f0a98d154c66",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Giấy xác nhận dùng khác mục đích ghi trên giấy có còn giá trị không?",
+    "claims": [
+      {
+        "text": "Không.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 14,
+        "locator": "Nghị định 123/2015/NĐ-CP (VBHN 401/VBHN-BTP), tr. PDF 14",
+        "anchor": "không có giá trị khi sử dụng vào mục đích khác"
+      }
+    ]
+  },
+  {
+    "key": "civil-f37a248802d5",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-ket-hon",
+    "question_text": "Cơ quan đăng ký kết hôn lưu kết quả tra cứu tình trạng hôn nhân dưới dạng nào và để ở đâu?",
+    "claims": [
+      {
+        "text": "Kết quả tra cứu được lưu dưới dạng điện tử hoặc bản giấy và đính kèm hồ sơ của người đăng ký.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 5,
+        "locator": "Nghị định 123/2015/NĐ-CP (VBHN 401/VBHN-BTP), Điều 3, tr. PDF 5",
+        "anchor": "Kết quả tra cứu được lưu trữ dưới dạng điện tử hoặc bản giấy, phản ánh đầy đủ, chính xác thông tin tại thời điểm tra cứu và đính kèm hồ sơ của người đăng ký"
+      }
+    ]
+  },
+  {
+    "key": "civil-4cd802480c82",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Hồ sơ khai tử cần xác minh thì thời hạn giải quyết tối đa là bao lâu?",
+    "claims": [
+      {
+        "text": "Thời hạn giải quyết không quá 03 ngày làm việc khi cần xác minh.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 13,
+        "locator": "Nghị định 123/2015/NĐ-CP (VBHN 401/VBHN-BTP), Điều 19, tr. PDF 13",
+        "anchor": "Trường hợp cần xác minh thì thời hạn giải quy ết không quá 03 ngày làm việc"
+      }
+    ]
+  },
+  {
+    "key": "civil-f81410c7268d",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Người đã có vợ/chồng nhưng vợ/chồng đã chết và đã đăng ký khai tử phải cung cấp thông tin gì khi xin Giấy xác nhận tình trạng hôn nhân?",
+    "claims": [
+      {
+        "text": "Người yêu cầu cung cấp thông tin về giấy tờ: cơ quan cấp hoặc đăng ký, số và ngày-tháng-năm ban hành Giấy chứng tử hoặc Trích lục khai tử.",
+        "evidence_id": "BTP-VBHN-401",
+        "page": 13,
+        "locator": "Nghị định 123/2015/NĐ-CP (VBHN 401/VBHN-BTP), Điều 22, tr. PDF 13",
+        "anchor": "vợ/chồng đã chết và đã đăng ký khai tử tại cơ quan đăng ký hộ tịch có thẩm quyền thì người yêu cầu có trách nhiệm cung cấp thông tin về giấy tờ"
+      }
+    ]
+  },
+  {
+    "key": "civil-5c5b8772c6bb",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-ket-hon",
+    "question_text": "Hai bên cam đoan gì về việc kết hôn trên tờ khai?",
+    "claims": [
+      {
+        "text": "Lời khai đúng sự thật, tự nguyện và không vi phạm Luật Hôn nhân và gia đình.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 247,
+        "locator": "Phụ lục V, mã 1.000894, tr. PDF 247",
+        "anchor": "việc kết hôn của chúng tôi là tự nguyện, không vi phạm quy định"
+      }
+    ]
+  },
+  {
+    "key": "civil-c3b9cf90a5e7",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-ket-hon",
+    "question_text": "Khi không có thường trú, nơi cư trú trên tờ khai kết hôn ghi theo đâu?",
+    "claims": [
+      {
+        "text": "Theo tạm trú, nếu không có tạm trú thì nơi ở hiện tại.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 248,
+        "locator": "Phụ lục V, mã 1.000894, tr. PDF 248",
+        "anchor": "nếu không có nơi đăng ký thư ờng trú thì ghi theo nơi đăng ký tạm trú"
+      }
+    ]
+  },
+  {
+    "key": "civil-9a6b07433ded",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-ket-hon",
+    "question_text": "Ai ký bản giấy và ký số Giấy chứng nhận kết hôn?",
+    "claims": [
+      {
+        "text": "Lãnh đạo UBND xã hoặc công chức được ủy quyền.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 245,
+        "locator": "Phụ lục V, mã 1.000894, tr. PDF 245",
+        "anchor": "Lãnh đạo UBND c ấp xã ho ặc công ch ức được uỷ quyền ký bản giấy Giấy chứng nhận kết hôn; ký s ố"
+      }
+    ]
+  },
+  {
+    "key": "civil-059c398f6892",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-ket-hon",
+    "question_text": "Điều kiện cư trú của hai bên để kết hôn lưu động là gì?",
+    "claims": [
+      {
+        "text": "Cùng thường trú trên địa bàn cấp xã.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 585,
+        "locator": "Phụ lục V, mã 1.000593, tr. PDF 585",
+        "anchor": "cùng thường trú trên địa bàn cấp xã"
+      }
+    ]
+  },
+  {
+    "key": "civil-c0515f4ee483",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-ket-hon",
+    "question_text": "Đăng ký kết hôn lưu động có thể thực hiện ở đâu?",
+    "claims": [
+      {
+        "text": "Tại nhà riêng hoặc địa điểm tổ chức thuận lợi.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 586,
+        "locator": "Phụ lục V, mã 1.000593, tr. PDF 586",
+        "anchor": "tại nhà riêng hoặc tại địa điểm tổ chức đăng ký lưu động"
+      }
+    ]
+  },
+  {
+    "key": "civil-50e45c19b54c",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-ket-hon",
+    "question_text": "Tại điểm lưu động, sau kiểm tra giấy tờ công chức lập gì?",
+    "claims": [
+      {
+        "text": "Phiếu tiếp nhận hồ sơ.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 586,
+        "locator": "Phụ lục V, mã 1.000593, tr. PDF 586",
+        "anchor": "viết Phiếu tiếp nhận hồ sơ"
+      }
+    ]
+  },
+  {
+    "key": "civil-79b94fe421d6",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-ket-hon",
+    "question_text": "Giấy chứng nhận kết hôn lưu động được ký số trên hệ thống nào?",
+    "claims": [
+      {
+        "text": "Hệ thống đăng ký và quản lý hộ tịch của Bộ Tư pháp.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 587,
+        "locator": "Phụ lục V, mã 1.000593, tr. PDF 587",
+        "anchor": "Hệ thống đăng ký và quản lý hộ tịch của Bộ Tư pháp"
+      }
+    ]
+  },
+  {
+    "key": "civil-64685101f3bd",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Nộp bản chụp kèm bản chính trong hồ sơ khai tử được đối chiếu ra sao?",
+    "claims": [
+      {
+        "text": "Cán bộ đối chiếu và ký xác nhận, không đòi bản sao.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 307,
+        "locator": "Phụ lục V, mã 1.000656, tr. PDF 307",
+        "anchor": "kiểm tra, đối chiếu bản chụp với bản chính và ký xác nhận"
+      }
+    ]
+  },
+  {
+    "key": "civil-3f645d184314",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Thời gian chết trong mẫu điện tử khai tử được nhập theo cách nào?",
+    "claims": [
+      {
+        "text": "Tách riêng giờ, phút, ngày, tháng, năm.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 315,
+        "locator": "Phụ lục V, mã 1.000656, tr. PDF 315",
+        "anchor": "Thời gian chết: giờ, phút, ngày, tháng, năm"
+      }
+    ]
+  },
+  {
+    "key": "civil-a82f78fc8a63",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Giấy báo tử trong mẫu khai tử điện tử cần thông tin gì?",
+    "claims": [
+      {
+        "text": "Số, ngày cấp, cơ quan cấp.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 315,
+        "locator": "Phụ lục V, mã 1.000656, tr. PDF 315",
+        "anchor": "Giấy báo tử/Giấy tờ thay thế giấy báo tử: số, ngày, tháng, năm cấp, cơ quan cấp"
+      }
+    ]
+  },
+  {
+    "key": "civil-8342ab423ec6",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Bộ phận Một cửa chuyển hồ sơ đăng ký lại khai tử trong bao lâu?",
+    "claims": [
+      {
+        "text": "Không quá 4 giờ làm việc.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 339,
+        "locator": "Phụ lục V, mã 1.005461, tr. PDF 339",
+        "anchor": "Không quá 04 giờ làm việc"
+      }
+    ]
+  },
+  {
+    "key": "civil-5e38e3720bbc",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Người không biết chữ đi khai tử lưu động ký tờ khai thế nào?",
+    "claims": [
+      {
+        "text": "Công chức ghi, đọc lại và hướng dẫn điểm chỉ.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 600,
+        "locator": "Phụ lục V, mã 1.000419, tr. PDF 600",
+        "anchor": "Trường hợp công dân không biết chữ thì Công chức làm công tác Tư pháp - hộ tịch ghi Tờ khai, sau đó đọc cho người yêu cầu nghe lại nội dung và hướng dẫn người đó điểm chỉ vào Tờ khai"
+      }
+    ]
+  },
+  {
+    "key": "civil-5a9103a15e10",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Hệ thống chưa tích hợp chuyển kết quả khai tử lưu động thì công chức làm gì?",
+    "claims": [
+      {
+        "text": "Tải kết quả trên hệ thống Bộ Tư pháp và đẩy lên dịch vụ công trực tuyến.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 601,
+        "locator": "Phụ lục V, mã 1.000419, tr. PDF 601",
+        "anchor": "tải kết quả bản điện tử trên Hệ thống thông tin đăng ký, quản lý hộ tịch"
+      }
+    ]
+  },
+  {
+    "key": "civil-85bffb6b58bd",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Tờ khai xin giấy xác nhận phải ghi nội dung sử dụng nào?",
+    "claims": [
+      {
+        "text": "Mục đích sử dụng giấy.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 621,
+        "locator": "Phụ lục V, mã 1.004873, tr. PDF 621",
+        "anchor": "Mục đích sử dụng Giấy xác nhận tình trạng hôn nhân"
+      }
+    ]
+  },
+  {
+    "key": "civil-2525bda2ca23",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-ket-hon",
+    "question_text": "Biểu mẫu kết hôn điện tử ghi nhận thời điểm hoàn tất thông tin đến mức nào?",
+    "claims": [
+      {
+        "text": "Ghi giờ, phút, giây, ngày, tháng và năm.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 250,
+        "locator": "Phụ lục V, mã 1.000894, tr. PDF 250",
+        "anchor": "giờ, phút, giây, ngày, tháng, năm"
+      }
+    ]
+  }
+]

@@ -21,7 +21,6 @@
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{\small Đề tài 9 — Chứng minh lý thuyết}
-\fancyhead[R]{\small Bản nháp}
 \fancyfoot[C]{\thepage}
 
 \DeclareMathOperator{\Var}{Var}
@@ -44,10 +43,12 @@
 \begin{document}
 {\LARGE\bfseries Phần B — Chứng minh lý thuyết\par}
 {\large Kiến trúc Transformer và tinh chỉnh mô hình ngôn ngữ\par}
-\textbf{Nhóm:} Cao Văn Hà (trưởng nhóm), Hà Mạnh Thế, Trần Duy Hưng.\par
-\textbf{Phạm vi:} Tài liệu chứng minh sáu mệnh đề B.1--B.6 của Đề tài 9 (đề gốc ngày 12/11/2026, tr.~18) \cite{de}. Các chứng minh không cần đầu vào của Phần C. Những ví dụ số trong tài liệu chỉ dùng để minh họa. Mọi logarit là logarit tự nhiên.\par
-\textbf{Trạng thái:} Bản nháp có hỗ trợ AI, chưa được nhóm xác nhận là bản nộp.
+Cao Văn Hà (trưởng nhóm), Hà Mạnh Thế, Trần Duy Hưng.\par
+Tài liệu trình bày sáu chứng minh B.1--B.6 của Đề tài 9 (tr.~18) \cite{de}. Các ví dụ số chỉ dùng để minh họa. Mọi logarit là logarit tự nhiên.
+\begingroup
+\renewcommand{\numberline}[1]{\makebox[2.4em][l]{#1}}
 \tableofcontents
+\endgroup
 
 \section{Phương sai của tích vô hướng và hệ số chia tỷ lệ}
 \label{sec:scale}
@@ -149,7 +150,7 @@ Hai cột của khối này có chuẩn $1$ vì $\cos^2 b+\sin^2 b=1$, và tích
 Lấy $M_\Delta=\diag(M_{\Delta,0},\ldots,M_{\Delta,m-1})$. Vì các khối ngoài đường chéo bằng $0$, phép nhân lên từng cặp tọa độ chính là $u_i(p)\mapsto u_i(p+\Delta)$. Ghép các cặp theo thứ tự ban đầu được $M_\Delta\PE(p)=\PE(p+\Delta)$. Các phần tử của $M_\Delta$ chỉ chứa $\Delta$ và những tần số đã cố định, không chứa $p$. Điều này cho thấy độ dịch cố định có biểu diễn tuyến tính trên PE; không khẳng định mô hình đã học được cách khai thác độ dịch.
 
 \subsection*{Phạm vi: mệnh đề cần số chiều chẵn}
-Giả thiết ``$m$ cặp đầy đủ'' là điều kiện thực sự cần, không phải quy ước trình bày. Cài đặt \texttt{SinusoidalPositionEncoding} trong \texttt{src/attention.py} của nhóm chấp nhận $d_{\mathrm{model}}$ lẻ: với $d_{\mathrm{model}}=2m+1$, mã sinh $m+1$ tần số $\omega_0,\ldots,\omega_m$, đặt $\sin$ vào $m+1$ cột chỉ số chẵn và $\cos$ vào $m$ cột chỉ số lẻ, nên
+Giả thiết ``$m$ cặp đầy đủ'' là điều kiện thực sự cần, không phải quy ước trình bày. Trong \texttt{src/attention.py}, lớp mã hóa vị trí hình sin chấp nhận $d_{\mathrm{model}}$ lẻ. Với $d_{\mathrm{model}}=2m+1$, mã sinh $m+1$ tần số $\omega_0,\ldots,\omega_m$, đặt $\sin$ vào $m+1$ cột chỉ số chẵn và $\cos$ vào $m$ cột chỉ số lẻ, nên
 \[
   \PE(p)=\bigl(\sin p\omega_0,\ \cos p\omega_0,\ \ldots,\
                 \sin p\omega_{m-1},\ \cos p\omega_{m-1},\

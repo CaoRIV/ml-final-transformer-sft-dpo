@@ -1,0 +1,212 @@
+[
+  {
+    "key": "b05-2163-form-proxy-relationship",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Tôi nộp thay cho người xin Giấy xác nhận tình trạng hôn nhân; biểu mẫu phương án hỏi quan hệ của tôi với ai? (Theo phương án 2163/QĐ-BTP.)",
+    "claims": [
+      {
+        "text": "Mục (5) ghi quan hệ của người yêu cầu với người được cấp giấy xác nhận, không phải với cán bộ tiếp nhận.",
+        "evidence_id": "BTP-2163",
+        "document_part": "hon_nhan",
+        "locator": "Phương án cấp Giấy xác nhận tình trạng hôn nhân, B.4, tờ khai, Mục (5), đoạn 40",
+        "anchor": "(5) Quan hệ với người được cấp văn bản xác nhận tình trạng hôn nhân;"
+      }
+    ]
+  },
+  {
+    "key": "b05-2163-form-beneficiary-identity",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Tôi có số định danh của chính mình nhưng người được cấp Giấy xác nhận tình trạng hôn nhân không có số định danh. Điều kiện đính kèm giấy tờ ở mục (12) xét số định danh của ai? (Theo phương án 2163/QĐ-BTP.)",
+    "claims": [
+      {
+        "text": "Mục (12) xét số định danh của người được cấp ở Mục (11): nếu người đó không có số định danh thì khai thông tin và đính kèm bản chụp giấy tờ của họ.",
+        "evidence_id": "BTP-2163",
+        "document_part": "hon_nhan",
+        "locator": "Phương án cấp Giấy xác nhận tình trạng hôn nhân, B.4, tờ khai, ghi chú sau Mục (12), đoạn 49",
+        "anchor": "(Chỉ khai thông tin và đính kèm bản chụp giấy tờ trong trường hợp không có Số định danh cá nhân tại Mục 11);"
+      }
+    ]
+  },
+  {
+    "key": "b05-2163-form-marriage-partner-detail",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Tôi cần giấy xác nhận tình trạng hôn nhân để đăng ký kết hôn. Theo mẫu phương án, mục đích sử dụng có cần ghi thông tin người định kết hôn và địa điểm đăng ký không? (Theo phương án 2163/QĐ-BTP.)",
+    "claims": [
+      {
+        "text": "Có. Ghi thông tin người dự định kết hôn: họ, chữ đệm nếu có, tên; ngày tháng năm sinh; quốc tịch; giấy tờ tùy thân và nơi dự định đăng ký kết hôn.",
+        "evidence_id": "BTP-2163",
+        "document_part": "hon_nhan",
+        "locator": "Phương án cấp Giấy xác nhận tình trạng hôn nhân, B.4, tờ khai, Mục (15), đoạn 53",
+        "anchor": "(15) Mục đích sử dụng Giấy xác nhận tình trạng hôn nhân: Ghi rõ mục đích sử dụng văn bản xác nhận tình trạng hôn nhân. Trường hợp sử dụng văn bản xác nhận tình trạng hôn nhân để kết hôn, thì phải ghi rõ kết hôn với ai (họ, chữ đệm (nếu có), tên; ngày, tháng, năm sinh; quốc tịch; giấy tờ tùy thân); nơi dự định đăng ký kết hôn."
+      }
+    ]
+  },
+  {
+    "key": "b05-2163-form-execution-timestamp",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Nếu cần xác định lúc tôi hoàn tất khai biểu mẫu xin giấy xác nhận tình trạng hôn nhân, phương án ghi thời gian chi tiết đến mức nào? (Theo phương án 2163/QĐ-BTP.)",
+    "claims": [
+      {
+        "text": "Mẫu ghi giờ, phút, giây, ngày, tháng, năm hoàn tất việc cung cấp thông tin. Người khai đã đăng nhập và xác thực điện tử trước đó.",
+        "evidence_id": "BTP-2163",
+        "document_part": "hon_nhan",
+        "locator": "Phương án cấp Giấy xác nhận tình trạng hôn nhân, B.4, ghi chú về thời gian hoàn tất, đoạn 60",
+        "anchor": "- Mẫu điện tử tương tác ghi nhận thời gian (giờ, phút, giây, ngày, tháng, năm) hoàn tất việc cung cấp thông tin; người đăng ký hộ tịch trước đó đã đăng nhập vào hệ thống, thực hiện xác thực điện tử theo quy định."
+      }
+    ]
+  },
+  {
+    "key": "b05-2163-vneid-no-extra-signature",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Theo phương án 2163, tôi đã đăng nhập Cổng Dịch vụ công quốc gia bằng VNeID để xin Giấy xác nhận tình trạng hôn nhân. Tôi còn phải ký số biểu mẫu tương tác không?",
+    "claims": [
+      {
+        "text": "Không. Phương án nêu người đăng nhập theo cách này để đề nghị giải quyết thủ tục không phải ký số riêng trên biểu mẫu điện tử tương tác.",
+        "evidence_id": "BTP-2163",
+        "document_part": "hon_nhan",
+        "locator": "Phương án cấp Giấy xác nhận tình trạng hôn nhân, B.5, dòng 1, Mẫu điện tử tương tác, đoạn 85",
+        "anchor": "- Công dân đăng nhập Cổng dịch vụ công quốc gia bằng Ứng dụng định danh quốc gia (VNeID) đề nghị giải quyết thủ tục hành chính thì không phải thực hiện ký số biểu mẫu điện tử tương tác."
+      }
+    ]
+  },
+  {
+    "key": "b05-2163-opt-attach-instead-of-lookup",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Trong luồng đề xuất xin giấy xác nhận tình trạng hôn nhân, ngoài trường hợp nộp theo ủy quyền, lúc nào giao diện đính kèm hồ sơ còn xuất hiện? (Theo phương án 2163/QĐ-BTP.)",
+    "claims": [
+      {
+        "text": "Giao diện đính kèm cũng xuất hiện khi công dân chọn đính kèm hồ sơ thay vì tra cứu dữ liệu.",
+        "evidence_id": "BTP-2163",
+        "document_part": "hon_nhan",
+        "locator": "Phương án cấp Giấy xác nhận tình trạng hôn nhân, B.6, ghi chú giao diện đính kèm, đoạn 237",
+        "anchor": "Bỏ qua bước này, chỉ xuất hiện giao diện yêu cầu đính kèm hồ sơ (là văn bản ủy quyền) đối với trường hợp người yêu cầu là người được ủy quyền hoặc công dân lựa chọn đính kèm hồ sơ thay vì tra cứu dữ liệu."
+      }
+    ]
+  },
+  {
+    "key": "b05-2163-handover-platform-status",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Trong phương án 2163 cho Giấy xác nhận tình trạng hôn nhân, cổng nộp hồ sơ nhận phản hồi trạng thái từ hệ thống nào sau khi hồ sơ được chuyển sang Bộ Tư pháp?",
+    "claims": [
+      {
+        "text": "Hệ thống đăng ký, quản lý hộ tịch điện tử tiếp nhận hồ sơ rồi phản hồi trạng thái về Cổng Dịch vụ công quốc gia hoặc VNeID qua Hệ thống thông tin giải quyết thủ tục hành chính của Bộ Tư pháp.",
+        "evidence_id": "BTP-2163",
+        "document_part": "hon_nhan",
+        "locator": "Phương án cấp Giấy xác nhận tình trạng hôn nhân, B.6, Bước 2, luồng đồng bộ và phản hồi, đoạn 247",
+        "anchor": "- Cổng Dịch vụ công quốc gia/VNeID nhận thông tin thanh toán thành công từ nền tảng thanh toán và tiến hành bóc tách thành phần hồ sơ, thực hiện chuyển hồ sơ (bao gồm biểu mẫu điện tử tương tác, các giấy tờ đính kèm) sang Hệ thống thông tin giải quyết TTHC của Bộ Tư pháp qua Nền tảng chia sẻ và điều phối dữ liệu. Hệ thống thông tin giải quyết TTHC của Bộ Tư pháp đồng bộ hồ sơ về Hệ thống đăng ký, quản lý hộ tịch điện tử. Hệ thống đăng ký, quản lý hộ tịch điện tử tiếp nhận hồ sơ và phản hồi trạng thái cho Cổng Dịch vụ công quốc gia/VNeID qua Hệ thống thông tin giải quyết TTHC của Bộ Tư pháp."
+      }
+    ]
+  },
+  {
+    "key": "b05-2163-physical-return-choice",
+    "record_version": "1",
+    "procedure_family_id": "tinh-trang-hon-nhan",
+    "question_text": "Tôi đã khai xin Giấy xác nhận tình trạng hôn nhân trực tuyến nhưng muốn nhận bản giấy. Trong phương án, bản giấy trả theo phương thức nào? (Theo phương án 2163/QĐ-BTP.)",
+    "claims": [
+      {
+        "text": "Bản giấy được trả theo phương thức công dân đã đăng ký, không mặc nhiên phải trả theo phương thức trực tuyến như cách nộp.",
+        "evidence_id": "BTP-2163",
+        "document_part": "hon_nhan",
+        "locator": "Phương án cấp Giấy xác nhận tình trạng hôn nhân, B.6, Bước 4, nhận kết quả bản giấy, đoạn 260",
+        "anchor": "- Kết quả bản giấy sẽ được trả theo phương thức công dân đăng k‎ý."
+      }
+    ]
+  },
+  {
+    "key": "b05-2163-form-deceased-paper-no-pin",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Trong mẫu khai tử điện tử của phương án 2163, người mất không có số định danh cá nhân. Có phải khai và đính kèm bản chụp giấy tờ tùy thân cho mục thông tin của người mất không?",
+    "claims": [
+      {
+        "text": "Có. Ghi chú của mẫu nêu khai thông tin và đính kèm bản chụp giấy tờ khi không có số định danh cá nhân của người được khai tử tại Mục (10).",
+        "evidence_id": "BTP-2163",
+        "document_part": "khai_tu",
+        "locator": "Phương án đăng ký khai tử, B.4, tờ khai khai tử, ghi chú sau Mục (11), đoạn 47",
+        "anchor": "(Chỉ khai thông tin và đính kèm bản chụp giấy tờ trong trường hợp không có Số định danh cá nhân tại Mục 10)"
+      }
+    ]
+  },
+  {
+    "key": "b05-2163-form-death-time-granularity",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Khi khai thời gian chết trên biểu mẫu phương án 2163, chỉ ngày tháng năm đã đủ chưa hay mẫu còn yêu cầu ghi thời điểm cụ thể hơn?",
+    "claims": [
+      {
+        "text": "Mục (13) tách riêng giờ, phút, ngày, tháng và năm của thời gian chết; chỉ ghi ngày tháng năm không đầy đủ các trường mà mẫu nêu.",
+        "evidence_id": "BTP-2163",
+        "document_part": "khai_tu",
+        "locator": "Phương án đăng ký khai tử, B.4, tờ khai khai tử, Mục (13), đoạn 49",
+        "anchor": "(13) Thời gian chết: giờ, phút, ngày, tháng, năm (tách biệt riêng các trường thông tin giờ, phút, ngày, tháng, năm);"
+      }
+    ]
+  },
+  {
+    "key": "b05-2163-form-notice-details",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Có giấy tờ thay Giấy báo tử, theo phương án 2163 tôi điền những thông tin nào về giấy tờ đó vào tờ khai khai tử?",
+    "claims": [
+      {
+        "text": "Điền số, ngày tháng năm cấp và cơ quan cấp của Giấy báo tử hoặc giấy tờ thay thế.",
+        "evidence_id": "BTP-2163",
+        "document_part": "khai_tu",
+        "locator": "Phương án đăng ký khai tử, B.4, tờ khai khai tử, Mục (16), đoạn 52",
+        "anchor": "(16) Giấy báo tử hoặc Giấy tờ thay thế giấy báo tử: số, ngày, tháng, năm cấp, cơ quan cấp"
+      }
+    ]
+  },
+  {
+    "key": "b05-2163-optional-upload-authorization",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Hệ thống đã khai thác dữ liệu Giấy báo tử có ký số, nhưng tôi nộp khai tử theo ủy quyền. Theo phương án 2163, giấy tờ nào vẫn phải đính kèm?",
+    "claims": [
+      {
+        "text": "Văn bản ủy quyền vẫn thuộc trường hợp xuất hiện yêu cầu đính kèm nếu người nộp là người được ủy quyền; dữ liệu Giấy báo tử không thay cho văn bản ủy quyền.",
+        "evidence_id": "BTP-2163",
+        "document_part": "khai_tu",
+        "locator": "Phương án đăng ký khai tử, B.6, ghi chú trường hợp phải đính kèm, đoạn 235",
+        "anchor": "Bỏ qua bước này nếu cơ quan đăng ký hộ tịch đã khai thác được dữ liệu điện tử có ký số của Giấy báo tử, chỉ xuất hiện giao diện yêu cầu đính kèm hồ sơ là: văn bản ủy quyền đối với trường hợp người yêu cầu là người được ủy quyền; Giấy tờ, tài liệu, chứng cứ do cơ quan, tổ chức có thẩm quyền cấp hoặc xác nhận hợp lệ chứng minh sự kiện chết đối với trường hợp đăng ký khai tử cho người chết đã lâu, không có Giấy báo tử hoặc giấy tờ thay thế Giấy báo tử."
+      }
+    ]
+  },
+  {
+    "key": "b05-2163-notice-intake-channels",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Theo phương án 2163, người nộp hồ sơ khai tử điện tử có thể nhận thông báo kiểm tra hồ sơ qua những kênh nào?",
+    "claims": [
+      {
+        "text": "Phương án nêu thư điện tử, tin nhắn điện thoại hoặc thông báo gửi tới tài khoản cá nhân trên Cổng Dịch vụ công quốc gia hoặc VNeID; đây là mô tả phương án, không xác nhận các kênh đã vận hành.",
+        "evidence_id": "BTP-2163",
+        "document_part": "khai_tu",
+        "locator": "Phương án đăng ký khai tử, B.6, Bước 2, kênh thông báo, đoạn 245",
+        "anchor": "- Công chức tiếp nhận kiểm tra tính chính xác, đầy đủ của thành phần hồ sơ. Thông báo qua email, tin nhắn điện thoại hoặc gửi thông báo đến tài khoản của cá nhân trên Cổng Dịch vụ công Quốc gia/VNeID các trường hợp sau:"
+      }
+    ]
+  },
+  {
+    "key": "b05-2163-implementation-testing-assignment",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Có thể lấy riêng phụ lục 2163 để kết luận quy trình đăng ký khai tử điện tử đó đã được kiểm thử và vận hành tại Hà Nội chưa?",
+    "claims": [
+      {
+        "text": "Chưa. Phần tổ chức thực hiện giao Cục Công nghệ thông tin phối hợp các đơn vị để kiểm thử trên hệ thống tập trung của Bộ Tư pháp và Cổng Dịch vụ công quốc gia, rồi đánh giá hiệu quả. Nội dung giao việc không phải bằng chứng đã kiểm thử hoặc vận hành tại Hà Nội.",
+        "evidence_id": "BTP-2163",
+        "document_part": "khai_tu",
+        "locator": "Phương án đăng ký khai tử, D, tổ chức thực hiện, kiểm thử, đoạn 269",
+        "anchor": "- Căn cứ kết quả tái thiết kế quy trình, Cục Công nghệ thông tin chủ trì, phối hợp với Cục Hành chính tư pháp, Cục Kiểm soát thủ tục hành chính thực hiện kiểm thử thủ tục hành chính trên Hệ thống thông tin giải quyết thủ tục hành chính tập trung của Bộ Tư pháp, Cổng Dịch vụ công quốc gia và đánh giá hiệu quả, thực hiện theo tiến độ yêu cầu tại Quyết định số 1775/QĐ-BTP ngày 29/07/2026 của Bộ trưởng Bộ Tư pháp."
+      }
+    ]
+  }
+]

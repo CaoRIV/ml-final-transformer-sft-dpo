@@ -51,6 +51,10 @@ Thumbs.db
 *.fdb_latexmk
 *.synctex.gz
 
+# Private cover metadata and locally compiled submission PDF
+/docs/report/student-ids.local.tex
+/docs/report/report.pdf
+
 # Future reference PDFs stay local pending redistribution review.
 # Already tracked PDFs are NOT removed by this rule.
 /references/*.pdf

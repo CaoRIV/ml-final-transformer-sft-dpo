@@ -1,0 +1,362 @@
+[
+  {
+    "key": "b05-blds-surname-parents-agreement",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Hai bên cha mẹ có họ khác nhau và đều được xác định khi đăng ký khai sinh. Có bắt buộc con phải theo họ cha không?",
+    "claims": [
+      {
+        "text": "Không. Họ của con theo họ cha đẻ hoặc mẹ đẻ do cha mẹ thỏa thuận; nếu không có thỏa thuận thì xác định theo tập quán.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 7,
+        "locator": "Điều 26 khoản 2, tr. PDF 7",
+        "anchor": "Họ của cá nhân được xác định là họ của cha đẻ hoặc họ của mẹ đẻ theo thỏa thuận của cha mẹ; nếu không có th ỏa thuận thì họ của con được xác định theo tập quán."
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-name-writing-system",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Khi đi khai sinh cho con là công dân Việt Nam, cha mẹ có thể chọn tên bằng một chữ số hoặc một ký hiệu không phải chữ không?",
+    "claims": [
+      {
+        "text": "Không. Tên phải bằng tiếng Việt hoặc tiếng dân tộc khác của Việt Nam, không đặt bằng số hoặc bằng một ký tự không phải là chữ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 7,
+        "locator": "Điều 26 khoản 3, tr. PDF 7",
+        "anchor": "Tên của công dân Vi ệt Nam phải bằng tiếng Việt hoặc tiếng dân tộc khác của Việt Nam; không đặt tên bằng số, bằng một ký tự mà không phải là chữ."
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-name-rights-limits",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Một tên tiếng Việt vẫn xâm phạm quyền, lợi ích hợp pháp của người khác. Việc dùng tiếng Việt có làm tên đó đương nhiên hợp lệ để khai sinh không?",
+    "claims": [
+      {
+        "text": "Không. Việc đặt tên vẫn bị hạn chế nếu xâm phạm quyền, lợi ích hợp pháp của người khác hoặc trái nguyên tắc cơ bản của pháp luật dân sự.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 7,
+        "locator": "Điều 26 khoản 3, tr. PDF 7",
+        "anchor": "Việc đặt tên bị hạn chế trong trường hợp xâm phạm đến quyền, lợi ích hợp pháp của người khác hoặc trái với các nguyên tắc cơ bản của pháp luật dân sự quy định tại Điều 3 của Bộ luật này."
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-surname-switch-between-parents",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Con đã có giấy khai sinh theo họ cha đẻ và không có lỗi chính tả. Gia đình có quyền đề nghị chuyển sang họ mẹ đẻ theo diện thay đổi họ không?",
+    "claims": [
+      {
+        "text": "Có. Chuyển giữa họ cha đẻ và họ mẹ đẻ là một căn cứ yêu cầu công nhận thay đổi họ; không phải chứng minh có lỗi ghi chép ban đầu.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 7,
+        "locator": "Điều 27 khoản 1 điểm a, tr. PDF 7",
+        "anchor": "Thay đổi họ cho con đẻ từ họ của cha đẻ sang họ của mẹ đẻ hoặc ngược lại;"
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-surname-after-adoption",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Sau khi đã có quan hệ nuôi con nuôi hợp pháp, cha mẹ nuôi có thể yêu cầu chuyển họ đang theo cha mẹ đẻ sang họ của một người nuôi không?",
+    "claims": [
+      {
+        "text": "Có. Cha nuôi hoặc mẹ nuôi có thể yêu cầu thay đổi họ của con nuôi từ họ cha đẻ hoặc mẹ đẻ sang họ cha nuôi hoặc mẹ nuôi.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 7,
+        "locator": "Điều 27 khoản 1 điểm b, tr. PDF 7",
+        "anchor": "Thay đổi họ cho con nuôi từ họ của cha đẻ hoặc mẹ đẻ sang họ của cha nuôi hoặc họ của mẹ nuôi theo yêu cầu của cha nuôi, mẹ nuôi;"
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-surname-after-adoption-ends",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Quan hệ nuôi con nuôi đã chấm dứt. Có thể yêu cầu lấy lại họ theo cha đẻ hoặc mẹ đẻ trong hồ sơ hộ tịch không?",
+    "claims": [
+      {
+        "text": "Có. Người con đã thôi làm con nuôi hoặc cha đẻ, mẹ đẻ có thể yêu cầu lấy lại họ theo họ cha đẻ hoặc mẹ đẻ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 8,
+        "locator": "Điều 27 khoản 1 điểm c, tr. PDF 8",
+        "anchor": "Khi người con nuôi thôi làm con nuôi và ng ười này hoặc cha đẻ, mẹ đẻ yêu cầu lấy lại họ cho người đó theo họ của cha đẻ hoặc mẹ đẻ;"
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-names-after-parentage",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Sau khi xác định được cha cho con, ai có thể yêu cầu thay đổi họ của con theo căn cứ xác định cha, mẹ?",
+    "claims": [
+      {
+        "text": "Cha đẻ, mẹ đẻ hoặc chính người con có thể yêu cầu thay đổi họ cho con khi xác định được cha, mẹ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 8,
+        "locator": "Điều 27 khoản 1 điểm d, tr. PDF 8",
+        "anchor": "Thay đổi họ cho con theo yêu c ầu của cha đẻ, mẹ đẻ hoặc của con khi xác định cha, m ẹ cho con;"
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-names-after-found-family",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Một người bị lưu lạc đã tìm được nguồn gốc huyết thống. Đây có phải căn cứ để người đó xin thay đổi tên trong giấy tờ hộ tịch không?",
+    "claims": [
+      {
+        "text": "Có. Người bị lưu lạc đã tìm được nguồn gốc huyết thống của mình thuộc trường hợp có quyền yêu cầu thay đổi tên.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 8,
+        "locator": "Điều 28 khoản 1 điểm d, tr. PDF 8",
+        "anchor": "Thay đổi tên của người bị lưu lạc đã tìm ra nguồn gốc huyết thống của mình;"
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-surname-changed-by-parent",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Cha hoặc mẹ vừa được công nhận đổi họ. Hồ sơ đề nghị đổi họ của con vì lý do này có thuộc một căn cứ đổi họ riêng không?",
+    "claims": [
+      {
+        "text": "Có. Bộ luật Dân sự liệt kê việc thay đổi họ của con khi cha, mẹ thay đổi họ là một căn cứ yêu cầu thay đổi họ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 8,
+        "locator": "Điều 27 khoản 1 điểm g, tr. PDF 8",
+        "anchor": "Thay đổi họ của con khi cha, mẹ thay đổi họ; h) Trường hợp khác"
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-old-name-existing-obligations",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Tôi có một nghĩa vụ đã xác lập theo tên cũ rồi đổi tên hộ tịch. Chỉ riêng việc đổi tên có làm nghĩa vụ đó chấm dứt không?",
+    "claims": [
+      {
+        "text": "Không. Việc đổi tên không làm thay đổi hoặc chấm dứt quyền và nghĩa vụ dân sự đã xác lập theo tên cũ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 8,
+        "locator": "Điều 28 khoản 3, tr. PDF 8",
+        "anchor": "Việc thay đổi tên của cá nhân không làm thay đổi, chấm dứt quyền, nghĩa vụ dân sự được xác lập theo tên cũ."
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-name-confusion-privacy",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Tên ghi đúng như lúc đăng ký, nhưng việc dùng tên gây nhầm lẫn và ảnh hưởng đến danh dự. Nên xác định đây là căn cứ xin đổi tên hay lỗi phải cải chính?",
+    "claims": [
+      {
+        "text": "Đây có thể là căn cứ yêu cầu thay đổi tên: người có tên có quyền yêu cầu khi việc sử dụng tên đó gây nhầm lẫn, ảnh hưởng đến tình cảm gia đình, danh dự hoặc quyền, lợi ích hợp pháp của mình.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 8,
+        "locator": "Điều 28 khoản 1 điểm a, tr. PDF 8",
+        "anchor": "Theo yêu c ầu của người có tên mà vi ệc sử dụng tên đó gây nh ầm lẫn, ảnh hưởng đến tình cảm gia đình, đến danh dự, quyền, lợi ích hợp pháp của người đó;"
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-restore-birth-name-after-adoption",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Sau khi thôi làm con nuôi, tôi muốn lấy lại tên do cha mẹ đẻ đặt. Quyền yêu cầu có giới hạn cho cha mẹ đẻ không?",
+    "claims": [
+      {
+        "text": "Không. Người đã thôi làm con nuôi hoặc cha đẻ, mẹ đẻ có thể yêu cầu lấy lại tên do cha đẻ, mẹ đẻ đã đặt.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 8,
+        "locator": "Điều 28 khoản 1 điểm b, tr. PDF 8",
+        "anchor": "Theo yêu cầu của cha nuôi, mẹ nuôi về việc thay đổi tên cho con nuôi ho ặc khi người con nuôi thôi làm con nuôi và ng ười này hoặc cha đẻ, mẹ đẻ yêu cầu lấy lại tên mà cha đẻ, mẹ đẻ đã đặt;"
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-name-after-sex-redetermination",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Sau khi đã xác định lại giới tính theo quy định, người đó có thuộc trường hợp được yêu cầu đổi tên trên hồ sơ hộ tịch không?",
+    "claims": [
+      {
+        "text": "Có. Điểm e liệt kê người đã xác định lại giới tính hoặc đã chuyển đổi giới tính trong các trường hợp có quyền yêu cầu đổi tên. Đây không phải hướng dẫn thủ tục xác định lại giới tính.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 8,
+        "locator": "Điều 28 khoản 1 điểm e, tr. PDF 8",
+        "anchor": "Thay đổi tên của người đã xác định lại giới tính, người đã chuyển đổi giới tính;"
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-ethnicity-different-customs",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Cha mẹ đẻ thuộc hai dân tộc khác nhau, không thỏa thuận được và tập quán hai bên cũng khác nhau. Tiêu chí nào dùng để xác định dân tộc của con lúc khai sinh?",
+    "claims": [
+      {
+        "text": "Khi không thỏa thuận được thì theo tập quán; nếu tập quán khác nhau, xác định theo tập quán của dân tộc ít người hơn.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 9,
+        "locator": "Điều 29 khoản 2, tr. PDF 9",
+        "anchor": "trường hợp không có th ỏa thuận thì dân t ộc của con được xác định theo tập quán; trường hợp tập quán khác nhau thì dân t ộc của con được xác định theo t ập quán của dân tộc ít người hơn."
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-ethnicity-parents-different",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Đã đăng ký theo dân tộc của mẹ đẻ, nay muốn xác định lại theo dân tộc của cha đẻ. Hai bên thuộc hai dân tộc khác nhau thì có căn cứ yêu cầu không?",
+    "claims": [
+      {
+        "text": "Có. Khi cha đẻ, mẹ đẻ thuộc hai dân tộc khác nhau, cá nhân có quyền yêu cầu xác định lại theo dân tộc của cha đẻ hoặc mẹ đẻ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 9,
+        "locator": "Điều 29 khoản 3 điểm a, tr. PDF 9",
+        "anchor": "Xác định lại theo dân t ộc của cha đẻ hoặc mẹ đẻ trong tr ường hợp cha đẻ, mẹ đẻ thuộc hai dân tộc khác nhau;"
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-ethnicity-adopted-birth-parents-found",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Một người con nuôi nay đã xác định được cha mẹ đẻ. Có thể yêu cầu xác định lại dân tộc theo cha đẻ hoặc mẹ đẻ không?",
+    "claims": [
+      {
+        "text": "Có. Việc con nuôi đã xác định được cha đẻ, mẹ đẻ là căn cứ luật định để yêu cầu xác định lại dân tộc theo cha đẻ hoặc mẹ đẻ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 9,
+        "locator": "Điều 29 khoản 3 điểm b, tr. PDF 9",
+        "anchor": "Xác định lại theo dân tộc của cha đẻ hoặc mẹ đẻ trong trường hợp con nuôi đã xác định được cha đẻ, mẹ đẻ của mình."
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-ethnicity-impermissible-motives",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Việc yêu cầu xác định lại dân tộc chỉ nhằm trục lợi bị hạn chế hay bị cấm?",
+    "claims": [
+      {
+        "text": "Bị cấm. Luật cấm lợi dụng việc xác định lại dân tộc để trục lợi hoặc gây chia rẽ, phương hại đoàn kết giữa các dân tộc Việt Nam.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 9,
+        "locator": "Điều 29 khoản 5, tr. PDF 9",
+        "anchor": "C ấm l ợi d ụng vi ệc xác định l ại dân t ộc nh ằm mục đích tr ục l ợi ho ặc gây chia rẽ, phương hại đến sự đoàn kết của các dân tộc Việt Nam."
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-newborn-24hour-threshold",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Trẻ được sinh ra sống đúng 24 giờ rồi mất. Chỉ khai tử hay phải đăng ký cả khai sinh?",
+    "claims": [
+      {
+        "text": "Phải đăng ký cả khai sinh và khai tử vì đúng 24 giờ đã đạt ngưỡng từ 24 giờ trở lên. Dưới 24 giờ không bắt buộc, trừ khi cha đẻ hoặc mẹ đẻ có yêu cầu.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 9,
+        "locator": "Điều 30 khoản 3, tr. PDF 9",
+        "anchor": "Trẻ em sinh ra mà s ống được từ hai mươi bốn giờ trở lên mới chết thì ph ải được khai sinh và khai t ử; nếu sinh ra mà s ống dưới hai m ươi bốn giờ thì không phải khai sinh và khai tử, trừ trường hợp cha đẻ, mẹ đẻ có yêu cầu."
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-missing-is-not-death-document",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Tôi chỉ có quyết định tuyên bố mất tích. Quyết định này nói đến ghi chú mất tích hay tự xác định người đó đã chết để khai tử?",
+    "claims": [
+      {
+        "text": "Quyết định tuyên bố mất tích được gửi nơi cư trú cuối cùng để ghi chú việc mất tích; bản thân quyết định đó không phải quyết định tuyên bố một người đã chết.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 21,
+        "locator": "Điều 68 khoản 3, tr. PDF 21",
+        "anchor": "Quyết định của Tòa án tuyên b ố một người mất tích ph ải được gửi cho Ủy ban nhân dân c ấp xã n ơi cư trú cu ối cùng c ủa người bị tuyên b ố mất tích để ghi chú theo quy định của pháp luật về hộ tịch."
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-declared-death-date-by-court",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Có quyết định tuyên bố một người đã chết nhưng gia đình không biết chính xác ngày xảy ra sự việc. Ai xác định ngày chết trong trường hợp này?",
+    "claims": [
+      {
+        "text": "Tòa án xác định ngày chết của người bị tuyên bố đã chết căn cứ các trường hợp nêu tại khoản 1 Điều 71; không mặc nhiên lấy ngày nộp hồ sơ khai tử.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 22,
+        "locator": "Điều 71 khoản 2, tr. PDF 22",
+        "anchor": "Căn cứ vào các tr ường hợp quy định tại khoản 1 Điều này, Tòa án xác định ngày chết của người bị tuyên bố là đã chết."
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-missing-order-then-death-date",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Đã có quyết định của Tòa tuyên bố mất tích. Nếu vẫn không có tin xác thực còn sống, mốc ba năm để yêu cầu quyết định tuyên bố chết tính từ ngày nào?",
+    "claims": [
+      {
+        "text": "Theo điểm a, tính từ ngày quyết định tuyên bố mất tích của Tòa án có hiệu lực pháp luật, và sau ba năm vẫn không có tin xác thực người đó còn sống.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 22,
+        "locator": "Điều 71 khoản 1 điểm a, tr. PDF 22",
+        "anchor": "Sau 03 năm, kể từ ngày quyết định tuyên bố mất tích của Tòa án có hiệu lực pháp luật mà vẫn không có tin tức xác thực là còn sống;"
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-accident-missing-vs-established-death",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Người mất liên lạc sau thiên tai và không có bằng chứng xác thực còn sống, chứ chưa xác định tử vong. Khi xem xét xin quyết định tuyên bố chết, mốc thông thường của trường hợp này tính thế nào?",
+    "claims": [
+      {
+        "text": "Điểm c nêu sau hai năm kể từ ngày tai nạn, thảm họa hoặc thiên tai chấm dứt mà vẫn không có tin xác thực còn sống, trừ quy định khác của pháp luật.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 22,
+        "locator": "Điều 71 khoản 1 điểm c, tr. PDF 22",
+        "anchor": "Bị tai nạn hoặc thảm họa, thiên tai mà sau 02 n ăm, kể từ ngày tai n ạn hoặc thảm ho ạ, thiên tai đó ch ấm d ứt v ẫn không có tin t ức xác th ực là còn s ống, tr ừ trường hợp pháp luật có quy định khác;"
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-court-revokes-death-on-return",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Người đã bị tuyên bố chết trở về. Có thể yêu cầu Tòa án hủy quyết định dựa vào việc họ còn sống hay chỉ sửa tờ khai tử cũ?",
+    "claims": [
+      {
+        "text": "Có thể yêu cầu Tòa án hủy quyết định tuyên bố chết. Người đó hoặc người có quyền, lợi ích liên quan có quyền yêu cầu khi người bị tuyên bố chết trở về hoặc có tin xác thực họ còn sống.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 22,
+        "locator": "Điều 73 khoản 1, tr. PDF 22",
+        "anchor": "Khi một người bị tuyên bố là đã chết trở về hoặc có tin tức xác thực là người đó còn s ống thì theo yêu c ầu của người đó hoặc của người có quy ền, lợi ích liên quan, Tòa án ra quyết định hủy bỏ quyết định tuyên bố người đó là đã chết."
+      }
+    ]
+  },
+  {
+    "key": "b05-blds-where-revocation-notified",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-tu",
+    "question_text": "Tòa đã hủy quyết định tuyên bố một người là đã chết. Quyết định hủy được gửi đến đâu để ghi chú hộ tịch?",
+    "claims": [
+      {
+        "text": "Quyết định hủy phải được gửi tới UBND cấp xã nơi cư trú của người trước đó bị tuyên bố đã chết để ghi chú hộ tịch.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 23,
+        "locator": "Điều 73 khoản 5, tr. PDF 23",
+        "anchor": "Quy ết định c ủa Tòa án h ủy b ỏ quy ết định tuyên b ố m ột ng ười là đã ch ết phải được gửi cho Ủy ban nhân dân c ấp xã nơi cư trú của người bị tuyên bố là đã chết để ghi chú theo quy định của pháp luật về hộ tịch."
+      }
+    ]
+  }
+]

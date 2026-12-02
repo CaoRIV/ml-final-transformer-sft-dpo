@@ -27,24 +27,28 @@ python scripts/reproduce.py
 | Phần | Nội dung | Mã và tài liệu |
 |---|---|---|
 | A · Cài đặt | Tự viết Transformer decoder, mô hình ngôn ngữ ký tự, LoRA và hàm mất mát DPO bằng PyTorch. Mô hình ký tự học trên *Truyện Kiều* bản 1911, độc lập với trợ lý hành chính. | [Mã nguồn](src/) · [Corpus ký tự](docs/data/char-corpus.md) · [Kiểm thử](tests/) |
-| B · Lý thuyết | Sáu chứng minh về attention, mã hóa vị trí, LoRA, DPO và mối liên hệ giữa cross-entropy, KL và perplexity. | [Bản thảo LaTeX](docs/theory/part-b.tex) |
+| B · Lý thuyết | Sáu chứng minh về attention, mã hóa vị trí, LoRA, DPO và mối liên hệ giữa cross-entropy, KL và perplexity. | [PDF đã chốt](docs/theory/part-b.pdf) · [Nguồn LaTeX](docs/theory/part-b.tex) |
 | C · Kiểm chứng | Tính attention có mask, chi phí decoder, số tham số và bộ nhớ LoRA/QLoRA, loss và gradient DPO. Bộ nhớ ở C.3 là ước lượng, không phải số đo GPU. | [Các notebook tính toán](notebooks/) |
 | D · Ứng dụng | Soạn QA có trích dẫn từ văn bản chính thức và huấn luyện SFT. Bước đánh giá theo đề bài là so sánh mô hình gốc, SFT và SFT+DPO trên cùng tập test độc lập. | [Quy trình dữ liệu](docs/data/README.md) · [Script huấn luyện SFT](scripts/train_d3_sft.py) |
 
 ## Kết quả SFT thử nghiệm
 
-Nhóm tinh chỉnh Qwen2.5-1.5B-Instruct bằng QLoRA 4-bit trên Tesla T4 (seed 41, hai epoch). Bản `release-01` gồm **18 QA huấn luyện và 6 QA validation** đã kiểm thủ công. Perplexity trên 388 token trả lời của tập validation giảm từ **4,53 xuống 3,46**; chạy nối từ checkpoint epoch 1 cho cùng NLL và perplexity ở epoch 2.
+Trên Tesla T4, nhóm so bốn cấu hình QLoRA cho Qwen2.5-1.5B-Instruct bằng `release-01` (**18 QA train, 6 QA validation**). Cấu hình được chọn trong phép so là **rank 16, alpha 32, learning rate `1e-4`, 2 epoch**. Năm lượt huấn luyện độc lập (seed 41–45) đạt **PPL validation 3,0983 ± 0,0088** (trung bình ± SD mẫu). Tập validation này cũng dùng để chọn cấu hình; kết quả không phải đánh giá trên `USER_TEST`.
 
-Perplexity không đo độ đúng của câu trả lời hành chính. Khi hỏi thử, mô hình **trả sai thời hạn xác nhận thông tin hộ tịch** và **không từ chối câu hỏi về thị thực Nhật Bản**. [Nhật ký thí nghiệm](docs/progress/project-context.md#d3--kết-quả-pilot-do-nhóm-chạy-trên-kaggle) ghi cấu hình, kết quả chạy nối và hai trường hợp này.
+Ở lượt pilot ban đầu (rank 8, seed 41), resume từ epoch 1 tái lập NLL/PPL epoch 2. Khi hỏi thử adapter **của lượt ban đầu**, mô hình trả sai thời hạn xác nhận thông tin hộ tịch và không từ chối câu hỏi về thị thực Nhật Bản. Không suy từ PPL ra độ đúng. Xem [nhật ký D.3](docs/progress/project-context.md#d3--kết-quả-pilot-do-nhóm-chạy-trên-kaggle).
 
-[Lô b03](docs/data/README.md#tập-chính-d2--lô-ứng-viên-b03) có 400 QA ứng viên, **đã bao gồm** 24 QA của pilot; đây chưa phải tập huấn luyện đã phát hành. Yêu cầu của đề là ít nhất 2.000 QA có trích dẫn, kiểm thủ công ít nhất 20%, và ít nhất 500 cặp ưu tiên được hai người chấm độc lập.
+[Bản chốt ứng viên D.2 b05](docs/data/README.md#tập-chính-d2--bản-chốt-ứng-viên-b05) có **798 QA có trích dẫn** (792 train, 6 validation), đã bao gồm 24 QA pilot. D.2 **chưa đạt yêu cầu đề**: ít nhất 2.000 QA có trích dẫn, ít nhất 20% kiểm thủ công và tập test riêng từ khảo sát người thật. Chỉ pilot đã phát hành cho SFT.
 
 ### D.3 — chuẩn bị SFT trên Kaggle
 
-- **Huấn luyện:** mở [notebook SFT](notebooks/09_d3_sft_kaggle.ipynb) trên Kaggle Private với gói mã và `release-01`. Kiểm tra đầu vào trên CPU với `INSTALL_PACKAGES=False`, `RUN_TRAIN=False`; chỉ bật GPU để huấn luyện sau khi thấy `release-valid`. Các phiên bản thư viện nằm trong [requirements-d3.txt](requirements-d3.txt).
+- **Chọn cấu hình pilot và chạy lặp:** dùng [notebook 09 mới](notebooks/09_d3_sft_kaggle.ipynb), gói mã mới từ `python scripts/package_d3_kaggle.py`, và dataset Private **D3-Release release-01** đã có. Giữ `MODE='pilot-study'`, `INSTALL_PACKAGES=False`, `RUN_TRAIN=False` khi kiểm CPU. Sau `release-valid` (18 train + 6 validation), bật một T4 và `RUN_TRAIN=True`; bật `INSTALL_PACKAGES` chỉ khi thiếu phiên bản và được phép tải. Save Version riêng tư rồi lấy `d3-pilot-study-release-01/pilot-study.json`. Lượt đơn hoặc resume cũ dùng `MODE='single'`. Không đưa b05 vào notebook.
 - **Hỏi thử mà không huấn luyện lại:** mở [notebook suy luận](notebooks/10_d3_hoi_thu_kaggle.ipynb). `CODE_DIR` trỏ tới gói mã chứa `src/`; `RUN_DIR` trỏ tới thư mục kết quả chứa `run_manifest.json`, `summary.json` và `best_adapter/`. Chạy tuần tự rồi nhập câu hỏi vào `hoi(...)`.
 
 Dữ liệu phát hành nội bộ và checkpoint không đi kèm bản clone. Quyền sử dụng `release-01` trên Kaggle Private không áp dụng cho b03. Phiếu đã điền, văn bản đồng ý và dữ liệu khảo sát không đưa lên Git; xem [quy trình bảo vệ dữ liệu](docs/data/privacy-workflow.md).
+
+### D.4 — từ hai phiếu chấm đến DPO
+
+Để minh chứng nhanh, dùng [D.4 pilot trên Kaggle Private](docs/data/d4-dpo.md#thí-điểm-dpo-tối-đa-24-cặp-trên-kaggle-private): tối đa 24 cặp trước lọc từ `release-01`, nhãn do SFT tự chấm, không tính vào chỉ tiêu 500. Quy trình chính vẫn yêu cầu hai phiếu độc lập cho mỗi cặp. Đã có mã, **chưa có kết quả DPO thực nghiệm**.
 
 ## Tài liệu
 

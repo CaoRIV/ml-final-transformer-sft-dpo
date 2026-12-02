@@ -1,0 +1,37 @@
+[
+  {
+    "key": "b05-fee-local-online-rate",
+    "record_version": "1",
+    "procedure_family_id": "cai-chinh-ho-tich",
+    "question_text": "Nộp hồ sơ cải chính hộ tịch trực tuyến tại Hà Nội: với khoản lệ phí thuộc thẩm quyền HĐND Thành phố, Nghị quyết 77 ấn định mức thu thế nào?",
+    "claims": [{"text": "Mức thu là 0 đồng đối với phí, lệ phí thuộc thẩm quyền ban hành của HĐND Hà Nội khi thực hiện dịch vụ công trực tuyến. Quy định này không bao gồm phí thẩm định hồ sơ.", "evidence_id": "HN-NQ-77", "page": 4, "locator": "Phụ lục I, mục IV, tr. PDF 4", "anchor": "IV. Đối với các thủ tục hành chính có mức thu phí, lệ phí thuộc thẩm quyền ban hành của Hội đồng nhân dân thành phố Hà Nội, khi thực hiện dịch vụ công trực tuyến, mức thu phí, lệ phí được ấn định bằng không (0 đồng) (kh ông bao gồm phí thẩm định hồ sơ)."}]
+  },
+  {
+    "key": "b05-fee-national-support-online",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky",
+    "question_text": "Một khoản phí chứng thực do Bộ Tài chính quy định được hỗ trợ theo chính sách nào của Hà Nội nếu thủ tục đó được thực hiện trực tuyến?",
+    "claims": [{"text": "Theo Nghị quyết 77, tổ chức hoặc cá nhân thực hiện dịch vụ công trực tuyến được hỗ trợ 100% mức phí, lệ phí có mức thu do Bộ Tài chính quy định; khoản phí thẩm định hồ sơ không nằm trong chính sách này.", "evidence_id": "HN-NQ-77", "page": 4, "locator": "Phụ lục I, mục III, tr. PDF 4", "anchor": "III. Hỗ trợ 100% mức phí, lệ phí đối với các thủ tục hành chính có mức thu do Bộ Tài chính quy định khi tổ chức, cá nhân thực hiện dịch vụ công trực tuyến (không bao gồm phí thẩm định hồ sơ)."}]
+  },
+  {
+    "key": "b05-fee-online-return-shipping",
+    "record_version": "1",
+    "procedure_family_id": "trich-luc",
+    "question_text": "Khi yêu cầu cấp bản sao trích lục hộ tịch bằng dịch vụ công trực tuyến trong phạm vi Hà Nội, Nghị quyết 77 hỗ trợ bao nhiêu chi phí chuyển trả kết quả?",
+    "claims": [{"text": "Nghị quyết quy định hỗ trợ 100% chi phí chuyển trả kết quả và hồ sơ thủ tục hành chính cho tổ chức, cá nhân thực hiện dịch vụ công trực tuyến. Đây là khoản chuyển trả, không phải mức lệ phí cấp bản sao.", "evidence_id": "HN-NQ-77", "page": 4, "locator": "Phụ lục I, mục I, tr. PDF 4", "anchor": "I. Hỗ trợ 100% chi phí chuyển trả kết quả, hồ sơ thủ tục hành chính cho tổ chức, cá nhân khi thực hiện dịch vụ công trực tuyến."}]
+  },
+  {
+    "key": "b05-fee-signing-certificate-ceiling",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Nếu cần cấp mới hoặc gia hạn chứng thư chữ ký số để thực hiện giao dịch điện tử khi làm thủ tục hộ tịch, mức trần hỗ trợ của Hà Nội cho mỗi cá nhân là bao nhiêu?",
+    "claims": [{"text": "Mức hỗ trợ cấp mới và gia hạn chứng thư chữ ký số không vượt quá 100.000 đồng mỗi cá nhân mỗi năm, gồm khoản phát sinh phục vụ ký số khi giao dịch trên Cổng Dịch vụ công quốc gia, VNeID hoặc iHanoi. Đây không phải yêu cầu có chứng thư để nộp mọi hồ sơ hộ tịch.", "evidence_id": "HN-NQ-77", "page": 4, "locator": "Phụ lục I, mục II, tr. PDF 4", "anchor": "II. Hỗ trợ 100% chi phí cấp mới và gia hạn chứng thư chữ ký số đối với cá nhân thực hiện giao dịch điện tử trên Cổng Dịch vụ công quốc gia, Ứng dụng VNeID và Ứng dụng Công dân Thủ đô số (iHanoi). Chi phí hỗ trợ cho mỗi cá nhân không vượt quá 100.000 đồng/năm, bao gồm các khoản phát sinh phục vụ việc ký số trong giao dịch điện tử."}]
+  },
+  {
+    "key": "b05-fee-online-organization-eligibility",
+    "record_version": "1",
+    "procedure_family_id": "trich-luc",
+    "question_text": "Một tổ chức có thẩm quyền yêu cầu trích lục qua dịch vụ công trực tuyến tại Hà Nội có thuộc nhóm đối tượng Nghị quyết 77 áp dụng, hay nghị quyết chỉ dành cho cá nhân?",
+    "claims": [{"text": "Nghị quyết áp dụng cho cả tổ chức và cá nhân thực hiện dịch vụ công trực tuyến đối với thủ tục thuộc phạm vi quản lý của UBND Thành phố Hà Nội. Đây là quy định về đối tượng chính sách; không tự cấp thẩm quyền yêu cầu trích lục cho mọi tổ chức.", "evidence_id": "HN-NQ-77", "page": 2, "locator": "Điều 2, khoản 2, tr. PDF 2", "anchor": "2. Tổ chức, cá nhân thực hiện dịch vụ công trực tuyến đối với các thủ tục hành chính thuộc phạm vi quản lý của Ủy ban nhân dân thành phố Hà Nội."}]
+  }
+]

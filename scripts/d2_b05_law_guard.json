@@ -1,0 +1,932 @@
+[
+  {
+    "key": "law-guard-registration-required",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Việc giám hộ có phải được đăng ký không?",
+    "claims": [
+      {
+        "text": "Có. Việc giám hộ phải được đăng ký tại cơ quan nhà nước có thẩm quyền theo pháp luật về hộ tịch.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 14,
+        "locator": "Điều 46 khoản 3, tr. PDF 14",
+        "anchor": "Việc giám h ộ phải được đăng ký t ại cơ quan nhà n ước có th ẩm quyền theo quy định của pháp luật về hộ tịch."
+      }
+    ]
+  },
+  {
+    "key": "law-ward-no-parents",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Trẻ chưa thành niên không còn cha mẹ hoặc không xác định được cha mẹ có thuộc diện được giám hộ không?",
+    "claims": [
+      {
+        "text": "Có, đây là một trường hợp người được giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 14,
+        "locator": "Điều 47 khoản 1 điểm a, tr. PDF 14",
+        "anchor": "Người chưa thành niên không còn cha, mẹ hoặc không xác định được cha, mẹ;"
+      }
+    ]
+  },
+  {
+    "key": "law-ward-parents-unable-care",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Khi cả cha mẹ không thể thực hiện năng lực hoặc quyền đối với con, người chưa thành niên có thể cần giám hộ trong những trường hợp nào?",
+    "claims": [
+      {
+        "text": "Thuộc diện giám hộ khi cha mẹ đều mất năng lực, đều có khó khăn trong nhận thức và làm chủ hành vi, đều bị hạn chế năng lực, đều bị Tòa án hạn chế quyền đối với con, hoặc đều không có điều kiện chăm sóc giáo dục con và có yêu cầu người giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 14,
+        "locator": "Điều 47 khoản 1 điểm b, tr. PDF 14",
+        "anchor": "Người chưa thành niên có cha, mẹ nhưng cha, mẹ đều mất năng lực hành vi dân sự; cha, mẹ đều có khó khăn trong nhận thức, làm chủ hành vi; cha, mẹ đều bị hạn chế năng lực hành vi dân s ự; cha, m ẹ đều bị Tòa án tuyên b ố hạn chế quyền đối với con; cha, mẹ đều không có điều kiện chăm sóc, giáo dục con và có yêu cầu người giám hộ;"
+      }
+    ]
+  },
+  {
+    "key": "law-ward-incapacitated-adult",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người đã bị mất năng lực hành vi dân sự có là người được giám hộ không?",
+    "claims": [
+      {
+        "text": "Người mất năng lực hành vi dân sự thuộc nhóm người được giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 14,
+        "locator": "Điều 47 khoản 1 điểm c, tr. PDF 14",
+        "anchor": "Người mất năng lực hành vi dân sự;"
+      }
+    ]
+  },
+  {
+    "key": "law-ward-cognitive-difficulty",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người có khó khăn trong nhận thức, làm chủ hành vi có thuộc nhóm người được giám hộ không?",
+    "claims": [
+      {
+        "text": "Người có khó khăn trong nhận thức, làm chủ hành vi thuộc nhóm người được giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 14,
+        "locator": "Điều 47 khoản 1 điểm d, tr. PDF 14",
+        "anchor": "Người có khó khăn trong nhận thức, làm chủ hành vi."
+      }
+    ]
+  },
+  {
+    "key": "law-ward-one-guardian-exceptions",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Một người được giám hộ có thể có hai người giám hộ trong trường hợp nào?",
+    "claims": [
+      {
+        "text": "Nguyên tắc là chỉ một người giám hộ; ngoại lệ là cha mẹ cùng giám hộ cho con hoặc ông bà cùng giám hộ cho cháu.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 14,
+        "locator": "Điều 47 khoản 2, tr. PDF 14",
+        "anchor": "Một người chỉ có thể được một người giám hộ, trừ trường hợp cha, mẹ cùng giám hộ cho con hoặc ông, bà cùng giám hộ cho cháu."
+      }
+    ]
+  },
+  {
+    "key": "law-guardian-prior-choice-writing",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Một người còn đầy đủ năng lực chọn trước người giám hộ cho mình thì lựa chọn đó cần đáp ứng gì?",
+    "claims": [
+      {
+        "text": "Người được chọn phải đồng ý và việc lựa chọn phải lập thành văn bản có công chứng hoặc chứng thực.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 14,
+        "locator": "Điều 48 khoản 2, tr. PDF 14",
+        "anchor": "Vi ệc lựa chọn người giám h ộ phải được lập thành văn bản có công chứng hoặc chứng thực."
+      }
+    ]
+  },
+  {
+    "key": "law-guardian-full-capacity",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Cá nhân muốn làm người giám hộ phải có năng lực hành vi dân sự ở mức nào?",
+    "claims": [
+      {
+        "text": "Phải có năng lực hành vi dân sự đầy đủ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 14,
+        "locator": "Điều 49 khoản 1, tr. PDF 14",
+        "anchor": "Có năng lực hành vi dân sự đầy đủ."
+      }
+    ]
+  },
+  {
+    "key": "law-guardian-moral-practical-conditions",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Ngoài năng lực hành vi dân sự, cá nhân làm giám hộ cần đáp ứng yêu cầu nào?",
+    "claims": [
+      {
+        "text": "Phải có tư cách đạo đức tốt và điều kiện cần thiết để thực hiện quyền, nghĩa vụ của người giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 14,
+        "locator": "Điều 49 khoản 2, tr. PDF 14",
+        "anchor": "Có tư cách đạo đức tốt và các điều kiện cần thiết để thực hiện quyền, nghĩa vụ của người giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-guardian-criminal-disqualification",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người đang bị truy cứu hình sự hoặc chưa được xóa án tích về tội cố ý xâm phạm người khác có được làm giám hộ không?",
+    "claims": [
+      {
+        "text": "Không, nếu liên quan tội cố ý xâm phạm tính mạng, sức khỏe, danh dự, nhân phẩm hoặc tài sản của người khác.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 14,
+        "locator": "Điều 49 khoản 3, tr. PDF 14",
+        "anchor": "Không phải là người đang bị truy cứu trách nhiệm hình sự hoặc người bị kết án nhưng chưa được xoá án tích v ề một trong các t ội cố ý xâm ph ạm tính m ạng, sức khỏe, danh dự, nhân phẩm, tài sản của người khác."
+      }
+    ]
+  },
+  {
+    "key": "law-guardian-child-rights-disqualification",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người bị Tòa án hạn chế quyền đối với con chưa thành niên có được làm giám hộ không?",
+    "claims": [
+      {
+        "text": "Người đã bị Tòa án tuyên bố hạn chế quyền đối với con chưa thành niên không đủ điều kiện làm người giám hộ là cá nhân.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 14,
+        "locator": "Điều 49 khoản 4, tr. PDF 14",
+        "anchor": "Không ph ải là ng ười b ị Tòa án tuyên b ố h ạn ch ế quyền đối v ới con ch ưa thành niên."
+      }
+    ]
+  },
+  {
+    "key": "law-supervisor-relative-appointment-consent",
+    "record_version": "1",
+    "procedure_family_id": "giam-sat-giam-ho",
+    "question_text": "Người thân thích có thể cử người giám sát việc giám hộ như thế nào và người được chọn có phải đồng ý không?",
+    "claims": [
+      {
+        "text": "Họ có thể thỏa thuận cử người thân thích hoặc chọn cá nhân, pháp nhân khác; việc cử hoặc chọn phải được người đó đồng ý.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 15,
+        "locator": "Điều 51 khoản 1, tr. PDF 15",
+        "anchor": "Ng ười thân thích c ủa ng ười được giám h ộ th ỏa thu ận c ử ng ười giám sát việc giám hộ trong số những người thân thích ho ặc chọn cá nhân, pháp nhân khác làm người giám sát việc giám hộ. Việc cử, chọn người giám sát việc giám hộ phải được sự đồng ý của người đó."
+      }
+    ]
+  },
+  {
+    "key": "law-supervisor-property-registration",
+    "record_version": "1",
+    "procedure_family_id": "giam-sat-giam-ho",
+    "question_text": "Việc giám sát liên quan quản lý tài sản của người được giám hộ phải đăng ký ở đâu?",
+    "claims": [
+      {
+        "text": "Phải đăng ký tại UBND cấp xã nơi cư trú của người được giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 15,
+        "locator": "Điều 51 khoản 1, tr. PDF 15",
+        "anchor": "Trường h ợp giám sát vi ệc giám h ộ liên quan đến qu ản lý tài s ản c ủa ng ười được giám hộ thì ng ười giám sát ph ải đăng ký t ại Ủy ban nhân dân c ấp xã n ơi cư trú của người được giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-supervisor-relative-order",
+    "record_version": "1",
+    "procedure_family_id": "giam-sat-giam-ho",
+    "question_text": "Khi xác định người thân thích để cử người giám sát, thứ tự nhóm thân thích được xác định thế nào?",
+    "claims": [
+      {
+        "text": "Ưu tiên vợ, chồng, cha, mẹ, con; sau đó ông bà, anh chị em ruột; cuối cùng bác, chú, cậu, cô, dì ruột.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 15,
+        "locator": "Điều 51 khoản 1, tr. PDF 15",
+        "anchor": "Người thân thích của người được giám hộ là vợ, chồng, cha, mẹ, con của người được giám hộ; nếu không có ai trong s ố những người này thì ng ười thân thích của người được giám h ộ là ông, bà, anh ru ột, chị ruột, em ru ột của người được giám hộ; n ếu c ũng không có ai trong s ố nh ững ng ười này thì ng ười thân thích c ủa người được giám h ộ là bác ru ột, chú ru ột, c ậu ru ột, cô ru ột, dì ru ột c ủa ng ười được giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-supervisor-no-relative",
+    "record_version": "1",
+    "procedure_family_id": "giam-sat-giam-ho",
+    "question_text": "Không có người thân thích hoặc người thân không cử, chọn được người giám sát thì ai cử người giám sát?",
+    "claims": [
+      {
+        "text": "UBND cấp xã nơi cư trú của người giám hộ cử cá nhân hoặc pháp nhân giám sát.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 15,
+        "locator": "Điều 51 khoản 2, tr. PDF 15",
+        "anchor": "Ủy ban nhân dân c ấp xã nơi cư trú của người giám hộ cử cá nhân hoặc pháp nhân giám sát vi ệc giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-supervisor-dispute-court",
+    "record_version": "1",
+    "procedure_family_id": "giam-sat-giam-ho",
+    "question_text": "Tranh chấp về việc cử hoặc chọn người giám sát việc giám hộ do ai quyết định?",
+    "claims": [
+      {
+        "text": "Tòa án quyết định.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 15,
+        "locator": "Điều 51 khoản 2, tr. PDF 15",
+        "anchor": "Trường hợp có tranh ch ấp về việc cử, chọn người giám sát việc giám hộ thì Tòa án quyết định."
+      }
+    ]
+  },
+  {
+    "key": "law-supervisor-eligibility",
+    "record_version": "1",
+    "procedure_family_id": "giam-sat-giam-ho",
+    "question_text": "Cá nhân hoặc pháp nhân muốn làm người giám sát việc giám hộ cần đáp ứng gì?",
+    "claims": [
+      {
+        "text": "Cá nhân phải có năng lực hành vi dân sự đầy đủ; pháp nhân phải có năng lực pháp luật dân sự phù hợp; cả hai phải có điều kiện cần thiết để giám sát.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 15,
+        "locator": "Điều 51 khoản 3, tr. PDF 15",
+        "anchor": "Người giám sát vi ệc giám h ộ phải là người có n ăng lực hành vi dân s ự đầy đủ nếu là cá nhân, có n ăng lực pháp lu ật dân s ự phù h ợp với việc giám sát n ếu là pháp nhân; có điều kiện cần thiết để thực hiện việc giám sát."
+      }
+    ]
+  },
+  {
+    "key": "law-supervisor-monitoring-duty",
+    "record_version": "1",
+    "procedure_family_id": "giam-sat-giam-ho",
+    "question_text": "Người giám sát có được theo dõi và kiểm tra việc thực hiện giám hộ không?",
+    "claims": [
+      {
+        "text": "Có, đây là quyền và nghĩa vụ của người giám sát.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 15,
+        "locator": "Điều 51 khoản 4 điểm a, tr. PDF 15",
+        "anchor": "Theo dõi, kiểm tra người giám hộ trong việc thực hiện giám hộ;"
+      }
+    ]
+  },
+  {
+    "key": "law-supervisor-property-opinion",
+    "record_version": "1",
+    "procedure_family_id": "giam-sat-giam-ho",
+    "question_text": "Trước giao dịch về tài sản thuộc Điều 59, người giám sát có quyền gì?",
+    "claims": [
+      {
+        "text": "Có quyền xem xét và có ý kiến kịp thời bằng văn bản.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 15,
+        "locator": "Điều 51 khoản 4 điểm b, tr. PDF 15",
+        "anchor": "Xem xét, có ý ki ến k ịp th ời b ằng văn b ản v ề việc xác l ập, th ực hiện giao dịch dân sự quy định tại Điều 59 của Bộ luật này;"
+      }
+    ]
+  },
+  {
+    "key": "law-supervisor-request-change-end",
+    "record_version": "1",
+    "procedure_family_id": "giam-sat-giam-ho",
+    "question_text": "Người giám sát có thể yêu cầu cơ quan nhà nước xem xét việc gì?",
+    "claims": [
+      {
+        "text": "Có thể yêu cầu xem xét thay đổi hoặc chấm dứt giám hộ, giám sát việc giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 15,
+        "locator": "Điều 51 khoản 4 điểm c, tr. PDF 15",
+        "anchor": "Yêu cầu cơ quan nhà nước có thẩm quyền về giám hộ xem xét thay đổi hoặc chấm dứt việc giám hộ, giám sát việc giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-minor-natural-guardian-sibling",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Ai là người giám hộ đương nhiên trước tiên của người chưa thành niên, và khi nào chuyển cho anh chị em khác?",
+    "claims": [
+      {
+        "text": "Anh hoặc chị cả là người giám hộ; nếu không đủ điều kiện thì đến người tiếp theo, trừ khi thỏa thuận người khác làm giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 16,
+        "locator": "Điều 52 khoản 1, tr. PDF 16",
+        "anchor": "Anh ruột là anh cả hoặc chị ruột là chị cả là người giám hộ; nếu anh cả hoặc chị cả không có đủ điều kiện làm người giám hộ thì anh ruột hoặc chị ruột tiếp theo là ng ười giám h ộ, tr ừ tr ường h ợp có th ỏa thu ận anh ru ột ho ặc ch ị ru ột khác làm người giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-minor-natural-guardian-grandparents",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Nếu không có anh chị em đủ điều kiện giám hộ, ông bà có thể sắp xếp giám hộ thế nào?",
+    "claims": [
+      {
+        "text": "Ông bà nội, ngoại là người giám hộ hoặc thỏa thuận cử một hoặc một số người trong số họ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 16,
+        "locator": "Điều 52 khoản 2, tr. PDF 16",
+        "anchor": "ông nội, bà nội, ông ngoại, bà ngoại là người giám hộ hoặc những người này thỏa thuận cử một hoặc một số người trong số họ làm người giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-minor-natural-guardian-aunts-uncles",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Khi không có người giám hộ theo thứ tự anh chị em hoặc ông bà, những ai là người giám hộ đương nhiên?",
+    "claims": [
+      {
+        "text": "Bác, chú, cậu, cô hoặc dì ruột.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 16,
+        "locator": "Điều 52 khoản 3, tr. PDF 16",
+        "anchor": "bác ruột, chú ruột, cậu ruột, cô ruột hoặc dì ruột là người giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-incapacitated-natural-guardian-spouse",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Nếu vợ hoặc chồng mất năng lực hành vi dân sự, ai là người giám hộ đương nhiên?",
+    "claims": [
+      {
+        "text": "Người còn lại là người giám hộ, trừ khi người đó cũng mất năng lực hành vi dân sự.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 16,
+        "locator": "Điều 53 khoản 1, tr. PDF 16",
+        "anchor": "Trường hợp vợ là người mất năng lực hành vi dân sự thì chồng là người giám hộ; nếu chồng là người mất năng lực hành vi dân sự thì vợ là người giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-incapacitated-natural-guardian-child",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Cha mẹ mất năng lực hoặc một người mất năng lực còn người kia không đủ điều kiện thì người con nào làm giám hộ?",
+    "claims": [
+      {
+        "text": "Người con cả; nếu không đủ điều kiện thì người con tiếp theo có đủ điều kiện.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 16,
+        "locator": "Điều 53 khoản 2, tr. PDF 16",
+        "anchor": "người con c ả là ng ười giám h ộ; nếu người con c ả không có đủ điều kiện làm người giám hộ thì người con tiếp theo có đủ điều kiện làm người giám hộ là người giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-incapacitated-natural-guardian-parents",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người thành niên mất năng lực không có vợ, chồng, con đủ điều kiện thì ai là người giám hộ?",
+    "claims": [
+      {
+        "text": "Cha hoặc mẹ là người giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 16,
+        "locator": "Điều 53 khoản 3, tr. PDF 16",
+        "anchor": "cha, mẹ là người giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-appointment-no-natural-guardian",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người chưa thành niên hoặc mất năng lực không có người giám hộ đương nhiên thì UBND cấp xã nào có trách nhiệm cử người giám hộ?",
+    "claims": [
+      {
+        "text": "UBND cấp xã nơi cư trú của người được giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 16,
+        "locator": "Điều 54 khoản 1, tr. PDF 16",
+        "anchor": "Ủy ban nhân dân c ấp xã n ơi cư trú c ủa người được giám h ộ có trách nhiệm cử người giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-appointment-guardian-dispute",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Tranh chấp giữa những người giám hộ đương nhiên hoặc tranh chấp về việc cử người giám hộ do ai chỉ định?",
+    "claims": [
+      {
+        "text": "Tòa án chỉ định người giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 16,
+        "locator": "Điều 54 khoản 1, tr. PDF 16",
+        "anchor": "Trường hợp có tranh ch ấp giữa những người giám hộ quy định tại Điều 52 và Điều 53 của Bộ luật này về người giám hộ hoặc tranh chấp về việc cử người giám hộ thì Tòa án chỉ định người giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-appointment-minor-view",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Khi cử hoặc chỉ định giám hộ cho người chưa thành niên từ đủ sáu tuổi, có phải xem xét ý kiến của người đó không?",
+    "claims": [
+      {
+        "text": "Có, phải xem xét nguyện vọng của người đó.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 16,
+        "locator": "Điều 54 khoản 1, tr. PDF 16",
+        "anchor": "Trường hợp cử, chỉ định người giám h ộ cho ng ười chưa thành niên t ừ đủ sáu tuổi trở lên thì phải xem xét nguyện vọng của người này."
+      }
+    ]
+  },
+  {
+    "key": "law-appointment-appointee-consent",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người được cử làm người giám hộ có phải đồng ý không?",
+    "claims": [
+      {
+        "text": "Việc cử một người làm người giám hộ phải được chính người được cử đồng ý.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 16,
+        "locator": "Điều 54 khoản 2, tr. PDF 16",
+        "anchor": "Việc cử người giám h ộ phải được sự đồng ý c ủa người được cử làm ng ười giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-appointment-document-contents",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Văn bản cử người giám hộ phải ghi những nội dung nào?",
+    "claims": [
+      {
+        "text": "Phải ghi lý do cử, quyền và nghĩa vụ cụ thể của người giám hộ, cùng tình trạng tài sản của người được giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 16,
+        "locator": "Điều 54 khoản 3, tr. PDF 16",
+        "anchor": "Việc cử người giám h ộ phải được lập thành v ăn bản, trong đó ghi rõ lý do cử người giám hộ, quyền, nghĩa vụ cụ thể của người giám hộ, tình trạng tài sản của người được giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-cognitive-guardian-court-order",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người giám hộ của người có khó khăn trong nhận thức, làm chủ hành vi do ai chỉ định và chọn trong nhóm nào?",
+    "claims": [
+      {
+        "text": "Tòa án chỉ định trong số những người giám hộ theo Điều 53, trừ trường hợp đã lựa chọn theo khoản 2 Điều 48.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 17,
+        "locator": "Điều 54 khoản 4, tr. PDF 17",
+        "anchor": "người giám hộ của người có khó khăn trong nhận thức, làm chủ hành vi do Tòa án chỉ định trong s ố nh ững ng ười giám h ộ quy định t ại Điều 53 c ủa B ộ lu ật này."
+      }
+    ]
+  },
+  {
+    "key": "law-cognitive-guardian-no-listed-person",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Nếu không có người giám hộ theo Điều 53 cho người có khó khăn trong nhận thức, Tòa án có thể làm gì?",
+    "claims": [
+      {
+        "text": "Tòa án chỉ định người giám hộ hoặc đề nghị một pháp nhân thực hiện việc giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 17,
+        "locator": "Điều 54 khoản 4, tr. PDF 17",
+        "anchor": "Trường h ợp không có ng ười giám h ộ theo quy định trên, Tòa án ch ỉ định ng ười giám hộ hoặc đề nghị một pháp nhân thực hiện việc giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-under15-care-education",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người giám hộ của người chưa đủ 15 tuổi có nghĩa vụ gì về việc chăm sóc?",
+    "claims": [
+      {
+        "text": "Phải chăm sóc và giáo dục người được giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 17,
+        "locator": "Điều 55 khoản 1, tr. PDF 17",
+        "anchor": "Chăm sóc, giáo dục người được giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-under15-representation",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người giám hộ của người chưa đủ 15 tuổi có phải đại diện trong giao dịch dân sự không?",
+    "claims": [
+      {
+        "text": "Có, trừ giao dịch mà pháp luật cho phép người chưa đủ 15 tuổi tự xác lập, thực hiện.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 17,
+        "locator": "Điều 55 khoản 2, tr. PDF 17",
+        "anchor": "Đại diện cho người được giám hộ trong các giao dịch dân sự, trừ trường hợp pháp luật quy định người chưa đủ mười lăm tuổi có thể tự mình xác lập, thực hiện giao dịch dân sự."
+      }
+    ]
+  },
+  {
+    "key": "law-under15-property-management",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Ai phải quản lý tài sản của người được giám hộ chưa đủ 15 tuổi?",
+    "claims": [
+      {
+        "text": "Người giám hộ phải quản lý tài sản đó.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 17,
+        "locator": "Điều 55 khoản 3, tr. PDF 17",
+        "anchor": "Quản lý tài sản của người được giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-15to18-representation",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người giám hộ của người từ đủ 15 đến chưa đủ 18 tuổi đại diện trong giao dịch ra sao?",
+    "claims": [
+      {
+        "text": "Phải đại diện, trừ giao dịch mà pháp luật cho phép người này tự xác lập, thực hiện.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 17,
+        "locator": "Điều 56 khoản 1, tr. PDF 17",
+        "anchor": "Đại diện cho người được giám hộ trong các giao dịch dân sự, trừ trường hợp pháp luật quy định người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi có thể tự mình xác lập, thực hiện giao dịch dân sự."
+      }
+    ]
+  },
+  {
+    "key": "law-incapacitated-treatment",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người giám hộ của người mất năng lực hành vi dân sự có nghĩa vụ gì về điều trị?",
+    "claims": [
+      {
+        "text": "Phải chăm sóc, bảo đảm việc điều trị bệnh cho người được giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 17,
+        "locator": "Điều 57 khoản 1 điểm a, tr. PDF 17",
+        "anchor": "Chăm sóc, bảo đảm việc điều trị bệnh cho người được giám hộ;"
+      }
+    ]
+  },
+  {
+    "key": "law-incapacitated-representation",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người giám hộ của người mất năng lực hành vi dân sự có phải đại diện trong giao dịch dân sự không?",
+    "claims": [
+      {
+        "text": "Người giám hộ có nghĩa vụ đại diện cho người mất năng lực hành vi dân sự trong các giao dịch dân sự.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 17,
+        "locator": "Điều 57 khoản 1 điểm b, tr. PDF 17",
+        "anchor": "Đại diện cho người được giám hộ trong các giao dịch dân sự;"
+      }
+    ]
+  },
+  {
+    "key": "law-incapacitated-property-management",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người giám hộ của người mất năng lực hành vi dân sự có trách nhiệm gì với tài sản của người đó?",
+    "claims": [
+      {
+        "text": "Phải quản lý tài sản của người được giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 17,
+        "locator": "Điều 57 khoản 1 điểm c, tr. PDF 17",
+        "anchor": "Quản lý tài sản của người được giám hộ;"
+      }
+    ]
+  },
+  {
+    "key": "law-cognitive-duties-court-scope",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Nghĩa vụ của người giám hộ cho người có khó khăn trong nhận thức được xác định thế nào?",
+    "claims": [
+      {
+        "text": "Theo quyết định của Tòa án, trong số các nghĩa vụ áp dụng cho người mất năng lực hành vi dân sự.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 17,
+        "locator": "Điều 57 khoản 2, tr. PDF 17",
+        "anchor": "Người giám hộ của người có khó kh ăn trong nhận thức, làm chủ hành vi có nghĩa vụ theo quy ết định của Tòa án trong s ố các ngh ĩa vụ quy định tại khoản 1 Điều này."
+      }
+    ]
+  },
+  {
+    "key": "law-guardian-use-assets-essential-needs",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người giám hộ có thể dùng tài sản của người chưa thành niên hoặc mất năng lực vào việc gì?",
+    "claims": [
+      {
+        "text": "Có thể dùng để chăm sóc và chi cho nhu cầu thiết yếu của người được giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 17,
+        "locator": "Điều 58 khoản 1 điểm a, tr. PDF 17",
+        "anchor": "Sử dụng tài s ản của người được giám hộ để chăm sóc, chi dùng cho nh ững nhu cầu thiết yếu của người được giám hộ;"
+      }
+    ]
+  },
+  {
+    "key": "law-guardian-management-expenses",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người giám hộ có được thanh toán chi phí quản lý tài sản không?",
+    "claims": [
+      {
+        "text": "Được thanh toán các chi phí hợp lý cho việc quản lý tài sản của người được giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 18,
+        "locator": "Điều 58 khoản 1 điểm b, tr. PDF 18",
+        "anchor": "Được thanh toán các chi phí h ợp lý cho việc quản lý tài sản của người được giám hộ;"
+      }
+    ]
+  },
+  {
+    "key": "law-cognitive-rights-court-scope",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Quyền của người giám hộ cho người có khó khăn trong nhận thức được xác định thế nào?",
+    "claims": [
+      {
+        "text": "Theo quyết định của Tòa án trong số các quyền quy định cho người giám hộ của người chưa thành niên hoặc mất năng lực.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 18,
+        "locator": "Điều 58 khoản 2, tr. PDF 18",
+        "anchor": "Ng ười giám h ộ của ng ười có khó kh ăn trong nh ận th ức, làm ch ủ hành vi có quy ền theo quy ết định c ủa Tòa án trong s ố các quy ền quy định t ại kho ản 1 Điều này."
+      }
+    ]
+  },
+  {
+    "key": "law-property-management-for-ward-benefit",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người giám hộ phải quản lý tài sản của người chưa thành niên hoặc mất năng lực theo nguyên tắc nào?",
+    "claims": [
+      {
+        "text": "Quản lý như tài sản của mình và chỉ thực hiện giao dịch liên quan tài sản vì lợi ích của người được giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 18,
+        "locator": "Điều 59 khoản 1, tr. PDF 18",
+        "anchor": "Người giám hộ của người chưa thành niên, người mất năng lực hành vi dân sự có trách nhi ệm quản lý tài s ản của người được giám h ộ như tài s ản của chính mình; được thực hiện giao dịch dân sự liên quan đến tài sản của người được giám hộ vì lợi ích của người được giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-property-major-transaction-supervision",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Bán, cho thuê, cho vay hoặc thế chấp tài sản có giá trị lớn của người được giám hộ cần gì?",
+    "claims": [
+      {
+        "text": "Phải có sự đồng ý của người giám sát việc giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 18,
+        "locator": "Điều 59 khoản 1, tr. PDF 18",
+        "anchor": "Việc bán, trao đổi, cho thuê, cho m ượn, cho vay, c ầm cố, thế chấp, đặt cọc và giao dịch dân s ự khác đối với tài s ản có giá tr ị lớn của người được giám h ộ phải được sự đồng ý của người giám sát việc giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-property-no-gifting",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người giám hộ có được tặng cho tài sản của người được giám hộ cho người khác không?",
+    "claims": [
+      {
+        "text": "Không được.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 18,
+        "locator": "Điều 59 khoản 1, tr. PDF 18",
+        "anchor": "Người giám h ộ không được đem tài s ản c ủa ng ười được giám h ộ t ặng cho người khác."
+      }
+    ]
+  },
+  {
+    "key": "law-property-guardian-contract-invalidity",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Giao dịch giữa người giám hộ và người được giám hộ liên quan tài sản của người được giám hộ có hiệu lực khi nào?",
+    "claims": [
+      {
+        "text": "Các giao dịch này vô hiệu, trừ khi vì lợi ích của người được giám hộ và có sự đồng ý của người giám sát.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 18,
+        "locator": "Điều 59 khoản 1, tr. PDF 18",
+        "anchor": "Các giao d ịch dân sự giữa người giám hộ với người được giám hộ có liên quan đến tài s ản c ủa ng ười được giám h ộ đều vô hi ệu, tr ừ tr ường h ợp giao dịch được thực hiện vì lợi ích của người được giám hộ và có s ự đồng ý của người giám sát việc giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-cognitive-property-court-scope",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người giám hộ của người có khó khăn trong nhận thức quản lý tài sản theo phạm vi nào?",
+    "claims": [
+      {
+        "text": "Theo quyết định của Tòa án, trong phạm vi quy định về quản lý tài sản của người chưa thành niên hoặc mất năng lực.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 18,
+        "locator": "Điều 59 khoản 2, tr. PDF 18",
+        "anchor": "Ng ười giám h ộ c ủa ng ười có khó kh ăn trong nh ận th ức, làm ch ủ hành vi được qu ản lý tài s ản c ủa ng ười được giám h ộ theo quy ết định c ủa Tòa án trong phạm vi được quy định tại khoản 1 Điều này."
+      }
+    ]
+  },
+  {
+    "key": "law-change-guardian-ineligible",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người giám hộ không còn đủ điều kiện theo Bộ luật Dân sự thì có phải thay đổi không?",
+    "claims": [
+      {
+        "text": "Có, đây là trường hợp phải thay đổi người giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 18,
+        "locator": "Điều 60 khoản 1 điểm a, tr. PDF 18",
+        "anchor": "Người giám hộ không còn đủ các điều kiện quy định tại Điều 49, Điều 50 của Bộ luật này;"
+      }
+    ]
+  },
+  {
+    "key": "law-change-guardian-death-or-cessation",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người giám hộ là cá nhân chết, mất tích hoặc pháp nhân chấm dứt tồn tại thì xử lý thế nào?",
+    "claims": [
+      {
+        "text": "Phải thay đổi người giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 18,
+        "locator": "Điều 60 khoản 1 điểm b, tr. PDF 18",
+        "anchor": "Người giám h ộ là cá nhân ch ết hoặc bị Tòa án tuyên b ố hạn chế năng lực hành vi dân s ự, có khó kh ăn trong nhận thức, làm chủ hành vi, m ất năng lực hành vi dân sự, mất tích; pháp nhân làm giám hộ chấm dứt tồn tại;"
+      }
+    ]
+  },
+  {
+    "key": "law-change-guardian-serious-breach",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người giám hộ vi phạm nghiêm trọng nghĩa vụ giám hộ thì có thể bị thay đổi không?",
+    "claims": [
+      {
+        "text": "Vi phạm nghiêm trọng nghĩa vụ giám hộ là một căn cứ thay đổi người giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 18,
+        "locator": "Điều 60 khoản 1 điểm c, tr. PDF 18",
+        "anchor": "Người giám hộ vi phạm nghiêm trọng nghĩa vụ giám hộ;"
+      }
+    ]
+  },
+  {
+    "key": "law-change-guardian-request",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Người giám hộ muốn được thay đổi có thể được chấp nhận trong điều kiện nào?",
+    "claims": [
+      {
+        "text": "Khi họ đề nghị thay đổi và có người khác nhận làm người giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 18,
+        "locator": "Điều 60 khoản 1 điểm d, tr. PDF 18",
+        "anchor": "Người giám hộ đề nghị được thay đổi và có người khác nhận làm giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-transfer-guardian-deadline",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Sau khi có người giám hộ mới, người đã giám hộ phải chuyển giao trong bao lâu?",
+    "claims": [
+      {
+        "text": "Trong 15 ngày kể từ ngày có người giám hộ mới.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 19,
+        "locator": "Điều 61 khoản 1, tr. PDF 19",
+        "anchor": "Khi thay đổi người giám hộ thì trong thời hạn 15 ngày, kể từ ngày có người giám h ộ m ới, ng ười đã th ực hi ện vi ệc giám h ộ ph ải chuy ển giao giám h ộ cho người thay thế mình."
+      }
+    ]
+  },
+  {
+    "key": "law-transfer-guardian-document-witnesses",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Việc chuyển giao giám hộ phải được lập và chứng kiến như thế nào?",
+    "claims": [
+      {
+        "text": "Phải lập thành văn bản ghi lý do, tình trạng tài sản và vấn đề liên quan; cơ quan cử/chỉ định cùng người giám sát chứng kiến.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 19,
+        "locator": "Điều 61 khoản 2, tr. PDF 19",
+        "anchor": "Việc chuyển giao giám h ộ phải được lập thành v ăn bản, trong đó ghi rõ lý do chuy ển giao và tình tr ạng tài s ản, v ấn đề khác có liên quan c ủa ng ười được giám h ộ t ại th ời điểm chuy ển giao. C ơ quan c ử, ch ỉ định ng ười giám h ộ, ng ười giám sát việc giám hộ chứng kiến việc chuyển giao giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-transfer-authority-record",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Nếu thay đổi người giám hộ vì không đủ điều kiện, chết, vi phạm nghiêm trọng hoặc đề nghị thay đổi, cơ quan cử/chỉ định phải lập gì?",
+    "claims": [
+      {
+        "text": "Phải lập biên bản về tình trạng tài sản, vấn đề liên quan và quyền, nghĩa vụ phát sinh để chuyển giao, có người giám sát chứng kiến.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 19,
+        "locator": "Điều 61 khoản 3, tr. PDF 19",
+        "anchor": "c ơ quan cử, chỉ định người giám hộ lập biên b ản, ghi rõ tình tr ạng tài s ản, vấn đề khác có liên quan của người được giám hộ, quyền, nghĩa vụ phát sinh trong quá trình th ực hi ện vi ệc giám h ộ để chuyển giao cho ng ười giám h ộ mới v ới s ự chứng kiến của người giám sát việc giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-end-guardianship-full-capacity",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Việc giám hộ chấm dứt khi người được giám hộ đạt tình trạng năng lực nào?",
+    "claims": [
+      {
+        "text": "Khi họ đã có năng lực hành vi dân sự đầy đủ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 19,
+        "locator": "Điều 62 khoản 1 điểm a, tr. PDF 19",
+        "anchor": "Người được giám hộ đã có năng lực hành vi dân sự đầy đủ;"
+      }
+    ]
+  },
+  {
+    "key": "law-end-guardianship-death",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Việc giám hộ có chấm dứt khi người được giám hộ chết không?",
+    "claims": [
+      {
+        "text": "Việc giám hộ chấm dứt khi người được giám hộ chết.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 19,
+        "locator": "Điều 62 khoản 1 điểm b, tr. PDF 19",
+        "anchor": "Người được giám hộ chết;"
+      }
+    ]
+  },
+  {
+    "key": "law-end-guardianship-parent-or-adoption",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Việc giám hộ của người chưa thành niên chấm dứt trong những trường hợp nào liên quan đến cha mẹ hoặc việc nhận nuôi?",
+    "claims": [
+      {
+        "text": "Khi cha mẹ là người chưa thành niên đã đủ điều kiện thực hiện quyền, nghĩa vụ hoặc khi người được giám hộ được nhận làm con nuôi.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 19,
+        "locator": "Điều 62 khoản 1 điểm c, d, tr. PDF 19",
+        "anchor": "c) Cha, m ẹ c ủa ng ười được giám h ộ là ng ười ch ưa thành niên đã có đủ điều kiện để thực hiện quyền, nghĩa vụ của mình; d) Người được giám hộ được nhận làm con nuôi."
+      }
+    ]
+  },
+  {
+    "key": "law-end-full-capacity-settlement",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Sau khi chấm dứt giám hộ vì người được giám hộ đã có đầy đủ năng lực, người giám hộ phải thanh toán và chuyển giao trong bao lâu?",
+    "claims": [
+      {
+        "text": "Trong 15 ngày, phải thanh toán tài sản và chuyển giao quyền, nghĩa vụ phát sinh từ giao dịch vì lợi ích của người đó.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 19,
+        "locator": "Điều 63 khoản 1, tr. PDF 19",
+        "anchor": "trong th ời hạn 15 ngày, k ể từ ngày ch ấm dứt việc giám h ộ, người giám h ộ thanh toán tài s ản v ới ng ười được giám h ộ, chuy ển giao quy ền, ngh ĩa v ụ phát sinh t ừ giao dịch dân sự vì lợi ích của người được giám hộ cho người được giám hộ."
+      }
+    ]
+  },
+  {
+    "key": "law-end-death-settlement",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Khi người được giám hộ chết, người giám hộ phải thanh toán và giao tài sản cho ai trong bao lâu?",
+    "claims": [
+      {
+        "text": "Trong 3 tháng, thanh toán với người thừa kế hoặc giao cho người quản lý di sản, đồng thời chuyển giao quyền, nghĩa vụ phát sinh.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 19,
+        "locator": "Điều 63 khoản 2, tr. PDF 19",
+        "anchor": "trong th ời h ạn 03 tháng, k ể t ừ ngày ch ấm d ứt vi ệc giám h ộ, ng ười giám h ộ thanh toán tài s ản v ới ng ười th ừa kế hoặc giao tài s ản cho ng ười qu ản lý di s ản của ng ười được giám h ộ, chuy ển giao quy ền, ngh ĩa v ụ phát sinh t ừ giao d ịch dân s ự vì l ợi ích c ủa ng ười được giám h ộ cho ng ười th ừa k ế c ủa ng ười được giám h ộ;"
+      }
+    ]
+  },
+  {
+    "key": "law-end-parent-adoption-settlement",
+    "record_version": "1",
+    "procedure_family_id": "giam-ho",
+    "question_text": "Khi giám hộ chấm dứt vì cha mẹ đã đủ điều kiện hoặc người được giám hộ được nhận làm con nuôi, việc thanh toán và chuyển giao thực hiện thế nào?",
+    "claims": [
+      {
+        "text": "Trong 15 ngày, người giám hộ thanh toán tài sản và chuyển giao quyền, nghĩa vụ phát sinh cho cha mẹ người được giám hộ.",
+        "evidence_id": "CB-BLDS-2015-P1",
+        "page": 20,
+        "locator": "Điều 63 khoản 3, tr. PDF 20",
+        "anchor": "trong thời hạn 15 ngày, kể từ ngày chấm dứt việc giám hộ, người giám hộ thanh toán tài s ản và chuyển giao quyền, nghĩa vụ phát sinh t ừ giao dịch dân s ự vì l ợi ích c ủa người được giám h ộ cho cha, m ẹ của người được giám hộ."
+      }
+    ]
+  }
+]

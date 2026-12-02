@@ -1,0 +1,93 @@
+[
+  {
+    "key":"b05-register-separate-books",
+    "record_version":"1",
+    "procedure_family_id":"dang-ky-khai-sinh",
+    "question_text":"Trong quy định về sổ hộ tịch ở giai đoạn chuyển tiếp, xã ghi chung khai sinh và khai tử vào một quyển hay lập sổ theo từng loại việc?",
+    "claims":[{"text":"Sổ hộ tịch được lập thành một quyển theo từng loại việc hộ tịch được đăng ký; không gộp khai sinh và khai tử thành một loại việc để ghi chung quyển.","evidence_id":"BTP-VBHN-401","page":8,"locator":"Điều 11 khoản 1 của Nghị định 123/2015/NĐ-CP, tr. PDF 8","anchor":"Điều 11. Lập, khóa Sổ hộ tịch 1. Sổ hộ tịch được lập thành 01 quyển theo từng loại việc hộ tịch được đăng ký."}]
+  },
+  {
+    "key":"b05-register-calendar-report-cutoff",
+    "record_version":"1",
+    "procedure_family_id":"dang-ky-khai-tu",
+    "question_text":"Trong giai đoạn chuyển tiếp, nếu một trường hợp tử vong xảy ra cuối năm nhưng được ghi đăng ký đầu năm sau, căn cứ kỳ thống kê của sổ hộ tịch là ngày chết hay năm đăng ký?",
+    "claims":[{"text":"Kỳ thống kê năm của sổ tính theo các việc hộ tịch được đăng ký từ ngày 1 tháng 1 đến hết ngày 31 tháng 12 của năm đó. Vì vậy, việc đăng ký đầu năm sau thuộc kỳ thống kê của năm sau, không tự chuyển về năm xảy ra sự kiện.","evidence_id":"BTP-VBHN-401","page":8,"locator":"Điều 11 khoản 2 của Nghị định 123/2015/NĐ-CP, tr. PDF 8","anchor":"2. Cơ quan đăng k ý hộ tịch sử dụng Sổ hộ tịch để ghi những việc hộ tịch được đăng ký bắt đầu từ ngày 01 tháng 01 cho đến hết ngày 31 tháng 12 của năm. Số liệu thống kê hộ tịch hàng năm được tính từ ngày 01 tháng 01 đến hết ngày 31 tháng 12 của năm đó."}]
+  },
+  {
+    "key":"b05-register-close-deadline-count",
+    "record_version":"1",
+    "procedure_family_id":"dang-ky-ket-hon",
+    "question_text":"Khi kết thúc năm, quy định chuyển tiếp yêu cầu khóa sổ đăng ký kết hôn trước mốc nào và ghi tổng số việc đã đăng ký vào đâu?",
+    "claims":[{"text":"Công chức làm công tác hộ tịch phải khóa sổ trước ngày 5 tháng 1 của năm sau và ghi tổng số việc đã đăng ký của năm trước vào trang liền kề với trang đăng ký cuối cùng của năm.","evidence_id":"BTP-VBHN-401","page":8,"locator":"Điều 11 khoản 3 của Nghị định 123/2015/NĐ-CP, tr. PDF 8","anchor":"Trước ngày 05 th áng 01 của năm sau, công chức làm công tác hộ tịch phải khóa Sổ hộ tịch; thống kê đầy đủ, chính xác và ghi tổng số việc hộ tịch đã đăng ký của năm trước vào trang liền kề với trang đăng ký cuối cùng của năm"}]
+  },
+  {
+    "key":"b05-register-permanent-archive",
+    "record_version":"1",
+    "procedure_family_id":"dang-ky-khai-sinh",
+    "question_text":"Theo quy định về lưu trữ ở giai đoạn chuyển tiếp, sổ đăng ký khai sinh đã khóa được lưu vĩnh viễn hay hết hạn theo từng năm?",
+    "claims":[{"text":"Sổ hộ tịch là tài sản quốc gia và được lưu trữ vĩnh viễn theo quy định của pháp luật về lưu trữ; việc khóa sổ hết năm không làm hết hạn lưu trữ.","evidence_id":"BTP-VBHN-401","page":9,"locator":"Điều 12 khoản 3 của Nghị định 123/2015/NĐ-CP, tr. PDF 9","anchor":"3. Sổ hộ tịch là tài sản quốc gia, được lưu trữ vĩnh viễn theo quy định của pháp luật về lưu trữ."}]
+  },
+  {
+    "key":"b05-register-correction-notification-entry",
+    "record_version":"1",
+    "procedure_family_id":"cai-chinh-ho-tich",
+    "question_text":"Khi nơi giữ sổ nhận thông báo cải chính kèm trích lục, ghi thông tin gì từ trích lục để truy được lần cải chính trong sổ?",
+    "claims":[{"text":"Công chức ghi nội dung cải chính cùng số và ngày, tháng, năm, cơ quan cấp, họ tên người ký trích lục hộ tịch; báo cáo thủ trưởng cơ quan đăng ký hộ tịch ký và đóng dấu xác nhận.","evidence_id":"BTP-VBHN-401","page":9,"locator":"Điều 13 khoản 1 của Nghị định 123/2015/NĐ-CP, câu thứ nhất, tr. PDF 9","anchor":"công chức làm công tác hộ tịch căn cứ bản sao trích lục ghi đầy đủ nội dung thay đổi, cải chính vào Sổ hộ tịch, bao gồm: số, ngày, tháng, năm; tên cơ quan cấp; họ, tên người ký trích lục hộ tịch; báo cáo Thủ trưởng cơ quan đăng ký hộ tịch ký, đóng dấu xác nhận."}]
+  },
+  {
+    "key":"b05-register-legacy-correction-copy",
+    "record_version":"1",
+    "procedure_family_id":"cai-chinh-ho-tich",
+    "question_text":"Nếu sổ hộ tịch thuộc trường hợp trước đây đã được chứng thực chuyển lưu, khi có cải chính thì phải làm gì đối với bản sao sổ đang lưu?",
+    "claims":[{"text":"Với trường hợp chuyển lưu được nêu trong quy định chuyển tiếp, công chức báo cáo bằng văn bản kèm bản chụp trích lục cho cơ quan quản lý hộ tịch cấp trên. Cơ quan giữ bản sao ghi tiếp nội dung cải chính vào bản sao sổ tương ứng và thủ trưởng ký, đóng dấu xác nhận.","evidence_id":"BTP-VBHN-401","page":9,"locator":"Điều 13 khoản 1 của Nghị định 123/2015/NĐ-CP, đoạn về sổ đã chuyển lưu, tr. PDF 9","anchor":"Trường hợp Sổ hộ tịch đã được chứng thực chuyển lưu theo quy định tại khoản 1 Điều 12 của Nghị định này thì công chức làm công tác hộ tịch phải báo cáo bằng văn bản kèm bản chụp trích lục hộ tịch cho cơ quan quản lý hộ tịch cấp trên để ghi tiếp nội dung thay đổi, cải chính vào bản sao Sổ hộ tịch tương ứng. Cơ quan tiếp nhận bản sao Sổ hộ tịch có trách nhiệm ghi nội dung thay đổi, cải chính vào bản sa o Sổ hộ tịch tương ứng; Thủ trưởng cơ quan ký, đóng dấu xác nhận về nội dung đã ghi."}]
+  },
+  {
+    "key":"b05-register-error-liability",
+    "record_version":"1",
+    "procedure_family_id":"cai-chinh-ho-tich",
+    "question_text":"Cơ quan đã nhận thông báo cải chính hợp lệ nhưng không ghi vào sổ. Nếu việc không ghi làm thông tin hộ tịch bị sử dụng sai lệch, quy định giao trách nhiệm cho ai?",
+    "claims":[{"text":"Thủ trưởng cơ quan đăng ký, quản lý hộ tịch nhận được thông báo mà không thực hiện ghi vào sổ phải chịu trách nhiệm theo pháp luật về hậu quả của việc quản lý, khai thác, sử dụng thông tin hộ tịch sai lệch.","evidence_id":"BTP-VBHN-401","page":9,"locator":"Điều 13 khoản 2 của Nghị định 123/2015/NĐ-CP, tr. PDF 9","anchor":"2. Thủ trưởng cơ quan đăng ký, quản lý hộ tịch nhận được văn bản thông báo mà không thực hiện ghi vào Sổ hộ tịch hoặc có trách nhiệm thông báo mà không thực hiện thông báo và gửi bản sao trích lục hộ tịch theo quy định tại khoản 3 Điều 28 của Luật hộ tịch phải chịu trách nhiệm về hậu quả của việc quản lý, khai thác, sử dụng thông tin hộ tịch sai lệch theo quy định của pháp luật."}]
+  },
+  {
+    "key":"b05-register-marriage-1987-effective-date",
+    "record_version":"1",
+    "procedure_family_id":"dang-ky-ket-hon",
+    "question_text":"Ông bà chung sống như vợ chồng từ trước 3/1/1987 nhưng chưa đăng ký. Nếu thực hiện đăng ký theo quy định chuyển tiếp, thời điểm công nhận quan hệ được tính từ ngày nào?",
+    "claims":[{"text":"Với trường hợp đã chung sống như vợ chồng trước ngày 3/1/1987 mà chưa đăng ký, quy định chuyển tiếp khuyến khích và tạo điều kiện đăng ký; quan hệ hôn nhân được công nhận kể từ ngày hai bên xác lập việc chung sống như vợ chồng.","evidence_id":"BTP-VBHN-401","page":27,"locator":"Điều 44 khoản 2 của Nghị định 123/2015/NĐ-CP, tr. PDF 27","anchor":"2. Đối với trường hợp nam , nữ chung sống với nhau như vợ chồng trước ngày 03 tháng 01 năm 1987 mà chưa đăng ký kết hôn thì được khuyến khích và tạo điều kiện để đăng ký kết hôn. Quan hệ hôn nhân được công nhận kể từ ngày các bên xác lập quan hệ chung sống với nhau như vợ chồng."}]
+  },
+  {
+    "key":"b05-register-paper-archive-digitization",
+    "record_version":"1",
+    "procedure_family_id":"dang-ky-khai-sinh",
+    "question_text":"Trong quá trình chuyển sang cơ sở dữ liệu hộ tịch điện tử, dữ liệu khai sinh cũ trên sổ giấy có thuộc diện phải số hóa hay chỉ lấy dữ liệu đã nhập máy?",
+    "claims":[{"text":"Quy định giao UBND các cấp số hóa, quản lý và khai thác dữ liệu hộ tịch từ sổ giấy, đồng thời chuyển đổi, chuẩn hóa dữ liệu từ phần mềm hộ tịch điện tử địa phương và cập nhật cơ sở dữ liệu hộ tịch điện tử theo hướng dẫn của Bộ Tư pháp. Quy định trách nhiệm không chứng minh một bản ghi cụ thể đã được số hóa.","evidence_id":"BTP-VBHN-401","page":25,"locator":"Chú thích 25, Điều 24 khoản 2 Nghị định 87/2020/NĐ-CP, tr. PDF 25","anchor":"Ủy ban nhân dân các cấp có trách nhiệm triển kha i việc số hoá, quản lý, khai thác dữ liệu hộ tịch từ sổ giấy; chuyển đổi và chuẩn hóa dữ liệu từ các phần mềm đăng ký hộ tịch điện tử của địa phương đã triển khai thực hiện trước ngày Nghị định này có hiệu lực thi hành và cập nhật Cơ sở dữ liệu hộ tịch điệ n tử theo hướng dẫn của Bộ Tư pháp"}]
+  },
+  {
+    "key":"b05-register-online-rollout-authority",
+    "record_version":"1",
+    "procedure_family_id":"dang-ky-khai-sinh",
+    "question_text":"Điều khoản chuyển tiếp về hộ tịch điện tử giao cấp nào quyết định phạm vi và thời điểm dùng dữ liệu hộ tịch để đăng ký trực tuyến tại địa phương?",
+    "claims":[{"text":"UBND cấp tỉnh quyết định phạm vi, mức độ và thời điểm khai thác, sử dụng cơ sở dữ liệu hộ tịch điện tử cho đăng ký trực tuyến, tùy điều kiện hạ tầng thông tin của địa phương.","evidence_id":"BTP-VBHN-401","page":25,"locator":"Chú thích 25, Điều 24 khoản 3 Nghị định 87/2020/NĐ-CP, tr. PDF 25","anchor":"3. Việc khai thác, sử dụng Cơ sở dữ liệu hộ tịch điện tử để đăng ký hộ tịch trực tuyến do Ủy ban nhân dân cấp tỉnh quyết định về phạm vi, mức độ và thời điểm triển khai tùy theo điều kiện cơ sở hạ tầng thông tin của địa phương."}]
+  },
+  {
+    "key":"b05-register-legacy-books-transfer",
+    "record_version":"1",
+    "procedure_family_id":"dang-ky-khai-tu",
+    "question_text":"Đọc quy định chuyển tiếp của Nghị định 87/2020: sổ khai tử đã mở trước ngày nghị định có hiệu lực thì xử lý thế nào khi dùng hết sổ?",
+    "claims":[{"text":"Sổ hộ tịch đã mở trước ngày nghị định có hiệu lực vẫn được khóa khi hết sổ, chứng thực bản sao và chuyển lưu theo quy định chuyển tiếp nêu tại khoản 6.","evidence_id":"BTP-VBHN-401","page":25,"locator":"Chú thích 25, Điều 24 khoản 6 Nghị định 87/2020/NĐ-CP, tr. PDF 25","anchor":"6. Các Sổ hộ tịch đã mở trước ngày Nghị định này có hiệu lực thì vẫn được khóa sổ khi hết sổ, chứng thực bản sao và chuyển lưu theo quy định tại khoản 1, khoán 2 Điều 12 Nghị định số 123/2015/NĐ-CP."}]
+  },
+  {
+    "key":"b05-register-status-interoperable-evidence",
+    "record_version":"1",
+    "procedure_family_id":"tinh-trang-hon-nhan",
+    "question_text":"Khi hai cơ sở dữ liệu hộ tịch và dân cư đã vận hành thống nhất toàn quốc, cơ quan giải quyết một thủ tục cần biết tình trạng hôn nhân có được yêu cầu người nộp tự xin thêm giấy xác nhận không?",
+    "claims":[{"text":"Không, khi điều kiện vận hành thống nhất toàn quốc đã đạt. Cơ quan giải quyết phải kết nối cơ sở dữ liệu hộ tịch điện tử và cơ sở dữ liệu quốc gia về dân cư để xác định tình trạng hôn nhân; không được yêu cầu người có hồ sơ nộp Giấy xác nhận tình trạng hôn nhân theo quy định này.","evidence_id":"BTP-VBHN-401","page":25,"locator":"Chú thích 25, Điều 24 khoản 7 Nghị định 87/2020/NĐ-CP, tr. PDF 25","anchor":"7. Sau khi Cơ sở dữ liệu hộ tịch điện tử, Cơ sở dữ liệu quốc gia về dân cư được đưa vào vận hành, sử dụng thống nhất trên toàn quốc, cơ quan thực hiện thủ t ục hành chính có trách nhiệm kết nối với các Cơ sở dữ liệu này để xác định tình trạng hôn nhân của người có yêu cầu giải quyết thủ tục hành chính, không được yêu cầu nộp Giấy xác nhận tình trạng hôn nhân."}]
+  },
+  {
+    "key":"b05-register-2025-unresolved-case",
+    "record_version":"1",
+    "procedure_family_id":"cai-chinh-ho-tich",
+    "question_text":"Hồ sơ cải chính hộ tịch được tiếp nhận trước khi Nghị định 07/2025 có hiệu lực mà lúc đó vẫn chưa giải quyết xong. Điều khoản chuyển tiếp có buộc áp dụng ngay các sửa đổi cho hồ sơ này không?",
+    "claims":[{"text":"Không. Khoản 2 Điều 5 quy định hồ sơ tiếp nhận trước ngày có hiệu lực mà chưa giải quyết xong tiếp tục được giải quyết theo các nghị định được liệt kê, trong đó có Nghị định 123/2015 về hộ tịch và Nghị định 87/2020 về hộ tịch điện tử.","evidence_id":"BTP-VBHN-401","page":25,"locator":"Phần chú thích, Điều 5 khoản 2 Nghị định 07/2025/NĐ-CP, tr. PDF 25","anchor":"2. Hồ sơ chứng thực, hộ tịch, quốc tịch tiếp nhận trước ngày Nghị định có hiệu lực mà chưa giải quyết xong thì tiếp tục được giải quyết theo quy định của Nghị định số 23/2015/NĐ -CP, Nghị định số 123/2015/NĐ-CP, Nghị định số 87/2020/NĐ-CP, Nghị định số 16/2020/NĐ-CP."}]
+  }
+]

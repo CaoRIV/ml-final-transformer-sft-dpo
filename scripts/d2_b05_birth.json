@@ -1,0 +1,1787 @@
+[
+  {
+    "key": "hn387v-001-001",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Quy trình nội bộ khai sinh áp dụng cho nhóm người nào?",
+    "claims": [
+      {
+        "text": "Áp dụng cho cá nhân có đề nghị đăng ký khai sinh.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 1,
+        "locator": "Phụ lục V, 2, tr. PDF 1",
+        "anchor": "h này quy định trình tự và cách thức giải quyết hồ sơ của công dân có đề nghị đăng ký khai sinh thuộc thẩm quyền giải quyết của UBND cấp xã 2 Phạm vi Áp dụng đối với cá nhân có đề nghị đăng ký khai sinh. UBND cấp xã, Văn phòng HĐND-UBND cấp xã, Trung tâm Phục vụ hành chính công, Địa điểm tiếp nhận và trả kết quả giải quyết TTHC theo thông báo c ủa cấp có thẩm quyền (sau đây gọi chung là B ộ phận Một cửa) và công ch ức Bộ phận Một"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-001-002",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Những đầu mối nào cùng nằm trong phạm vi quy trình khai sinh cấp xã của Hà Nội?",
+    "claims": [
+      {
+        "text": "Quy trình nêu UBND cấp xã, Văn phòng HĐND-UBND cấp xã, Trung tâm Phục vụ hành chính công và Bộ phận Một cửa.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 1,
+        "locator": "Phụ lục V, 2, tr. PDF 1",
+        "anchor": "của công dân có đề nghị đăng ký khai sinh thuộc thẩm quyền giải quyết của UBND cấp xã 2 Phạm vi Áp dụng đối với cá nhân có đề nghị đăng ký khai sinh. UBND cấp xã, Văn phòng HĐND-UBND cấp xã, Trung tâm Phục vụ hành chính công, Địa điểm tiếp nhận và trả kết quả giải quyết TTHC theo thông báo c ủa cấp có thẩm quyền (sau đây gọi chung là B ộ phận Một cửa) và công ch ức Bộ phận Một cửa, công ch ức, người lao động được bố trí tham gia trong quá trình ti ếp"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-003-003",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Nộp khai sinh trực tiếp hoặc qua bưu chính thì dùng biểu mẫu nào?",
+    "claims": [
+      {
+        "text": "Dùng Tờ khai đăng ký khai sinh theo mẫu.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 3,
+        "locator": "Phụ lục V, 3.2, tr. PDF 3",
+        "anchor": "ơ sở, Bồi thường nhà nước, Trợ giúp pháp lý thuộc phạm vi chức năng quản lý của Sở Tư pháp thành phố Hà Nội. 3.2 Thành phần hồ sơ Bản chính Bản sao - Tờ khai đăng ký khai sinh theo mẫu (nếu người yêu cầu lựa chọn nộp hồ sơ theo hình thức trực tiếp hoặc gửi hồ sơ qua hệ thống bưu chính); - Mẫu hộ tịch điện tử tương tác đăng ký khai sinh (do người yêu cầu cung cấp thông tin theo hướng dẫn trên Cổng dịch vụ công,"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-003-004",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Nộp khai sinh trực tuyến thì phải cung cấp theo biểu mẫu nào?",
+    "claims": [
+      {
+        "text": "Cung cấp Mẫu hộ tịch điện tử tương tác đăng ký khai sinh theo hướng dẫn trên Cổng dịch vụ công.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 3,
+        "locator": "Phụ lục V, 3.2, tr. PDF 3",
+        "anchor": "Bản sao - Tờ khai đăng ký khai sinh theo mẫu (nếu người yêu cầu lựa chọn nộp hồ sơ theo hình thức trực tiếp hoặc gửi hồ sơ qua hệ thống bưu chính); - Mẫu hộ tịch điện tử tương tác đăng ký khai sinh (do người yêu cầu cung cấp thông tin theo hướng dẫn trên Cổng dịch vụ công, nếu người yêu cầu lựa chọn nộp hồ sơ theo hình thức trực tuyến); - Người yêu cầu đăng ký khai sinh thực hiện việc nộp/xuất trình (theo hình thức trực tiế"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-003-005",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Giấy chứng sinh trong hồ sơ khai sinh được nộp dưới hình thức nào?",
+    "claims": [
+      {
+        "text": "Thành phần hồ sơ là bản chính Giấy chứng sinh; trường hợp được nêu có thể dùng dữ liệu điện tử có ký số thay bản giấy.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 3,
+        "locator": "Phụ lục V, 3.2, tr. PDF 3",
+        "anchor": "khai sinh thực hiện việc nộp/xuất trình (theo hình thức trực tiếp) hoặc tải lên (theo hình thức trực tuyến) các giấy tờ sau: X * Giấy tờ phải nộp: - Giấy chứng sinh; trường hợp không có Gi ấy chứng sinh thì n ộp văn bản của người làm chứng xác nhận về việc sinh; nếu không có người làm chứng thì phải có giấy cam đoan về việc sinh. - Trường hợp người yêu cầu đã nộp bản điện tử Giấy chứng sinh h"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-003-007",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Nếu không có cả Giấy chứng sinh lẫn người làm chứng, cần nộp gì?",
+    "claims": [
+      {
+        "text": "Nộp giấy cam đoan về việc sinh.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 3,
+        "locator": "Phụ lục V, 3.2, tr. PDF 3",
+        "anchor": "chứng sinh; trường hợp không có Gi ấy chứng sinh thì n ộp văn bản của người làm chứng xác nhận về việc sinh; nếu không có người làm chứng thì phải có giấy cam đoan về việc sinh. - Trường hợp người yêu cầu đã nộp bản điện tử Giấy chứng sinh ho ặc cơ quan đăng ký h ộ tịch đã khai thác đư ợc dữ liệu điện tử có ký số của Giấy chứng sinh thì không phải nộp bản giấy. - Trường hợp trẻ em bị bỏ rơi thì phải có"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-003-009",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Khai sinh cho trẻ sinh do mang thai hộ cần thêm giấy tờ gì?",
+    "claims": [
+      {
+        "text": "Cần văn bản xác nhận của cơ sở y tế đã thực hiện kỹ thuật hỗ trợ sinh sản cho việc mang thai hộ.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 3,
+        "locator": "Phụ lục V, 3.2, tr. PDF 3",
+        "anchor": "bị bỏ rơi thì phải có biên b ản về việc trẻ bị bỏ rơi do cơ quan có thẩm quyền lập. - Trường hợp khai sinh cho trẻ em sinh ra do mang thai hộ phải có văn bản xác nhận của cơ sở y tế đã thực hiện kỹ thuật hỗ trợ sinh sản cho việc mang thai hộ. - Văn bản ủy quyền (được chứng thực) theo quy đ ịnh của pháp luật trong trường hợp ủy quyền thực hiện việc đăng ký khai sinh. X * Giấy tờ phải xuất trình: - Hộ chiếu/Thẻ căn cư ớc công dân/Th ẻ căn cư ớc/Că"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-004-011",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Khi nào giấy tờ chứng minh nơi cư trú mới là thành phần cần nộp hoặc xuất trình?",
+    "claims": [
+      {
+        "text": "Khi cơ quan đăng ký hộ tịch không thể khai thác thông tin nơi cư trú của công dân theo phương thức quy định.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 4,
+        "locator": "Phụ lục V, 3.2, tr. PDF 4",
+        "anchor": "ộng thì không ph ải tải lên (theo hình thức trực tuyến); - Giấy tờ có giá trị chứng minh thông tin về cư trú trong trường hợp cơ quan đăng ký hộ tịch không thể khai thác được thông tin về nơi cư trú của công dân theo các phương th ức quy đ ịnh t ại kho ản 2 Đi ều 14 Ngh ị định s ố 104/2022/NĐ-CP ngày 21/12/2022 c ủa Chính ph ủ. Trường hợp các thông tin về giấy tờ chứng minh nơi cư trú đã đư ợc khai thác t ừ CSDLQGVDC bằng các phương th ứ"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-004-012",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Dữ liệu cư trú đã được khai thác từ CSDL quốc gia về dân cư thì người đăng ký trực tiếp còn phải xuất trình không?",
+    "claims": [
+      {
+        "text": "Không phải xuất trình khi thông tin đã được khai thác theo phương thức quy định.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 4,
+        "locator": "Phụ lục V, 3.2, tr. PDF 4",
+        "anchor": "21/12/2022 c ủa Chính ph ủ. Trường hợp các thông tin về giấy tờ chứng minh nơi cư trú đã đư ợc khai thác t ừ CSDLQGVDC bằng các phương th ức này thì ngư ời yêu c ầu không ph ải xuất trình (theo hình thức trực tiếp) hoặc tải lên (theo hình thức trực tuyến). - Trường hợp gửi hồ sơ qua hệ thống bưu chính thì ph ải gửi kèm theo bản sao có chứng thực các giấy tờ phải xuất trình nêu trên. * Lưu ý: Cá nhân có quyền lựa chọn thực hiện thủ tục hành"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-004-013",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Dữ liệu cư trú đã được khai thác thì người nộp khai sinh trực tuyến còn phải tải lên không?",
+    "claims": [
+      {
+        "text": "Không phải tải lên khi thông tin đã được khai thác theo phương thức quy định.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 4,
+        "locator": "Phụ lục V, 3.2, tr. PDF 4",
+        "anchor": "hứng minh nơi cư trú đã đư ợc khai thác t ừ CSDLQGVDC bằng các phương th ức này thì ngư ời yêu c ầu không ph ải xuất trình (theo hình thức trực tiếp) hoặc tải lên (theo hình thức trực tuyến). - Trường hợp gửi hồ sơ qua hệ thống bưu chính thì ph ải gửi kèm theo bản sao có chứng thực các giấy tờ phải xuất trình nêu trên. * Lưu ý: Cá nhân có quyền lựa chọn thực hiện thủ tục hành chính về hộ tịch tại cơ quan đăng ký hộ t"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-005-014",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Giấy tờ bị tẩy xóa, sửa chữa hoặc làm giả có thể dẫn đến hệ quả gì đối với kết quả hộ tịch?",
+    "claims": [
+      {
+        "text": "Cơ quan đăng ký hộ tịch có thẩm quyền hủy bỏ kết quả đăng ký hộ tịch.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 5,
+        "locator": "Phụ lục V, 3.2, tr. PDF 5",
+        "anchor": "239 - Trường hợp người yêu c ầu đăng ký h ộ tịch không cung c ấp được giấy tờtheo quy định hoặc giấy tờ nộp, xuất trình bị tẩy xóa, sửa chữa, làm giả thì cơ quan đăng ký hộ tịch có thẩm quyền hủy bỏ kết quả đăng ký hộ tịch. - Giấy tờ do cơ quan có thẩm quyền của nước ngoài cấp, công chứng hoặc xác nhận để sử dụng cho việc đăng ký hộ tịch tại Việt Nam phải được hợp pháp hóa lãnh s ự theo quy đ ịnh của pháp lu ật, trừ trường hợp được"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-005-016",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Ông, bà hoặc người thân đi đăng ký khai sinh cho trẻ có cần văn bản ủy quyền của cha mẹ không?",
+    "claims": [
+      {
+        "text": "Không phải có văn bản ủy quyền, nhưng phải thống nhất với cha mẹ trẻ về các nội dung khai sinh.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 5,
+        "locator": "Phụ lục V, 3.2, tr. PDF 5",
+        "anchor": "p được miễn theo điềuước quốc tế mà Việt Nam là thành viên. - Trường hợp người đi đăng ký khai sinh cho tr ẻ em là ông, bà, người thân thích khác thì không ph ải có văn bản ủy quyền của cha, mẹ trẻ em, nhưng phải thống nhất với cha, mẹ trẻ em về các nội dung khai sinh. - Đối với việc xác định họ, dân tộc, quê quán, đặt tên cho trẻ: + Việc xác định họ, dân tộc, đặt tên cho trẻ em phải phù hợp với pháp luậtvà yêu cầu giữ gìn bản"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-007-017",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Hồ sơ khai sinh gửi bưu chính phải kèm bản sao dạng nào đối với giấy tờ phải xuất trình?",
+    "claims": [
+      {
+        "text": "Phải kèm bản sao có chứng thực của các giấy tờ phải xuất trình.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 7,
+        "locator": "Phụ lục V, 3.8, tr. PDF 7",
+        "anchor": "h toán trực tuyến hoặc bằng cách th ức khác theo quy đ ịnh pháp luật, hoàn tất việc nộp hồ sơ. - Trường hợp gửi hồ sơ qua hệ thống bưu chính thì phải gửi kèm theo bản sao có ch ứng thực các gi ấy tờ phải xuất trình nêu tại Thành phần hồ sơ theo Mục 3.2 B2 - Công chức Bộ phận Một cửa kiểm tra tính chính xác, đ ầy đ ủ, th ống nhất, hợp lệ của hồ sơ. (i) Trường hợp hồ sơ đầy đủ, hợp lệ thì tiếp nhận hồ sơ; nếu tiếp nhận hồ sơ sau 15 giờ thì có"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-007-018",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Bộ phận Một cửa kiểm tra những tiêu chí nào của hồ sơ khai sinh?",
+    "claims": [
+      {
+        "text": "Kiểm tra tính chính xác, đầy đủ, thống nhất và hợp lệ của hồ sơ.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 7,
+        "locator": "Phụ lục V, 3.8, tr. PDF 7",
+        "anchor": "chính thì phải gửi kèm theo bản sao có ch ứng thực các gi ấy tờ phải xuất trình nêu tại Thành phần hồ sơ theo Mục 3.2 B2 - Công chức Bộ phận Một cửa kiểm tra tính chính xác, đ ầy đ ủ, th ống nhất, hợp lệ của hồ sơ. (i) Trường hợp hồ sơ đầy đủ, hợp lệ thì tiếp nhận hồ sơ; nếu tiếp nhận hồ sơ sau 15 giờ thì có Phiếu hẹn, trả kết quả cho người yêu cầu trong ngày làm việc tiếp theo (nếu người yêu cầu nộp hồ sơ trực tiếp) hoặc gửi ngay Phiếu hẹ"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-007-020",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Hồ sơ khai sinh chưa đầy đủ, hợp lệ thì thông báo bổ sung phải nêu rõ gì?",
+    "claims": [
+      {
+        "text": "Phải nêu rõ loại giấy tờ và nội dung cần bổ sung.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 7,
+        "locator": "Phụ lục V, 3.8, tr. PDF 7",
+        "anchor": "D cấp xã để theo dõi. (ii) Trường hợp hồ sơ chưa đ ầy đủ, hợp lệ thì công chức tiếp nhận hồ sơ thông báo cho người yêu cầu bổ sung, hoàn thiện hồ sơ, nêu rõ loại giấy tờ, nội dung cần bổ sung để người yêu cầu bổ sung, hoàn thi ện. Sau khi h ồ sơ được bổ sung, thực hiện lại bước (i); (iii) Trường hợp người yêu cầu đăng ký khai sinh không b ổ sung, hoàn thiện đư ợc h ồ sơ thì công ch ức t ừ chối tiếp nhận hồ sơ theo mẫu"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-007-021",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Sau khi hồ sơ khai sinh được bổ sung, bước xử lý nào được thực hiện lại?",
+    "claims": [
+      {
+        "text": "Thực hiện lại bước tiếp nhận hồ sơ đầy đủ, hợp lệ.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 7,
+        "locator": "Phụ lục V, 3.8, tr. PDF 7",
+        "anchor": "ếp nhận hồ sơ thông báo cho người yêu cầu bổ sung, hoàn thiện hồ sơ, nêu rõ loại giấy tờ, nội dung cần bổ sung để người yêu cầu bổ sung, hoàn thi ện. Sau khi h ồ sơ được bổ sung, thực hiện lại bước (i); (iii) Trường hợp người yêu cầu đăng ký khai sinh không b ổ sung, hoàn thiện đư ợc h ồ sơ thì công ch ức t ừ chối tiếp nhận hồ sơ theo mẫu Phiếu từ chối giải quyết hồ sơ thủ tục hành chính Công chức Bộ phận Một cửa 01 giờ làm việ"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-008-023",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Hồ sơ khai sinh cần bổ sung hoặc không đủ điều kiện giải quyết thì công chức tư pháp – hộ tịch gửi gì cho Bộ phận Một cửa?",
+    "claims": [
+      {
+        "text": "Gửi thông báo về tình trạng hồ sơ để thông báo cho người nộp và thực hiện bước xử lý tương ứng.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 8,
+        "locator": "Phụ lục V, 3.8, tr. PDF 8",
+        "anchor": "kèm). + Trư ờng h ợp h ồ sơ c ần b ổ sung, hoàn thiện hoặc không đ ủ điều kiện giải quyết, phải từ chối thì công chức làm công tác tư pháp - hộ tịch g ửi thông báo về tình trạng hồ sơ tới Bộ phận M ột c ửa để thông báo cho người nộp hồ sơ – thực hiện lại bước (ii) hoặc (iii); + Trường hợp cần phải kiểm tra, xác minh làm rõ ho ặc do nguyên nhân khác mà không th ể trả kết quả đúng thời gian đã h ẹn thì công ch ức làm công tác tư pháp"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-008-024",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Không thể trả kết quả khai sinh đúng hẹn vì phải xác minh thì văn bản hẹn lại phải nêu gì?",
+    "claims": [
+      {
+        "text": "Lập Phiếu xin lỗi và hẹn lại ngày trả kết quả, nêu rõ lý do chậm trả.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 8,
+        "locator": "Phụ lục V, 3.8, tr. PDF 8",
+        "anchor": "iểm tra, xác minh làm rõ ho ặc do nguyên nhân khác mà không th ể trả kết quả đúng thời gian đã h ẹn thì công ch ức làm công tác tư pháp - hộ tịch lập Phiếu xin l ỗi và h ẹn l ại ngày tr ả kết qu ả, trong đó nêu rõ lý do ch ậm tr ả kết quả và Bộ phận Một cửa để trả cho người yêu c ầu (n ếu ngư ời yêu c ầu nộp hồ sơ trực tiếp), hoặc gửi Phiếu xin lỗi và hẹn lại ngày trả kết quả qua thư đi ện t ử hoặc g ửi tin nh ắn qua điện"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-009-025",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Người nộp khai sinh trực tuyến có tối đa bao lâu để xác nhận biểu mẫu Giấy khai sinh điện tử?",
+    "claims": [
+      {
+        "text": "Tối đa một ngày.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 9,
+        "locator": "Phụ lục V, 3.8, tr. PDF 9",
+        "anchor": "thư điện tử hoặc thiết bị số. B4 Công dân có trách nhi ệm ki ểm tra tính chính xác, đầy đủ của các thông tin trên biểu mẫu Giấy khai sinh điện tử và xác nhận (tối đa một ngày). Công dân Biểu mẫu Giấy khai sinh điện tử B5 Nếu người yêu c ầu xác nh ận thông tin đã thống nhất, đầy đủ hoặc không có phản hồi sau thời hạn một ngày thì công chức tư pháp - hộ tịch thực hiện ghi nội dung vào Sổ đăng ký khai sin"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-009-026",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Nếu người yêu cầu xác nhận thông tin khai sinh đã thống nhất, đầy đủ thì công chức làm gì?",
+    "claims": [
+      {
+        "text": "Ghi vào Sổ đăng ký khai sinh và cập nhật trên phần mềm dùng chung.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 9,
+        "locator": "Phụ lục V, 3.8, tr. PDF 9",
+        "anchor": "5 Nếu người yêu c ầu xác nh ận thông tin đã thống nhất, đầy đủ hoặc không có phản hồi sau thời hạn một ngày thì công chức tư pháp - hộ tịch thực hiện ghi nội dung vào Sổ đăng ký khai sinh, cập nhật thông tin đăng ký khai sinh trên Phần mềm đăng ký, qu ản lý h ộ tịch đi ện t ử dùng chung và chuy ển thông tin đ ến CSDLQGVDC đ ể lấy Số định danh cá nhân. Công chức làm công tác tư pháp - hộ tịch 01giờ làm việc Giấy khai sinh B6 - Sau khi CSDLQGVDC tr ả về"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-009-027",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Nếu người yêu cầu khai sinh trực tuyến không phản hồi sau một ngày thì quy trình xử lý thế nào?",
+    "claims": [
+      {
+        "text": "Công chức vẫn ghi vào sổ và cập nhật dữ liệu theo bước xử lý sau thời hạn một ngày.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 9,
+        "locator": "Phụ lục V, 3.8, tr. PDF 9",
+        "anchor": "sinh điện tử và xác nhận (tối đa một ngày). Công dân Biểu mẫu Giấy khai sinh điện tử B5 Nếu người yêu c ầu xác nh ận thông tin đã thống nhất, đầy đủ hoặc không có phản hồi sau thời hạn một ngày thì công chức tư pháp - hộ tịch thực hiện ghi nội dung vào Sổ đăng ký khai sinh, cập nhật thông tin đăng ký khai sinh trên Phần mềm đăng ký, qu ản lý h ộ tịch đi ện t ử dùng chung và chuy ển thông tin đ ến CSDLQGVDC đ ể lấy Số đị"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-009-028",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Sau khi cập nhật khai sinh, thông tin được chuyển đi đâu để lấy số định danh cá nhân?",
+    "claims": [
+      {
+        "text": "Chuyển đến CSDL quốc gia về dân cư để lấy Số định danh cá nhân.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 9,
+        "locator": "Phụ lục V, 3.8, tr. PDF 9",
+        "anchor": "hực hiện ghi nội dung vào Sổ đăng ký khai sinh, cập nhật thông tin đăng ký khai sinh trên Phần mềm đăng ký, qu ản lý h ộ tịch đi ện t ử dùng chung và chuy ển thông tin đ ến CSDLQGVDC đ ể lấy Số định danh cá nhân. Công chức làm công tác tư pháp - hộ tịch 01giờ làm việc Giấy khai sinh B6 - Sau khi CSDLQGVDC tr ả về Số định danh cá nhân, công ch ức làm công tác tư pháp - hộ tịch in Giấy khai sinh, b ản sao Gi ấy khai sinh trình Lãnh đ ạo UB"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-009-029",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Sau khi CSDL quốc gia về dân cư trả số định danh, công chức in và trình ký giấy nào?",
+    "claims": [
+      {
+        "text": "Công chức in Giấy khai sinh và bản sao Giấy khai sinh, trình lãnh đạo UBND hoặc Chánh Văn phòng HĐND-UBND cấp xã ký.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 9,
+        "locator": "Phụ lục V, 3.8, tr. PDF 9",
+        "anchor": "ử dùng chung và chuy ển thông tin đ ến CSDLQGVDC đ ể lấy Số định danh cá nhân. Công chức làm công tác tư pháp - hộ tịch 01giờ làm việc Giấy khai sinh B6 - Sau khi CSDLQGVDC tr ả về Số định danh cá nhân, công ch ức làm công tác tư pháp - hộ tịch in Giấy khai sinh, b ản sao Gi ấy khai sinh trình Lãnh đ ạo UBND ho ặc Chánh Văn phòng HĐND - UBND cấp xã ký, chuyển đến bộ phận văn thư Lãnh đạo UBND hoặc C"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-012-030",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Người yêu cầu cam đoan điều gì về thông tin đăng ký khai sinh điện tử?",
+    "claims": [
+      {
+        "text": "Cam đoan thông tin và nội dung đề nghị là đúng sự thật, đã có sự thỏa thuận nhất trí của cha mẹ theo quy định và chịu trách nhiệm trước pháp luật.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 12,
+        "locator": "Phụ lục V, Biểu mẫu, tr. PDF 12",
+        "anchor": "ng (28) Hồ sơ đính kèm theo quy định. * Người yêu cầu cam đoan các thông tin cung cấp, nội dung đề nghị đăng ký khai sinh cho trẻ em là đúng sự thật, đã có sự thỏa thuận nhất trí của cha, mẹ trẻ theo quy định pháp luật và chịu hoàn toàn trách nhiệm trước pháp luật về nội dung cam đoan của mình. * Trường hợp các thông tin về giấy tờ chứng minh nơi cư trú đã được khai thác từ CSDLQGVDC, được hệ thống điền tự động thì không phải xuất trình (theo h"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-046-031",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Nộp trực tiếp hoặc bưu chính để đăng ký lại khai sinh phải cam đoan nội dung gì?",
+    "claims": [
+      {
+        "text": "Trong tờ khai phải cam đoan đã nộp đủ các giấy tờ hiện có.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 46,
+        "locator": "Phụ lục V, 3.2, tr. PDF 46",
+        "anchor": "280 - Tờ khai đăng ký lại khai sinh theo mẫu, trong đó có cam đoan của người yêu cầu về việc đã nộp đủ các giấy tờ hiện có (nếu người yêu cầu lựa chọn nộp hồ sơ theo hình thức trực tiếp hoặc gửi hồ sơ qua hệ thống bưu chính); - Mẫu hộ tịch điện tử tương tác đăng ký lại khai sinh, trong đó có cam đoan các thông tin cung cấp là đúng sự thật, không còn"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-046-032",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Cam đoan trên mẫu điện tử đăng ký lại khai sinh bao gồm tình trạng bản chính nào?",
+    "claims": [
+      {
+        "text": "Cam đoan không còn bản chính Giấy khai sinh.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 46,
+        "locator": "Phụ lục V, 3.2, tr. PDF 46",
+        "anchor": "ửi hồ sơ qua hệ thống bưu chính); - Mẫu hộ tịch điện tử tương tác đăng ký lại khai sinh, trong đó có cam đoan các thông tin cung cấp là đúng sự thật, không còn bản chính Giấy khai sinh, đã nộp đủ các giấy tờ hiện có và chịu hoàn toàn trách nhiệm trước pháp luật về nội dung cam đoan c ủa mình (do người yêu cầu cung cấp thông tin theo hướng dẫn trên Cổng dịch vụ công nếu người yêu cầu lựa chọn nộp hồ sơ theo hình"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-046-033",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Cam đoan điện tử đăng ký lại khai sinh đặt trách nhiệm pháp lý ở ai?",
+    "claims": [
+      {
+        "text": "Người yêu cầu chịu hoàn toàn trách nhiệm trước pháp luật về nội dung cam đoan.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 46,
+        "locator": "Phụ lục V, 3.2, tr. PDF 46",
+        "anchor": "g ký lại khai sinh, trong đó có cam đoan các thông tin cung cấp là đúng sự thật, không còn bản chính Giấy khai sinh, đã nộp đủ các giấy tờ hiện có và chịu hoàn toàn trách nhiệm trước pháp luật về nội dung cam đoan c ủa mình (do người yêu cầu cung cấp thông tin theo hướng dẫn trên Cổng dịch vụ công nếu người yêu cầu lựa chọn nộp hồ sơ theo hình thức trực tuyến). - Người yêu cầu đăng ký lại khai sinh thực hiện việc nộp/xuất trình (theo hình"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-047-034",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Giấy tờ hộ tịch, giấy tờ tùy thân và thẻ bảo hiểm y tế thuộc nhóm nào khi đăng ký lại?",
+    "claims": [
+      {
+        "text": "Thuộc nhóm giấy tờ có thể được thay thế bằng dữ liệu.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 47,
+        "locator": "Phụ lục V, 3.2, tr. PDF 47",
+        "anchor": "ịch điện tử, Cơ sở dữ liệu quốc gia về dân cư, cơ sở dữ liệu khác có liên quan.” Trường hợp giấy tờ, tài liệu là giấy tờ hộ tịch hoặc giấy tờ cá nhân thuộc nhóm giấy tờ có thể được thay th ế bằng dữ liệu (giấy tờ tùy thân; gi ấy tờ chứng minh về nơi cư trú; Thẻ bảo hiểm y tế) thì cung cấp các thông tin về giấy tờ, tài liệu đó theo hướng dẫn của cơ quan chủ quản cơ sở dữ liệu, cơ quan đăng ký h ộ tịch có trách nhi ệm tra cứu, khai"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-047-035",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Với giấy tờ có thể thay thế bằng dữ liệu, người đăng ký lại cần cung cấp gì?",
+    "claims": [
+      {
+        "text": "Cung cấp thông tin về giấy tờ, tài liệu theo hướng dẫn của cơ quan chủ quản cơ sở dữ liệu.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 47,
+        "locator": "Phụ lục V, 3.2, tr. PDF 47",
+        "anchor": "ặc giấy tờ cá nhân thuộc nhóm giấy tờ có thể được thay th ế bằng dữ liệu (giấy tờ tùy thân; gi ấy tờ chứng minh về nơi cư trú; Thẻ bảo hiểm y tế) thì cung cấp các thông tin về giấy tờ, tài liệu đó theo hướng dẫn của cơ quan chủ quản cơ sở dữ liệu, cơ quan đăng ký h ộ tịch có trách nhi ệm tra cứu, khai thác thông tin, gi ấy tờ, tài liệu đó thông qua kết nối với Cơ sở dữ liệu hộ tịch điện tử, Cơ sở dữ liệu quốc gia về dân cư, cơ sở dữ liệu"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-047-036",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Ai có trách nhiệm tra cứu, khai thác giấy tờ có thể thay bằng dữ liệu trong hồ sơ đăng ký lại?",
+    "claims": [
+      {
+        "text": "Cơ quan đăng ký hộ tịch có trách nhiệm tra cứu, khai thác qua kết nối dữ liệu.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 47,
+        "locator": "Phụ lục V, 3.2, tr. PDF 47",
+        "anchor": "tờ chứng minh về nơi cư trú; Thẻ bảo hiểm y tế) thì cung cấp các thông tin về giấy tờ, tài liệu đó theo hướng dẫn của cơ quan chủ quản cơ sở dữ liệu, cơ quan đăng ký h ộ tịch có trách nhi ệm tra cứu, khai thác thông tin, gi ấy tờ, tài liệu đó thông qua kết nối với Cơ sở dữ liệu hộ tịch điện tử, Cơ sở dữ liệu quốc gia về dân cư, cơ sở dữ liệu khác có liên quan - Văn bản ủy quyền theo quy định của pháp luật trong trường hợp ủy quyền thực hiện việc"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-048-037",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Nộp đăng ký lại khai sinh không tại xã thường trú hoặc tạm trú thì xã tiếp nhận phải hỗ trợ gì?",
+    "claims": [
+      {
+        "text": "Hỗ trợ người dân nộp hồ sơ trực tuyến đến đúng cơ quan có thẩm quyền.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 48,
+        "locator": "Phụ lục V, 3.2, tr. PDF 48",
+        "anchor": "ề hộ tịch không ph ải tại Ủy ban nhân dân c ấp xã nơi thường trú hoặc nơi tạm trú thì Ủy ban nhân dân c ấp xã nơi ti ếp nhận yêu cầu có trách nhi ệm hỗ trợ người dân nộp hồ sơ đăng ký h ộ tịch trực tuyến đến đúng cơ quan có thẩm quyền theo quy định. - Đối với giấy tờ nộp, xuất trình nếu người yêu cầu nộp hồ sơ theo hình thức trực tiếp: + Người yêu cầu đăng ký hộ tịch có thể nộp bản sao được chứng thực từ bản chính hoặc bản sao được cấp từ sổ gốc (sau đây gọi l"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-048-038",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Nộp trực tiếp đăng ký lại khai sinh có thể dùng những dạng bản sao nào?",
+    "claims": [
+      {
+        "text": "Có thể nộp bản sao chứng thực từ bản chính, bản sao cấp từ sổ gốc, hoặc bản chụp kèm bản chính.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 48,
+        "locator": "Phụ lục V, 3.2, tr. PDF 48",
+        "anchor": "yền theo quy định. - Đối với giấy tờ nộp, xuất trình nếu người yêu cầu nộp hồ sơ theo hình thức trực tiếp: + Người yêu cầu đăng ký hộ tịch có thể nộp bản sao được chứng thực từ bản chính hoặc bản sao được cấp từ sổ gốc (sau đây gọi là bản sao) hoặc bản chụp kèm theo bản chính, bản điện tử các giấy tờ này, bao gồm cả giấy tờ được tích hợp, hiển thị trên Ứng dụng định danh điện tử (VneID). Trường hợp người yêu cầu nộp bản chụp kèm theo bản chính"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-048-039",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Giấy tờ tích hợp, hiển thị trên VNeID có được dùng trong hồ sơ trực tiếp đăng ký lại không?",
+    "claims": [
+      {
+        "text": "Có; giấy tờ điện tử, bao gồm giấy tờ tích hợp hiển thị trên VNeID, được nêu trong lựa chọn xuất trình.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 48,
+        "locator": "Phụ lục V, 3.2, tr. PDF 48",
+        "anchor": "được chứng thực từ bản chính hoặc bản sao được cấp từ sổ gốc (sau đây gọi là bản sao) hoặc bản chụp kèm theo bản chính, bản điện tử các giấy tờ này, bao gồm cả giấy tờ được tích hợp, hiển thị trên Ứng dụng định danh điện tử (VneID). Trường hợp người yêu cầu nộp bản chụp kèm theo bản chính giấy tờ thì người tiếp nhận có trách nhiệm kiểm tra, đối chiếu bản chụp với bản chính và ký xác nhận, không được yêu cầu nộp bản sao giấy tờ đó. Đối với giấy tờ xuất trình"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-049-040",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Cơ quan hộ tịch phải làm gì trước khi người đăng ký lại lập cam đoan?",
+    "claims": [
+      {
+        "text": "Phải giải thích rõ trách nhiệm và hệ quả pháp lý của việc cam đoan không đúng sự thật.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 49,
+        "locator": "Phụ lục V, 3.2, tr. PDF 49",
+        "anchor": "ành viên. - Trường hợp cho phép người yêu cầu đăng ký hộ tịch lập văn bản cam đoan về nội dung yêu c ầu đăng ký h ộ tịch thì cơ quan đăng ký h ộ tịch phải giải thích rõ cho người lập văn bản cam đoan về trách nhiệm, hệ quả pháp lý của việc cam đoan không đúng sự thật. Cơ quan đăng ký hộ tịch từ chối giải quyết hoặc đề nghị cơ quan có thẩm quyền hủy bỏ kết quả đăng ký hộ tịch, nếu có cơ sở xác định nội dung cam đoan không đúng sự thật. 3.3 Số lượng hồ sơ 01"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-049-041",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Cam đoan không đúng sự thật trong thủ tục hộ tịch có thể bị xử lý ra sao?",
+    "claims": [
+      {
+        "text": "Cơ quan đăng ký hộ tịch từ chối giải quyết hoặc đề nghị cơ quan có thẩm quyền hủy bỏ kết quả.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 49,
+        "locator": "Phụ lục V, 3.2, tr. PDF 49",
+        "anchor": "ộ tịch phải giải thích rõ cho người lập văn bản cam đoan về trách nhiệm, hệ quả pháp lý của việc cam đoan không đúng sự thật. Cơ quan đăng ký hộ tịch từ chối giải quyết hoặc đề nghị cơ quan có thẩm quyền hủy bỏ kết quả đăng ký hộ tịch, nếu có cơ sở xác định nội dung cam đoan không đúng sự thật. 3.3 Số lượng hồ sơ 01 bộ 3.4 Thời gian xử lý 05 ngày làm việc. Trường hợp phải có văn bản xác minh thì thời hạn giải quyết không quá 25 ngày. 3.5 Kết qu"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-050-042",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Nộp trực tiếp hồ sơ đăng ký lại khai sinh ở các điểm nào?",
+    "claims": [
+      {
+        "text": "Nộp tại Trung tâm Phục vụ hành chính công hoặc Địa điểm tiếp nhận và trả kết quả theo thông báo có thẩm quyền.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 50,
+        "locator": "Phụ lục V, 3.8, tr. PDF 50",
+        "anchor": "hống bưu chính hoặc nộp trực tuyến - Nếu lựa chọn hình thức nộp hồ sơ trực tiếp, người yêu cầu đăng ký l ại khai sinh nộp hồ sơ đăng ký khai sinh tại Trung tâm Phục vụ hành chính công, Địa điểm tiếp nhận và tr ả kết qu ả giải quy ết TTHC (Theo thông báo của cấp có thẩm quyền); nộp lệ phí nếu thuộc trường hợp phải nộp lệ phí đăng ký l ại khai sinh; n ộp phí cấp bản sao Giấy khai sinh nếu có yêu cầu cấp bản sao Giấy khai sinh. - Nếu lựa chọn hình t"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-050-043",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Nộp trực tuyến đăng ký lại khai sinh phải thực hiện xác thực và chọn gì trên hệ thống?",
+    "claims": [
+      {
+        "text": "Xác thực người dùng, đăng nhập và lựa chọn UBND cấp xã có thẩm quyền.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 50,
+        "locator": "Phụ lục V, 3.8, tr. PDF 50",
+        "anchor": "n sao Giấy khai sinh. - Nếu lựa chọn hình thức nộp hồ sơ trực tuyến, ngư ời yêu c ầu đăng ký l ại khai sinh truy c ập C ổng d ịch v ụ công qu ốc gia, xác thực người dùng theo hướng dẫn, đăng nhập vào hệ thống, lựa chọn Ủy ban nhân dân cấp xã có thẩm quyền. Người yêu c ầu đăng ký l ại khai sinh trực tuyến cung cấp thông tin theo mẫu hộ tịch điện tử tương tác đăng ký khai sinh (cung cấp trên Cổng dịch vụ công), đính kèm bản chụp hoặc bản sao đi ện tử các giấy tờ, tài liệu theo quy đ"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-051-044",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Hồ sơ đăng ký lại chưa đầy đủ thì thông báo bổ sung phải ghi rõ những gì?",
+    "claims": [
+      {
+        "text": "Ghi rõ loại giấy tờ, nội dung cần bổ sung để người yêu cầu hoàn thiện.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 51,
+        "locator": "Phụ lục V, 3.8, tr. PDF 51",
+        "anchor": "ND cấp xã để theo dõi. (ii) Trường hợp hồ sơ chưa đầy đủ, hợp lệ thì công chức tiếp nhận hồ sơ thông báo cho người yêu cầu bổ sung, hoàn thiện hồ sơ, nêu rõ lo ại giấy tờ, nội dung c ần bổ sung để người yêu cầu bổ sung, hoàn thiện. Sau khi hồ sơ được bổ sung, thực hiện lại bước (i); (iii) Trường hợp người yêu cầu đăng ký khai sinh không bổ sung, hoàn thiện được hồ sơ thì công chức từ chối tiếp nhận hồ sơ theo mẫu Phiếu từ chối giải quyết hồ sơ"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-051-045",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Không thể bổ sung, hoàn thiện hồ sơ đăng ký lại khai sinh thì công chức dùng biểu mẫu gì để từ chối?",
+    "claims": [
+      {
+        "text": "Từ chối tiếp nhận theo mẫu Phiếu từ chối giải quyết hồ sơ thủ tục hành chính.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 51,
+        "locator": "Phụ lục V, 3.8, tr. PDF 51",
+        "anchor": ", thực hiện lại bước (i); (iii) Trường hợp người yêu cầu đăng ký khai sinh không bổ sung, hoàn thiện được hồ sơ thì công chức từ chối tiếp nhận hồ sơ theo mẫu Phiếu từ chối giải quyết hồ sơ thủ tục hành chính - Giấy tiếp nhận hồ sơ và hẹn trả kết quả B3 - Công chức Bộ phận Một cửa chuyển hồ sơ đến công chức làm công tác tư pháp - hộ tịch qua Hệ thống DVCTT. - Công chức làm công tác tư pháp - hộ tịch thẩm tra hồ sơ (thẩm tra tính th ốn"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-052-046",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Hồ sơ đăng ký lại đầy đủ, hợp lệ nộp trực tiếp được ghi nhận ở đâu?",
+    "claims": [
+      {
+        "text": "Ghi vào Sổ đăng ký khai sinh và cập nhật trên phần mềm quản lý hộ tịch điện tử dùng chung.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 52,
+        "locator": "Phụ lục V, 3.8, tr. PDF 52",
+        "anchor": "lệ, đúng quy định, trường hợp tiếp nhận hồ sơ đăng ký lại khai sinh theo hình th ức trực tiếp, thì công chức làm công tác tư pháp - hộ tịch thực hiện ghi vào Sổ đăng ký khai sinh, cập nhật thông tin đăng ký khai sinh trên Phần mềm đăng ký, quản lý hộ tịch điện tử dùng chung. - Trường hợp việc đăng ký lại khai sinh được thực hiện tại UBND cấp xã không phải nơi đăng ký khai sinh trư ớc đây thì công chức làm công tác tư pháp - hộ tịch thực hiện tra cứu thông"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-052-047",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Đăng ký lại khai sinh tại xã khác nơi đăng ký trước đây thì công chức phải làm gì trước?",
+    "claims": [
+      {
+        "text": "Tra cứu thông tin về việc đăng ký khai sinh trước đây.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 52,
+        "locator": "Phụ lục V, 3.8, tr. PDF 52",
+        "anchor": "ợp việc đăng ký lại khai sinh được thực hiện tại UBND cấp xã không phải nơi đăng ký khai sinh trư ớc đây thì công chức làm công tác tư pháp - hộ tịch thực hiện tra cứu thông tin v ề việc đăng ký khai sinh trước đây của người yêu cầu trên Cơ sở dữ liệu hộ tịch điện tử thông qua nghiệp vụ cấp bản sao, k ết quả tra cứu là căn cứ xác định đủ điều kiện hoặc không đủ điều kiện đăng ký lại. Trường hợp giấy tờ của người yêu c ầu đăng ký lại khai si"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-053-048",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Người đăng ký lại trực tuyến có tối đa bao lâu để xác nhận biểu mẫu điện tử?",
+    "claims": [
+      {
+        "text": "Tối đa một ngày.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 53,
+        "locator": "Phụ lục V, 3.8, tr. PDF 53",
+        "anchor": "thư điện tử hoặc thiết bị số. B4 Công dân có trách nhi ệm kiểm tra tính chính xác, đầy đủ của các thông tin trên biểu mẫu Giấy khai sinh đi ện tử và xác nhận (tối đa một ngày). Công dân Biểu mẫu Giấy khai sinh điện tử B5 Nếu người yêu cầu xác nhận thông tin đã thống nhất, đầy đủ hoặc không có ph ản hồi sau thời hạn một ngày thì công ch ức làm công tác tư pháp - hộ tịch thực hiện ghi nội dung vào Sổ đăn"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-053-049",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Nếu không phản hồi sau một ngày về biểu mẫu đăng ký lại, công chức xử lý dữ liệu thế nào?",
+    "claims": [
+      {
+        "text": "Ghi vào sổ và cập nhật thông tin đăng ký lại khai sinh trên phần mềm dùng chung.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 53,
+        "locator": "Phụ lục V, 3.8, tr. PDF 53",
+        "anchor": ", đầy đủ hoặc không có ph ản hồi sau thời hạn một ngày thì công ch ức làm công tác tư pháp - hộ tịch thực hiện ghi nội dung vào Sổ đăng ký khai sinh, cập nhật thông tin đăng ký l ại khai sinh trên Phần mềm đăng ký, quản lý hộ tịch điện tử Công chức làm công tác tư pháp - hộ tịch Không quá 02 giờ làm việc Giấy khai sinh B6 Công chức làm công tác tư pháp - hộ tịch in Giấy khai sinh, bản sao Giấy khai sinh trình Lãnh đ ạo UBND hoặc Chánh Văn"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-055-050",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Khi nào người yêu cầu đăng ký lại phải ghi thông tin nơi cư trú?",
+    "claims": [
+      {
+        "text": "Khi chưa có hoặc không cung cấp số định danh/căn cước, hoặc không cung cấp đủ ngày, tháng, năm sinh.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 55,
+        "locator": "Phụ lục V, Chú thích, tr. PDF 55",
+        "anchor": "Không Số lượng:…….bản ………………………. Chú thích: (1) Ghi rõ tên cơ quan đăng ký lại khai sinh (2) Chỉ ghi trong trường hợp người yêu cầu đăng ký h ộ tịch chưa có/không cung c ấp số định danh cá nhân/căn cước công dân/thẻ căn cước/căn cước điện tử; không cung cấp đầy đủ thông tin ngày, tháng, năm sinh. Trường hợp phải cung c ấp thông tin “Nơi cư trú” thì ghi theo nơi đăng ký thư ờng trú; n ếu không có nơi đăng ký thư ờng trú"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-055-051",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Không có nơi thường trú thì ghi nơi cư trú thế nào trong mẫu đăng ký lại?",
+    "claims": [
+      {
+        "text": "Ghi theo nơi đăng ký tạm trú; nếu cũng không có thì ghi nơi đang sinh sống.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 55,
+        "locator": "Phụ lục V, Chú thích, tr. PDF 55",
+        "anchor": "iện tử; không cung cấp đầy đủ thông tin ngày, tháng, năm sinh. Trường hợp phải cung c ấp thông tin “Nơi cư trú” thì ghi theo nơi đăng ký thư ờng trú; n ếu không có nơi đăng ký thư ờng trú thì ghi theo nơi đăng ký tạm trú; trường hợp không có nơi đăng ký thường trú và nơi đăng ký tạm trú thì ghi theo nơi ở hiện tại. (3) Ghi số định danh cá nhân/căn cư ớc công dân/th ẻ căn cước/căn cước điện tử (ví dụ: Căn cước công dân s ố 025188001010 do C ục Cản"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-056-052",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Mẫu điện tử đăng ký lại tách ngày sinh thành bao nhiêu trường thông tin?",
+    "claims": [
+      {
+        "text": "Tách riêng thành ba trường: ngày, tháng và năm sinh.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 56,
+        "locator": "Phụ lục V, Biểu mẫu, tr. PDF 56",
+        "anchor": "sinh sống); (5) Quan hệ với người được khai sinh. II. Thông tin về người được đăng ký lại khai sinh (6) Họ, chữ đệm, tên; (7) Ngày, tháng, năm sinh (tách biệt riêng 03 trường thông tin: ngày, tháng, năm; hệ thống tự động chuyển nội dung từ số sang ghi bằng chữ); (8) Giới tính; (9) Dân tộc; (10) Quốc tịch; (11) Nơi sinh (gồm các trường thông tin riêng theo địa danh hành chính: số nhà; đường phố; thôn/tổ/bản/ấp; xã, phường, đặc kh"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-056-053",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Trong mẫu điện tử đăng ký lại, hệ thống chuyển dữ liệu ngày sinh theo cách nào?",
+    "claims": [
+      {
+        "text": "Hệ thống tự động chuyển nội dung từ số sang ghi bằng chữ.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 56,
+        "locator": "Phụ lục V, Biểu mẫu, tr. PDF 56",
+        "anchor": "Thông tin về người được đăng ký lại khai sinh (6) Họ, chữ đệm, tên; (7) Ngày, tháng, năm sinh (tách biệt riêng 03 trường thông tin: ngày, tháng, năm; hệ thống tự động chuyển nội dung từ số sang ghi bằng chữ); (8) Giới tính; (9) Dân tộc; (10) Quốc tịch; (11) Nơi sinh (gồm các trường thông tin riêng theo địa danh hành chính: số nhà; đường phố; thôn/tổ/bản/ấp; xã, phường, đặc khu; tỉnh, thành phố trực thuộc Trung ương); (12) Quê quán;"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-057-054",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Thông tin về việc đăng ký khai sinh trước đây trên mẫu đăng ký lại bao gồm cơ quan nào?",
+    "claims": [
+      {
+        "text": "Bao gồm cơ quan đăng ký khai sinh trước đây.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 57,
+        "locator": "Phụ lục V, Biểu mẫu, tr. PDF 57",
+        "anchor": "ơ quan cấp; bản chụp đính kèm; (28) Nơi cư trú (nơi thường trú/nơi tạm trú/nơi đang sinh sống). V. Thông tin về việc đăng ký khai sinh trước đây (29) Cơ quan đăng ký khai sinh trước đây; (30) Giấy khai sinh (số, quyển số, ngày, tháng, năm đăng ký); (31) Đề nghị cấp bản sao: □ Có Số lượng bản sao yêu cầu: ... □ Không (32) Hồ sơ đính kèm theo quy định. * Người yêu cầu cam đoan các thông tin cung cấp là đúng sự thậ"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-057-055",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Thông tin Giấy khai sinh trước đây nào được yêu cầu trên mẫu điện tử đăng ký lại?",
+    "claims": [
+      {
+        "text": "Số, quyển số và ngày, tháng, năm đăng ký.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 57,
+        "locator": "Phụ lục V, Biểu mẫu, tr. PDF 57",
+        "anchor": "trú (nơi thường trú/nơi tạm trú/nơi đang sinh sống). V. Thông tin về việc đăng ký khai sinh trước đây (29) Cơ quan đăng ký khai sinh trước đây; (30) Giấy khai sinh (số, quyển số, ngày, tháng, năm đăng ký); (31) Đề nghị cấp bản sao: □ Có Số lượng bản sao yêu cầu: ... □ Không (32) Hồ sơ đính kèm theo quy định. * Người yêu cầu cam đoan các thông tin cung cấp là đúng sự thật, không còn bản chính Giấy khai sinh, đã nộp đủ các giấy tờ h"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-090-056",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Nộp trực tuyến thủ tục nhận cha, mẹ, con dùng biểu mẫu nào?",
+    "claims": [
+      {
+        "text": "Dùng Mẫu hộ tịch điện tử tương tác đăng ký nhận cha, mẹ, con.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 90,
+        "locator": "Phụ lục V, 3.2, tr. PDF 90",
+        "anchor": "324 - Mẫu hộ tịch điện tử tương tác đăng ký nhận cha, mẹ, con (do người yêu cầu cung cấp thông tin theo hướng dẫn trên Cổng dịch vụ công, nếu người yêu cầu lựa chọn nộp hồ sơ theo hình thức trực tuyến); - Người yêu cầu đăng ký nhận cha, mẹ, con thực hiện việc nộp/xuất trình (theo hình thức"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-090-058",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Không có văn bản của cơ quan có thẩm quyền chứng minh quan hệ thì các bên phải lập gì?",
+    "claims": [
+      {
+        "text": "Lập văn bản cam đoan về mối quan hệ cha, mẹ, con.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 90,
+        "locator": "Phụ lục V, 3.2, tr. PDF 90",
+        "anchor": "cơ quan y tế, cơ quan giám định hoặc cơ quan khác có thẩm quyền xác nhận quan hệ cha con, quan hệ mẹ con. + Trường hợp không có văn bản nêu trên thì phải có văn bản cam đoan của các bên nhận cha, mẹ, con về mối quan hệ cha, mẹ, con và có ít nhất hai người làm chứng về mối quan hệ cha, mẹ, con. X * Giấy tờ phải xuất trình: - Hộ chiếu/Thẻ căn cước công dân/Thẻ căn cước/Căn cước điện tử/Giấy chứng nhận căn cước hoặc các giấy tờ khác"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-090-059",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Văn bản cam đoan thay chứng cứ quan hệ trong thủ tục nhận cha, mẹ, con cần có bao nhiêu người làm chứng?",
+    "claims": [
+      {
+        "text": "Phải có ít nhất hai người làm chứng về mối quan hệ đó.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 90,
+        "locator": "Phụ lục V, 3.2, tr. PDF 90",
+        "anchor": ", quan hệ mẹ con. + Trường hợp không có văn bản nêu trên thì phải có văn bản cam đoan của các bên nhận cha, mẹ, con về mối quan hệ cha, mẹ, con và có ít nhất hai người làm chứng về mối quan hệ cha, mẹ, con. X * Giấy tờ phải xuất trình: - Hộ chiếu/Thẻ căn cước công dân/Thẻ căn cước/Căn cước điện tử/Giấy chứng nhận căn cước hoặc các giấy tờ khác có dán ảnh và thông tin cá nhân do cơ quan có th ẩm quyền cấp, còn giá tr ị sử dụng (sau"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-091-060",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Nộp trực tiếp hồ sơ nhận cha, mẹ, con có thể xuất trình bản điện tử giấy tờ không?",
+    "claims": [
+      {
+        "text": "Có thể dùng bản điện tử các giấy tờ, kể cả giấy tờ tích hợp, hiển thị trên VNeID.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 91,
+        "locator": "Phụ lục V, 3.2, tr. PDF 91",
+        "anchor": "tịch có thể nộp bản sao được chứng thực từ bản chính ho ặc bản sao đư ợc cấp từ sổ gốc (sau đây g ọi là b ản sao) ho ặc bản chụp kèm theo bản chính, bản điện tử các giấy tờ này, bao gồm cả giấy tờ được tích hợp, hiển thị trên Ứng dụng định danh điện tử (VneID). Trường hợp người yêu cầu nộp bản chụp kèm theo bản chính giấy tờ thì người tiếp nhận có trách nhi ệm kiểm tra, đối chiếu bản chụp với bản chính và ký xác nhận, không được yêu cầu"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-091-061",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Nếu nộp bản chụp kèm bản chính giấy tờ trong hồ sơ nhận cha, mẹ, con, cơ quan làm gì?",
+    "claims": [
+      {
+        "text": "Người tiếp nhận kiểm tra, đối chiếu bản chụp với bản chính và ký xác nhận.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 91,
+        "locator": "Phụ lục V, 3.2, tr. PDF 91",
+        "anchor": "iển thị trên Ứng dụng định danh điện tử (VneID). Trường hợp người yêu cầu nộp bản chụp kèm theo bản chính giấy tờ thì người tiếp nhận có trách nhi ệm kiểm tra, đối chiếu bản chụp với bản chính và ký xác nhận, không được yêu cầu nộp bản sao giấy tờ đó. Đối với giấy tờ xuất trình khi đăng ký hộ tịch, người tiếp nhận có trách nhiệm kiểm tra, đ ối chiếu, ghi l ại thông tin ho ặc chụp lại, ký xác nh ận để lưu trong hồ sơ và"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-092-063",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Điều kiện về tranh chấp đối với việc nhận cha, mẹ, con là gì?",
+    "claims": [
+      {
+        "text": "Việc nhận cha, mẹ, con không có tranh chấp.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 92,
+        "locator": "Phụ lục V, 3.4, tr. PDF 92",
+        "anchor": "326 - Việc nhận cha, mẹ, con không có tranh chấp; - Trường hợp nam, nữ chung sống với nhau như vợ chồng, không đăng ký kết hôn, sinh con, người con sống cùng với người cha, khi người cha làm thủ tục nhận con mà không liên hệ được với người mẹ thì không cần có ý kiến của người m"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-092-064",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Cha làm thủ tục nhận con khi cha mẹ sống chung không đăng ký kết hôn, con sống cùng cha và không liên hệ được mẹ thì có cần ý kiến của mẹ không?",
+    "claims": [
+      {
+        "text": "Không cần có ý kiến của người mẹ trong Tờ khai đăng ký nhận cha, mẹ, con.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 92,
+        "locator": "Phụ lục V, 3.4, tr. PDF 92",
+        "anchor": "chồng, không đăng ký kết hôn, sinh con, người con sống cùng với người cha, khi người cha làm thủ tục nhận con mà không liên hệ được với người mẹ thì không cần có ý kiến của người mẹ trong Tờ khai đăng ký nhận cha, mẹ, con. 3.5 Thời gian xử lý 03 ngày làm việc. Trường hợp cần phải xác minh theo quy định thì thời hạn giải quyết không quá 08 ngày làm việc. 3.6 Kết quả thực hiện thủ tục hành chính: - Trích lục đăng ký nhận cha, mẹ, con (bản chính); bả"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-092-067",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Kết quả thủ tục nhận cha, mẹ, con gồm bản chính gì?",
+    "claims": [
+      {
+        "text": "Trích lục đăng ký nhận cha, mẹ, con bản chính.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 92,
+        "locator": "Phụ lục V, 3.6, tr. PDF 92",
+        "anchor": "làm việc. Trường hợp cần phải xác minh theo quy định thì thời hạn giải quyết không quá 08 ngày làm việc. 3.6 Kết quả thực hiện thủ tục hành chính: - Trích lục đăng ký nhận cha, mẹ, con (bản chính); bản sao Trích lục đăng ký nhận cha, mẹ, con (trường hợp yêu cầu cấp bản sao Trích lục đăng ký nhận cha, mẹ, con). - Bản điện tử Trích lục đăng ký nhận cha, mẹ, con (Bản điện tử sẽ tự động gửi về Kho quản lý dữ liệu điện tử của c"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-092-068",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Kết quả điện tử của thủ tục nhận cha, mẹ, con được gửi về các kênh nào?",
+    "claims": [
+      {
+        "text": "Tự động gửi về kho dữ liệu điện tử, thư điện tử, thiết bị số hoặc điện thoại của người yêu cầu.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 92,
+        "locator": "Phụ lục V, 3.6, tr. PDF 92",
+        "anchor": "cha, mẹ, con (trường hợp yêu cầu cấp bản sao Trích lục đăng ký nhận cha, mẹ, con). - Bản điện tử Trích lục đăng ký nhận cha, mẹ, con (Bản điện tử sẽ tự động gửi về Kho quản lý dữ liệu điện tử của cá nhân/địa chỉ thư điện tử/thiết bị số/điện thoại của người yêu cầu sau khi đã hoàn tất thủ tục đăng ký nhận cha, mẹ, con tại cơ quan đăng ký hộ tịch). 3.7 Nơi tiếp nhận và trả kết quả - Cổng Dịch vụ công Quốc gia - Trung tâm Phục vụ hà"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-093-069",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Nộp trực tuyến nhận cha, mẹ, con thì phải chọn cơ quan nào trên hệ thống?",
+    "claims": [
+      {
+        "text": "Lựa chọn UBND cấp xã có thẩm quyền sau khi xác thực và đăng nhập.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 93,
+        "locator": "Phụ lục V, 3.8, tr. PDF 93",
+        "anchor": ", mẹ, con. - Trường hợp nộp hồ sơ trực tuyến, công dân truy cập Cổng dịch vụ công quốc gia xác thực người dùng theo hướng dẫn, đăng nhập vào hệ thống lựa chọn UBND cấp xã có thẩm quyền. Công dân cung cấp thông tin theo biểu mẫu điện tử(trên Cổng dịch vụ công), đính kèm bản chụp hoặc bản sao điện tử các giấy tờ; nộp phí, lệ phí thông qua chức năng thanh toán trực tuyến hoặc bằng cách thức khác theo quy định, hoà"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-093-070",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Người nộp trực tuyến thủ tục nhận cha, mẹ, con hoàn tất hồ sơ bằng những thao tác nào với giấy tờ và thanh toán?",
+    "claims": [
+      {
+        "text": "Đính kèm bản chụp hoặc bản sao điện tử giấy tờ, nộp phí/lệ phí qua chức năng thanh toán hoặc cách thức hợp pháp khác.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 93,
+        "locator": "Phụ lục V, 3.8, tr. PDF 93",
+        "anchor": "theo hướng dẫn, đăng nhập vào hệ thống lựa chọn UBND cấp xã có thẩm quyền. Công dân cung cấp thông tin theo biểu mẫu điện tử(trên Cổng dịch vụ công), đính kèm bản chụp hoặc bản sao điện tử các giấy tờ; nộp phí, lệ phí thông qua chức năng thanh toán trực tuyến hoặc bằng cách thức khác theo quy định, hoàn tất việc nộp hồ sơ. - Trường h ợp g ửi h ồ sơ qua h ệ thống bưu chính thì phải gửi kèm theo bản sao có chứng thực các giấy tờ"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-094-071",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Hồ sơ nhận cha, mẹ, con không bổ sung được thì bị từ chối theo biểu mẫu nào?",
+    "claims": [
+      {
+        "text": "Theo mẫu Phiếu từ chối giải quyết hồ sơ thủ tục hành chính.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 94,
+        "locator": "Phụ lục V, 3.8, tr. PDF 94",
+        "anchor": "(i); (iii) Trường hợp người có yêu c ầu đăng ký nhận cha, mẹ, con không bổ sung, hoàn thiện được hồ sơ thì công chức từ chối tiếp nhận hồ sơ theo mẫu Phiếu từ chối giải quyết hồ sơ thủ tục hành chính. B3 Công chức Bộ phận Một cửa chuyển hồ sơ đã tiếp nhận đến công chức làm công tác tư pháp - hộ tịch qua Hệ thống DVCTT. Công chức Bộ phận Một cửa Công chức tư pháp - hộ tịch Không quá 03 giờ làm việc B4 - Công chức làm công tác"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-094-072",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Bộ phận Một cửa chuyển hồ sơ nhận cha, mẹ, con đã tiếp nhận đến công chức tư pháp – hộ tịch bằng hệ thống nào?",
+    "claims": [
+      {
+        "text": "Qua Hệ thống dịch vụ công trực tuyến.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 94,
+        "locator": "Phụ lục V, 3.8, tr. PDF 94",
+        "anchor": "hoàn thiện được hồ sơ thì công chức từ chối tiếp nhận hồ sơ theo mẫu Phiếu từ chối giải quyết hồ sơ thủ tục hành chính. B3 Công chức Bộ phận Một cửa chuyển hồ sơ đã tiếp nhận đến công chức làm công tác tư pháp - hộ tịch qua Hệ thống DVCTT. Công chức Bộ phận Một cửa Công chức tư pháp - hộ tịch Không quá 03 giờ làm việc B4 - Công chức làm công tác tư pháp - hộ tịch thẩm tra hồ sơ (thẩm tra tính thống nhất, hợp lệ của các thông tin trong hồ sơ, giấy tờ, tài liệu do n"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-094-073",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Thời gian chuyển hồ sơ nhận cha, mẹ, con đã tiếp nhận từ Bộ phận Một cửa là bao lâu?",
+    "claims": [
+      {
+        "text": "Không quá 03 giờ làm việc.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 94,
+        "locator": "Phụ lục V, 3.8, tr. PDF 94",
+        "anchor": "cửa chuyển hồ sơ đã tiếp nhận đến công chức làm công tác tư pháp - hộ tịch qua Hệ thống DVCTT. Công chức Bộ phận Một cửa Công chức tư pháp - hộ tịch Không quá 03 giờ làm việc B4 - Công chức làm công tác tư pháp - hộ tịch thẩm tra hồ sơ (thẩm tra tính thống nhất, hợp lệ của các thông tin trong hồ sơ, giấy tờ, tài liệu do người yêu cầu nộp, xuất trình hoặc đính kèm). + Trường hợp hồ sơ cần bổ sung, hoàn"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-095-075",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Với hồ sơ nhận cha, mẹ, con trực tuyến, biểu mẫu Trích lục điện tử được gửi lại qua đâu?",
+    "claims": [
+      {
+        "text": "Qua thư điện tử hoặc thiết bị số.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 95,
+        "locator": "Phụ lục V, 3.8, tr. PDF 95",
+        "anchor": "hộ tịch điện tử dùng chung. Trường hợp tiếp nhận hồ sơ đăng ký nhận cha, mẹ, con theo hình thức trực tuyến, công chức làm công tác tư pháp - hộ tịch gửi lại biểu mẫu Trích lục đăng ký nh ận cha, mẹ, con điện tử với thông tin đ ầy đủ cho người yêu c ầu qua thư điện tử hoặc thiết bị số. Người yêu c ầu có trách nhi ệm kiểm tra tính chính xác, đầy đủ của các thông tin trên biểu mẫu Trích lục đăng ký nhận cha, mẹ, con điện tử và xác nhận (tố"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-095-076",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Người yêu cầu nhận cha, mẹ, con trực tuyến phải kiểm tra loại thông tin nào trước khi xác nhận?",
+    "claims": [
+      {
+        "text": "Kiểm tra tính chính xác, đầy đủ của thông tin trên biểu mẫu Trích lục điện tử.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 95,
+        "locator": "Phụ lục V, 3.8, tr. PDF 95",
+        "anchor": "rích lục đăng ký nh ận cha, mẹ, con điện tử với thông tin đ ầy đủ cho người yêu c ầu qua thư điện tử hoặc thiết bị số. Người yêu c ầu có trách nhi ệm kiểm tra tính chính xác, đầy đủ của các thông tin trên biểu mẫu Trích lục đăng ký nhận cha, mẹ, con điện tử và xác nhận (tối đa một ngày). Nếu người có yêu c ầu xác nhận thông tin đã thống nhất, đầy đủ hoặc không có ph ản hồi sau thời hạn yêu cầu thì công chức làm công tác tư pháp - hộ tịchthực hiện vi"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-095-077",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Nếu người yêu cầu nhận cha, mẹ, con đã xác nhận hoặc không phản hồi đến thời hạn yêu cầu thì công chức ghi nhận ở đâu?",
+    "claims": [
+      {
+        "text": "Ghi vào Sổ đăng ký nhận cha, mẹ, con và cập nhật trên phần mềm dùng chung.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 95,
+        "locator": "Phụ lục V, 3.8, tr. PDF 95",
+        "anchor": "ách nhi ệm kiểm tra tính chính xác, đầy đủ của các thông tin trên biểu mẫu Trích lục đăng ký nhận cha, mẹ, con điện tử và xác nhận (tối đa một ngày). Nếu người có yêu c ầu xác nhận thông tin đã thống nhất, đầy đủ hoặc không có ph ản hồi sau thời hạn yêu cầu thì công chức làm công tác tư pháp - hộ tịchthực hiện việc ghi nội dung vào Sổ đăng ký đăng ký nh ận cha, m ẹ, con, cập nhật thông tin đăng ký nhận cha, mẹ, con và lưu chính th"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-124-078",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Hồ sơ khai sinh kết hợp nhận cha, mẹ, con nộp trực tiếp cần bao nhiêu tờ khai theo thủ tục?",
+    "claims": [
+      {
+        "text": "Cần Tờ khai đăng ký khai sinh và Tờ khai đăng ký nhận cha, mẹ, con theo mẫu.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 124,
+        "locator": "Phụ lục V, 3.2, tr. PDF 124",
+        "anchor": "ồ sơ Bản chính Bản sao Người yêu cầu đăng ký khai sinh kết hợp nhận cha, mẹ, con thực hiện việc nộp/xuất trình các giấy tờ sau: * Giấy tờ phải nộp: - Tờ khai đăng ký khai sinh theo mẫu; - Tờ khai đăng ký nhận cha, mẹ, con theo mẫu. - Bản chính Giấy chứng sinh; trường hợp không có Giấy chứng sinh thì nộp văn bản của người làm chứng xác nhận về việc sinh; nếu không có người làm chứng thì phải có giấy cam đoan về việc sinh. Trường hợp người yêu cầu đã nộp bản"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-124-079",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Giấy chứng sinh trong thủ tục kết hợp có phương án thay thế nào khi không có giấy?",
+    "claims": [
+      {
+        "text": "Dùng văn bản người làm chứng xác nhận việc sinh; nếu không có người làm chứng thì giấy cam đoan về việc sinh.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 124,
+        "locator": "Phụ lục V, 3.2, tr. PDF 124",
+        "anchor": "ận cha, mẹ, con theo mẫu. - Bản chính Giấy chứng sinh; trường hợp không có Giấy chứng sinh thì nộp văn bản của người làm chứng xác nhận về việc sinh; nếu không có người làm chứng thì phải có giấy cam đoan về việc sinh. Trường hợp người yêu cầu đã nộp bản điện tử Giấy chứng sinh hoặc cơ quan đăng ký hộ tịch đã khai thác được dữ liệu điện tử có ký số của Giấy chứng sinh thì không phải nộp bản giấy. - Chứng cứ chứng minh quan hệ cha, con hoặc qua"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-124-080",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Khai sinh kết hợp nhận cha, mẹ, con cần chứng cứ quan hệ gì?",
+    "claims": [
+      {
+        "text": "Cần chứng cứ chứng minh quan hệ cha con hoặc mẹ con.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 124,
+        "locator": "Phụ lục V, 3.2, tr. PDF 124",
+        "anchor": "ản điện tử Giấy chứng sinh hoặc cơ quan đăng ký hộ tịch đã khai thác được dữ liệu điện tử có ký số của Giấy chứng sinh thì không phải nộp bản giấy. - Chứng cứ chứng minh quan hệ cha, con hoặc quan hệ mẹ, con gồm: + Văn bản của cơ quan y tế, cơ quan giám định hoặc cơ quan khác có thẩm quyền xác nhận quan hệ cha con, quan hệ mẹ con. + Trường hợp không có văn bản nêu trên thì các bên nhận cha, mẹ, con lập văn bản cam đoan về mối quan hệ"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-125-081",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Khi cơ quan không khai thác được dữ liệu cư trú ở thủ tục kết hợp, người yêu cầu cần làm gì?",
+    "claims": [
+      {
+        "text": "Nộp hoặc xuất trình giấy tờ có giá trị chứng minh thông tin về cư trú.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 125,
+        "locator": "Phụ lục V, 3.2, tr. PDF 125",
+        "anchor": "g tin cá nhân trong các giấy tờ này đã có trong CSDLQGVDC, CSDLHTĐT, được hệ thống điền tự động thì không phải tải lên (theo hình thức trực tuyến); - Giấy tờ có giá trị chứng minh thông tin về cư trú trong trường hợp cơ quan đăng ký hộ tịch không thể khai thác được thông tin về nơi cư trú của công dân theo các phương th ức quy định tại khoản 2 Điều 14 Nghị định s ố 104/2022/NĐ-CP ngày 21/12/2022 c ủa Chính ph ủ. Trường hợp cá"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-125-082",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Dữ liệu cá nhân đã có trong CSDL quốc gia về dân cư hoặc CSDL hộ tịch điện tử thì người nộp trực tuyến thủ tục kết hợp có phải tải lên không?",
+    "claims": [
+      {
+        "text": "Không phải tải lên khi hệ thống điền tự động.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 125,
+        "locator": "Phụ lục V, 3.2, tr. PDF 125",
+        "anchor": "hông tin trong các cơ sở dữ liệu theo quy định của pháp luật. Trường hợp các thông tin cá nhân trong các giấy tờ này đã có trong CSDLQGVDC, CSDLHTĐT, được hệ thống điền tự động thì không phải tải lên (theo hình thức trực tuyến); - Giấy tờ có giá trị chứng minh thông tin về cư trú trong trường hợp cơ quan đăng ký hộ tịch không thể khai thác được thông tin về nơi cư trú của công dân theo các phương th ức quy định tại khoản 2 Đi"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-126-083",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Dữ liệu cần khai thác không có trong CSDL quốc gia về dân cư thì cơ quan yêu cầu gì?",
+    "claims": [
+      {
+        "text": "Đề nghị người yêu cầu kê khai đầy đủ.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 126,
+        "locator": "Phụ lục V, 3.2, tr. PDF 126",
+        "anchor": "360 cần khai thác không có trong CSDLQGVDC thì đề nghị người yêu cầu kê khai đầy đủ. - Trường hợp người yêu cầu đăng ký hộ tịch lựa chọn nhận kết quả tại Trung tâm Phục vụ hành chính công thì người yêu cầu đăng ký hộ tịch phải xuất trình/nộp các gi ấy tờ là thành ph ần h ồ sơ theo quy đ ịnh; Trường hợp người yêu"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-126-084",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Chọn nhận kết quả kết hợp tại Trung tâm Phục vụ hành chính công thì khi nào phải xuất trình hoặc nộp thành phần hồ sơ?",
+    "claims": [
+      {
+        "text": "Phải xuất trình hoặc nộp các giấy tờ là thành phần hồ sơ theo quy định.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 126,
+        "locator": "Phụ lục V, 3.2, tr. PDF 126",
+        "anchor": "360 cần khai thác không có trong CSDLQGVDC thì đề nghị người yêu cầu kê khai đầy đủ. - Trường hợp người yêu cầu đăng ký hộ tịch lựa chọn nhận kết quả tại Trung tâm Phục vụ hành chính công thì người yêu cầu đăng ký hộ tịch phải xuất trình/nộp các gi ấy tờ là thành ph ần h ồ sơ theo quy đ ịnh; Trường hợp người yêu cầu đăng ký hộ tịch không lựa chọn nhận kết quả tại Trung tâm Phục vụ hành chính công thì người yêu cầu"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-126-085",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Không chọn nhận kết quả kết hợp tại Trung tâm Phục vụ hành chính công thì thời điểm nộp thành phần hồ sơ là khi nào?",
+    "claims": [
+      {
+        "text": "Nộp trước khi nhận kết quả.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 126,
+        "locator": "Phụ lục V, 3.2, tr. PDF 126",
+        "anchor": "y đ ịnh; Trường hợp người yêu cầu đăng ký hộ tịch không lựa chọn nhận kết quả tại Trung tâm Phục vụ hành chính công thì người yêu cầu đăng ký hộ tịch nộp các gi ấy tờ là thành ph ần hồ sơ theo quy đ ịnh trước khi nhận kết quả. - Trường hợp người yêu cầu đăng ký hộ tịch không cung cấp được giấy tờ theo quy định hoặc giấy tờ nộp, xuất trình bị tẩy xóa, sửa chữa, làm giả thì cơ quan đăng ký hộ tịch có thẩm quyền hủy bỏ kết quả đăng ký hộ tịch. - Giấy tờ"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-127-086",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Thời hạn thông thường của thủ tục khai sinh kết hợp nhận cha, mẹ, con là bao lâu?",
+    "claims": [
+      {
+        "text": "03 ngày làm việc.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 127,
+        "locator": "Phụ lục V, 3.5, tr. PDF 127",
+        "anchor": "361 03 ngày làm vi ệc, trường hợp phải xác minh thì th ời hạn giải quyết không quá 08 ngày làm việc 3.6 Kết quả thực hiện thủ tục hành chính: Giấy khai sinh, Trích lục đăng ký nhận cha, mẹ, con (bản chính); bản sao Giấy khai sinh, bản sao Trích lục đă"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-127-087",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Nếu phải xác minh trong thủ tục kết hợp, thời hạn tối đa là bao lâu?",
+    "claims": [
+      {
+        "text": "Không quá 08 ngày làm việc.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 127,
+        "locator": "Phụ lục V, 3.5, tr. PDF 127",
+        "anchor": "361 03 ngày làm vi ệc, trường hợp phải xác minh thì th ời hạn giải quyết không quá 08 ngày làm việc 3.6 Kết quả thực hiện thủ tục hành chính: Giấy khai sinh, Trích lục đăng ký nhận cha, mẹ, con (bản chính); bản sao Giấy khai sinh, bản sao Trích lục đăng ký nhận cha, mẹ, con (trường hợp yêu cầu cấp bản sao Giấy khai sinh, bản sa"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-127-088",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Kết quả bản chính của thủ tục kết hợp gồm những gì?",
+    "claims": [
+      {
+        "text": "Giấy khai sinh và Trích lục đăng ký nhận cha, mẹ, con.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 127,
+        "locator": "Phụ lục V, 3.6, tr. PDF 127",
+        "anchor": "361 03 ngày làm vi ệc, trường hợp phải xác minh thì th ời hạn giải quyết không quá 08 ngày làm việc 3.6 Kết quả thực hiện thủ tục hành chính: Giấy khai sinh, Trích lục đăng ký nhận cha, mẹ, con (bản chính); bản sao Giấy khai sinh, bản sao Trích lục đăng ký nhận cha, mẹ, con (trường hợp yêu cầu cấp bản sao Giấy khai sinh, bản sao Trích lục đăng ký nhận cha, mẹ, con). 3.7 Nơi tiếp nhận và trả kết quả - Cổng Dịch vụ công Quốc gia - Tr"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-128-089",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Nộp trực tuyến thủ tục kết hợp cần xác thực và chọn gì?",
+    "claims": [
+      {
+        "text": "Xác thực người dùng, đăng nhập hệ thống và lựa chọn UBND cấp xã có thẩm quyền.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 128,
+        "locator": "Phụ lục V, 3.8, tr. PDF 128",
+        "anchor": "a chọn hình th ức nộp hồ sơ trực tuyến, người yêu cầu đăng ký khai sinh kết hợp đăng ký nh ận cha, m ẹ, con truy c ập Cổng d ịch v ụ công qu ốc gia , xác th ực người dùng theo hư ớng d ẫn, đăng nh ập vào hệ thống, lựa chọn Ủy ban nhân dân cấp xã có thẩm quyền Người yêu c ầu đăng ký khai sinh k ết hợp nhận cha mẹ con trực tuyến cung cấp thông tin theo mẫu hộ tịch điện tử tương tác đăng ký khai sinh (cung cấp trên Cổng dịch vụ công), đính kèm bản chụp hoặc bản sao điện tử các giấy tờ, t"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-128-090",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Gửi hồ sơ bưu chính trong thủ tục kết hợp phải kèm gì đối với giấy tờ phải xuất trình?",
+    "claims": [
+      {
+        "text": "Phải gửi kèm bản sao có chứng thực các giấy tờ phải xuất trình.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 128,
+        "locator": "Phụ lục V, 3.8, tr. PDF 128",
+        "anchor": "theo quy định; nộp phí, lệ phí thông qua chức năng thanh toán trực tuyến hoặc bằng cách thức khác theo quy định pháp luật, hoàn tất việc nộp hồ sơ. - Trường hợp gửi hồ sơ qua hệ thống bưu chính thì ph ải g ửi kèm theo b ản sao có chứng thực các giấy tờ phải xuất trình nêu tại Thành phần hồ sơ theo Mục 3.2 nhận cha, mẹ, con B2 Công chức Bộ phận Một cửa kiểm tra tính chính xác, đầy đủ, thống nhất, hợp lệ của hồ sơ. (i) Tr"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-129-091",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Hồ sơ kết hợp chưa đầy đủ thì thông báo bổ sung phải nêu rõ gì?",
+    "claims": [
+      {
+        "text": "Nêu rõ loại giấy tờ và nội dung cần bổ sung.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 129,
+        "locator": "Phụ lục V, 3.8, tr. PDF 129",
+        "anchor": "D cấp xã để theo dõi. ii) Trường hợp hồ sơ chưa đầy đủ, hợp lệ, thì công ch ức tiếp nhận hồ sơ thông báo cho người yêu cầu bổ sung, hoàn thiện hồ sơ, nêu rõ lo ại giấy tờ, nội dung c ần bổ sung đ ể người có yêu cầu bổ sung, hoàn thiện. Sau khi hồ sơ được bổ sung, thực hiện lại bước (i); (iii) Trường hợp người có yêu cầu đăng ký khai sinh và nhận cha, mẹ, con không bổ sung, hoàn thiện được hồ sơ thì công chức từ chối tiế"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-129-092",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Không bổ sung được hồ sơ kết hợp thì bị từ chối bằng mẫu gì?",
+    "claims": [
+      {
+        "text": "Mẫu Phiếu từ chối giải quyết hồ sơ thủ tục hành chính.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 129,
+        "locator": "Phụ lục V, 3.8, tr. PDF 129",
+        "anchor": "i) Trường hợp người có yêu cầu đăng ký khai sinh và nhận cha, mẹ, con không bổ sung, hoàn thiện được hồ sơ thì công chức từ chối tiếp nhận hồ sơ theo mẫu Phiếu từ chối giải quyết hồ sơ thủ tục hành chính - Công chức Bộ phận Một cửa chuyển hồ sơ đã tiếp nhận đến công chức làm công tác tư pháp - hộ tịch qua Hệ thống DVCTT. B3 Công chức làm công tác tư pháp - hộ tịch thẩm tra h ồ sơ (thẩm tra tính th ống nhất, hợp lệ của các thông t"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-130-093",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Điều kiện nội dung để công chức ghi nhận thủ tục kết hợp nộp trực tiếp là gì?",
+    "claims": [
+      {
+        "text": "Việc nhận cha, mẹ, con đúng và không tranh chấp; thông tin khai sinh đầy đủ, phù hợp.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 130,
+        "locator": "Phụ lục V, 3.8, tr. PDF 130",
+        "anchor": "364 + Nếu thấy việc nhận cha, mẹ, con là đúng và không có tranh ch ấp, thông tin khai sinh đầy đủ và phù h ợp, trường hợp tiếp nhận hồ sơ đăng ký khai sinh theo hình thức trực tiếp, thì công chức tư pháp - hộ tịch thực hiện việc ghi vào Sổ đăng ký nhận cha, m ẹ, con , Sổ đăng ký khai sinh, c ập nhật thông tin đăng ký khai sinh, đăng ký n"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-130-094",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Khi thủ tục kết hợp đủ điều kiện, công chức ghi vào những sổ nào?",
+    "claims": [
+      {
+        "text": "Ghi vào Sổ đăng ký nhận cha, mẹ, con và Sổ đăng ký khai sinh.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 130,
+        "locator": "Phụ lục V, 3.8, tr. PDF 130",
+        "anchor": "inh đầy đủ và phù h ợp, trường hợp tiếp nhận hồ sơ đăng ký khai sinh theo hình thức trực tiếp, thì công chức tư pháp - hộ tịch thực hiện việc ghi vào Sổ đăng ký nhận cha, m ẹ, con , Sổ đăng ký khai sinh, c ập nhật thông tin đăng ký khai sinh, đăng ký nhận cha, mẹ, con và lưu chính th ức trên Phần mềm đăng ký, quản lý hộ tịch điện tử dùng chung, chuy ển thông tin đ ến CSDLQGVDC để lấy S ố định danh cá nhân. Trường hợp tiếp nhận h"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-130-095",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Trong thủ tục kết hợp, thông tin được chuyển đến đâu để lấy Số định danh cá nhân?",
+    "claims": [
+      {
+        "text": "Chuyển đến CSDL quốc gia về dân cư.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 130,
+        "locator": "Phụ lục V, 3.8, tr. PDF 130",
+        "anchor": "sinh, c ập nhật thông tin đăng ký khai sinh, đăng ký nhận cha, mẹ, con và lưu chính th ức trên Phần mềm đăng ký, quản lý hộ tịch điện tử dùng chung, chuy ển thông tin đ ến CSDLQGVDC để lấy S ố định danh cá nhân. Trường hợp tiếp nhận hồ sơ đăng ký khai sinh kết hợp nhận cha m ẹ con theo hình thức trực tuyến, công chức làm công tác tư pháp - hộ tịch gửi lại biểu mẫu Giấy khai sinh điện tử, Trích lục đăng ký nh ận cha, mẹ, con đi ện tử với"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-131-096",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Bộ phận văn thư phát hành những dạng kết quả nào cho thủ tục kết hợp?",
+    "claims": [
+      {
+        "text": "Phát hành bản điện tử và bản giấy.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 131,
+        "locator": "Phụ lục V, 3.8, tr. PDF 131",
+        "anchor": "365 cấp xã hoặc công chức được uỷ quyền ký, chuyển đến bộ phận văn thư chức được uỷ quyền nhận cha, mẹ, con B6 Bộ phận văn thư: phát hành bản điện tử và bản gi ấy, chuyển đ ến Bộ phận M ột c ửa hoặc bàn giao cho đơn vị cung cấp dịch vụ bưu chính công ích (trường hợp được Trung tâm Phục vụ hành chính công ký hợp đồng hoặc uỷ quyền) để trả kết quả cho người yêu cầu, chuyển đến công chức tham"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-131-097",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Kết quả thủ tục kết hợp có thể được bàn giao cho đơn vị nào để trả cho người yêu cầu?",
+    "claims": [
+      {
+        "text": "Đơn vị cung cấp dịch vụ bưu chính công ích khi có hợp đồng hoặc ủy quyền.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 131,
+        "locator": "Phụ lục V, 3.8, tr. PDF 131",
+        "anchor": "n đến bộ phận văn thư chức được uỷ quyền nhận cha, mẹ, con B6 Bộ phận văn thư: phát hành bản điện tử và bản gi ấy, chuyển đ ến Bộ phận M ột c ửa hoặc bàn giao cho đơn vị cung cấp dịch vụ bưu chính công ích (trường hợp được Trung tâm Phục vụ hành chính công ký hợp đồng hoặc uỷ quyền) để trả kết quả cho người yêu cầu, chuyển đến công chức tham mưu đ ể lưu hồ sơ Công chức làm công tác văn thư Công chức làm công tác tư pháp - hộ tịch C"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-183-098",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Thủ tục khai sinh cho người đã có hồ sơ, giấy tờ cá nhân áp dụng cho ai?",
+    "claims": [
+      {
+        "text": "Áp dụng cho cá nhân đăng ký khai sinh cho người đã có hồ sơ, giấy tờ cá nhân.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 183,
+        "locator": "Phụ lục V, 2, tr. PDF 183",
+        "anchor": "ình tự và cách thức giải quyết hồ sơ đăng ký khai sinh cho người đã có hồ sơ, giấy tờ cá nhân thuộc thẩm quyền giải quyết của UBND cấp xã 2 Phạm vi - Áp dụng đối với cá nhân đăng ký khai sinh cho người đã có hồ sơ, giấy tờ cá nhân. UBND cấp xã, Văn phòng HĐND-UBND cấp xã, Trung tâm Phục vụ hành chính công, Địa điểm tiếp nhận và tr ả kết quả giải quyết TTHC theo thông báo c ủa cấp có th ẩm quyền (sau đây gọi chung là B ộ phận Một cửa) và công chức Bộ phận M"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-185-100",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Ngoài cam đoan, nhóm người đã có giấy tờ cá nhân cần nộp bộ hồ sơ nào?",
+    "claims": [
+      {
+        "text": "Bản sao toàn bộ hồ sơ, giấy tờ của người yêu cầu hoặc tài liệu khác có thông tin liên quan đến nội dung khai sinh.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 185,
+        "locator": "Phụ lục V, 3.2, tr. PDF 185",
+        "anchor": "tải lên (theo hình thức trực tuyến) các giấy tờ sau: * Giấy tờ phải nộp: - Văn bản cam đoan của người yêu cầu về việc chưa được đăng ký khai sinh. - Bản sao toàn bộ hồ sơ, giấy tờ của người yêu cầu hoặc hồ sơ, giấy tờ, tài liệu khác trong đó có thông tin liên quan đến nội dung khai sinh, gồm: Thẻ căn cước công dân/ Thẻ căn cước/Căn cước điện tử/Giấy chứng nhận căn cước/Hộ chiếu; giấy tờ chứng minh về nơi cư trú; Bằng tốt ng"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-186-101",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Dữ liệu tra cứu không đầy đủ hoặc không chính xác trong thủ tục khai sinh cho người đã có giấy tờ thì cơ quan yêu cầu gì?",
+    "claims": [
+      {
+        "text": "Yêu cầu xuất trình bản chính để chứng minh và đề nghị cập nhật, điều chỉnh dữ liệu.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 186,
+        "locator": "Phụ lục V, 3.2, tr. PDF 186",
+        "anchor": "khai thác dữ liệu. Trường hợp không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, không chính xác thì cơ quan đăng ký h ộ tịch yêu cầu người đi đăng ký h ộ tịch xuất trình b ản chính gi ấy tờ để chứng minh, đồng thời đề nghị người đi đăng ký hộ tịch cập nhật, điều chính thông tin trong các cơ sở dữ liệu theo quy định của pháp luật. Trường hợp các thông tin cá nhân trong các giấy tờ này đã có trong CSDLQGVDC, CSDLHTĐT, đư ợc hệ thốn"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-187-103",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Muốn cơ quan khai thác CSDL quốc gia về dân cư, người yêu cầu cần đã cung cấp các thông tin nhận dạng nào?",
+    "claims": [
+      {
+        "text": "Họ tên, ngày tháng năm sinh và số định danh/căn cước theo quy định.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 187,
+        "locator": "Phụ lục V, 3.2, tr. PDF 187",
+        "anchor": "quy định phải nộp. Người ti ếp nh ận h ồ sơ th ực hi ện khai thác thông tin trong CSDLQGVDC theo quy định pháp luật nếu người yêu cầu đăng ký hộ tịch đã cung cấp họ, chữ đệm, tên; ngày, tháng, năm sinh; số định danh cá nhân/thẻ căn cước công dân/thẻ căn cước/căn cước điện tử. Trường hợp các thông tin c ần khai thác không có trong CSDLQGVDC thì đ ề nghị người yêu cầu kê khai đầy đủ. - Trường hợp người yêu cầu đăng ký hộ tịch lựa chọn nhận kết quả tại"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-187-104",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Thông tin cần khai thác không có trong CSDL quốc gia về dân cư thì người tiếp nhận đề nghị gì?",
+    "claims": [
+      {
+        "text": "Đề nghị người yêu cầu kê khai đầy đủ.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 187,
+        "locator": "Phụ lục V, 3.2, tr. PDF 187",
+        "anchor": "sinh; số định danh cá nhân/thẻ căn cước công dân/thẻ căn cước/căn cước điện tử. Trường hợp các thông tin c ần khai thác không có trong CSDLQGVDC thì đ ề nghị người yêu cầu kê khai đầy đủ. - Trường hợp người yêu cầu đăng ký hộ tịch lựa chọn nhận kết quả tại Trung tâm Phục vụ hành chính công thì người yêu cầu đăng ký hộ tịch phải xu ất trình/nộp các gi ấy t ờ là thành ph ần h ồ sơ theo quy đ ịnh; Trường hợp người y"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-188-105",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Kết quả bản chính trong thủ tục khai sinh cho người đã có hồ sơ, giấy tờ cá nhân là gì?",
+    "claims": [
+      {
+        "text": "Giấy khai sinh bản chính.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 188,
+        "locator": "Phụ lục V, 3.6, tr. PDF 188",
+        "anchor": "422 3.6 Kết quả thực hiện thủ tục hành chính: - Giấy khai sinh (bản chính), bản sao Giấy khai sinh (trường hợp yêu c ầu cấp bản sao Giấy khai sinh). - Bản điện tử Giấy khai sinh (Bản điện tử sẽ tự động gửi về Kho quản lý dữ liệu của cá nhân/địa chỉ thư điện tử/thiết bị số/điện thoại của người yêu cầu sa"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-188-106",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Sau khi hoàn tất thủ tục, bản điện tử Giấy khai sinh có thể tự động gửi đến đâu?",
+    "claims": [
+      {
+        "text": "Kho dữ liệu cá nhân, thư điện tử, thiết bị số hoặc điện thoại của người yêu cầu.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 188,
+        "locator": "Phụ lục V, 3.6, tr. PDF 188",
+        "anchor": ": - Giấy khai sinh (bản chính), bản sao Giấy khai sinh (trường hợp yêu c ầu cấp bản sao Giấy khai sinh). - Bản điện tử Giấy khai sinh (Bản điện tử sẽ tự động gửi về Kho quản lý dữ liệu của cá nhân/địa chỉ thư điện tử/thiết bị số/điện thoại của người yêu cầu sau khi đã hoàn tất thủ tục đăng ký khai sinh tại cơ quan đăng ký hộ tịch). 3.7 Nơi tiếp nhận và trả kết quả - Cổng Dịch vụ công Quốc gia - Trung tâm Phục vụ hành chính công, Địa điểm tiếp nhận và trả kết quả gi"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-189-107",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Nộp trực tuyến khai sinh cho người đã có hồ sơ, giấy tờ cá nhân cần xác thực rồi chọn gì?",
+    "claims": [
+      {
+        "text": "Đăng nhập và chọn UBND cấp xã có thẩm quyền.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 189,
+        "locator": "Phụ lục V, 3.8, tr. PDF 189",
+        "anchor": "l ựa chọn hình th ức nộp h ồ sơ tr ực tuyến, người yêu cầu đăng ký khai sinh truy cập Cổng dịch vụ công quốc gia, xác thực người dùng theo hướng dẫn, đăng nhập vào hệ thống, lựa chọn Ủy ban nhân dân cấp xã có thẩm quyền. Người yêu c ầu đăng ký khai sinh tr ực tuyến cung cấp thông tin theo mẫu hộ tịch điện tử tương tác đăng ký khai sinh (cung cấp trên Cổng dịch vụ công), đính kèm bản chụp hoặc bản sao đi ện tử các giấy tờ, tài liệu theo quy đ ịnh"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-189-108",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Người nộp trực tuyến khai sinh cho người đã có giấy tờ hoàn tất hồ sơ bằng những việc gì?",
+    "claims": [
+      {
+        "text": "Cung cấp thông tin theo mẫu, đính kèm bản chụp hoặc bản sao điện tử và thực hiện thanh toán theo quy định.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 189,
+        "locator": "Phụ lục V, 3.8, tr. PDF 189",
+        "anchor": "c thực người dùng theo hướng dẫn, đăng nhập vào hệ thống, lựa chọn Ủy ban nhân dân cấp xã có thẩm quyền. Người yêu c ầu đăng ký khai sinh tr ực tuyến cung cấp thông tin theo mẫu hộ tịch điện tử tương tác đăng ký khai sinh (cung cấp trên Cổng dịch vụ công), đính kèm bản chụp hoặc bản sao đi ện tử các giấy tờ, tài liệu theo quy đ ịnh; n ộp phí, l ệ phí thông qua chức năng thanh toán tr ực tuyến hoặc bằng cách th ức khác theo quy đ ịnh pháp luật, hoà"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-190-109",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Không bổ sung được hồ sơ khai sinh cho người đã có giấy tờ thì bị từ chối bằng mẫu nào?",
+    "claims": [
+      {
+        "text": "Phiếu từ chối giải quyết hồ sơ thủ tục hành chính.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 190,
+        "locator": "Phụ lục V, 3.8, tr. PDF 190",
+        "anchor": "i bước (i); (iii) Trư ờng h ợp ngư ời yêu c ầu đăng ký khai sinh không b ổ sung, hoàn thiện được hồ sơ thì công chức từ chối tiếp nhận hồ sơ theo mẫu Phiếu từ chối giải quyết hồ sơ thủ tục hành chính B3 - Công chức Bộ phận Một cửa chuyển hồ sơ đã tiếp nhận đến công chức làm công tác tư pháp - hộ tịch qua Hệ thống DVCTT. Công chức Bộ phận Một cửa Không quá 02 giờ làm việc Phiếu kiểm soát quá trình giải quyết hồ B4 - Công chức"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-190-110",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Bộ phận Một cửa chuyển hồ sơ thủ tục này đến công chức tư pháp – hộ tịch trong thời gian nào?",
+    "claims": [
+      {
+        "text": "Không quá 02 giờ làm việc.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 190,
+        "locator": "Phụ lục V, 3.8, tr. PDF 190",
+        "anchor": "h B3 - Công chức Bộ phận Một cửa chuyển hồ sơ đã tiếp nhận đến công chức làm công tác tư pháp - hộ tịch qua Hệ thống DVCTT. Công chức Bộ phận Một cửa Không quá 02 giờ làm việc Phiếu kiểm soát quá trình giải quyết hồ B4 - Công chức làm công tác tư pháp - hộ tịch thẩm tra hồ sơ (thẩm tra tính thống nhất, hợp lệ của các thông tin trong hồ sơ, giấy tờ, tài liệu do người yêu cầu nộp, xuất trình hoặc đính kè"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-191-111",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Cơ quan công an trả lời không có thông tin về cha, mẹ thì người yêu cầu cần làm gì?",
+    "claims": [
+      {
+        "text": "Lập văn bản cam đoan về thông tin của cha, mẹ; nội dung khai sinh được xác định theo cam đoan.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 191,
+        "locator": "Phụ lục V, 3.8, tr. PDF 191",
+        "anchor": "425 quan công an trả lời không có thông tin thì cơ quan đăng ký hộ tịch cho người yêu cầu đăng ký khai sinh lập văn bản cam đoan về thông tin của cha, mẹ và xác định nội dung khai sinh theo văn bản cam đoan. + Sau khi nhận được kết quả xác minh hoặc sau thời hạn 20 ngày kể từ ngày gửi văn bản yêu cầu xác minh mà không nhận được văn bản trả lời, nếu thấy hồ sơ đầy đủ, hợp lệ, đúng"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-191-112",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Sau bao lâu từ ngày gửi yêu cầu xác minh mà không nhận trả lời, hồ sơ có thể được xem xét tiếp?",
+    "claims": [
+      {
+        "text": "Sau thời hạn 20 ngày kể từ ngày gửi văn bản yêu cầu xác minh.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 191,
+        "locator": "Phụ lục V, 3.8, tr. PDF 191",
+        "anchor": "ai sinh lập văn bản cam đoan về thông tin của cha, mẹ và xác định nội dung khai sinh theo văn bản cam đoan. + Sau khi nhận được kết quả xác minh hoặc sau thời hạn 20 ngày kể từ ngày gửi văn bản yêu cầu xác minh mà không nhận được văn bản trả lời, nếu thấy hồ sơ đầy đủ, hợp lệ, đúng quy định, trường hợp tiếp nhận hồ sơ đăng ký khai sinh theo hình thức trực tiếp, thì công chức tư pháp - hộ tịch thực hiện việc ghi vào Sổ đăng ký khai sinh,"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-192-113",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Bộ phận văn thư trả kết quả khai sinh cho người đã có giấy tờ bằng cách nào?",
+    "claims": [
+      {
+        "text": "Phát hành bản điện tử và bản giấy, chuyển Bộ phận Một cửa hoặc bàn giao đơn vị bưu chính công ích khi đủ điều kiện.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 192,
+        "locator": "Phụ lục V, 3.8, tr. PDF 192",
+        "anchor": "426 B8 Bộ phận văn thư: phát hành bản điện tử và bản giấy, chuyển đến Bộ phận Một cửa hoặc bàn giao cho đơn vị cung cấp dịch vụ bưu chính công ích (trường hợp được Trung tâm Phục vụ hành chính công ký hợp đồng hoặc uỷ quyền) để trả kết quả cho người yêu cầu, chuyển đến công chức tham mưu để lưu hồ sơ Công chức làm"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-563-114",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Thủ tục khai sinh lưu động áp dụng cho ai?",
+    "claims": [
+      {
+        "text": "Áp dụng cho cá nhân đăng ký khai sinh lưu động.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 563,
+        "locator": "Phụ lục V, 2, tr. PDF 563",
+        "anchor": "ình này quy định trình tự và cách thức giải quyết hồ sơ của công dân đăng ký khai sinh lưu động thuộc thẩm quyền giải quyết của UBND cấp xã 2 Phạm vi Áp dụng đối với cá nhân đăng ký khai sinh lưu động. UBND cấp xã, Văn phòng HĐND -UBND cấp xã, Trung tâm Ph ục vụ hành chính công, Địa điểm tiếp nhận và trả kết quả giải quyết TTHC theo thông báo của cấp có thẩm quyền (sau đây gọi chung là Bộ phận Một cửa) và công chức Bộ phận Một"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-565-115",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Hồ sơ khai sinh lưu động dùng tờ khai nào?",
+    "claims": [
+      {
+        "text": "Tờ khai đăng ký khai sinh theo mẫu.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 565,
+        "locator": "Phụ lục V, 3.2, tr. PDF 565",
+        "anchor": "799 3.2 Thành phần hồ sơ Bản chính Bản sao * Giấy tờ phải nộp: - Tờ khai đăng ký khai sinh theo mẫu. - Bản chính Giấy chứng sinh; trường hợp không có Giấy chứng sinh thì nộp văn bản của người làm chứng xác nhận về việc sinh; nếu không có người làm chứng thì phải có giấy cam đoan về việc sinh. Trường hợp người yêu cầu đã nộp bản"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-565-116",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Giấy chứng sinh điện tử có ký số trong khai sinh lưu động thay bản giấy trong điều kiện nào?",
+    "claims": [
+      {
+        "text": "Khi người yêu cầu đã nộp bản điện tử hoặc cơ quan đã khai thác được dữ liệu điện tử có ký số.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 565,
+        "locator": "Phụ lục V, 3.2, tr. PDF 565",
+        "anchor": "nộp văn bản của người làm chứng xác nhận về việc sinh; nếu không có người làm chứng thì phải có giấy cam đoan về việc sinh. Trường hợp người yêu cầu đã nộp bản điện tử Giấy chứng sinh hoặc cơ quan đăng ký hộ tịch đã khai thác được dữ liệu điện tử có ký số của Giấy chứng sinh thì không phải nộp bản giấy. - Trường hợp khai sinh cho trẻ em sinh ra do mang thai hộ phải có văn bản xác nhận của cơ sở y tế đã thực hiện kỹ thuật hỗ trợ sinh sản cho việc mang thai hộ. X * Giấy tờ phải xuất"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-565-117",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Khai sinh lưu động cho trẻ sinh do mang thai hộ cần văn bản nào?",
+    "claims": [
+      {
+        "text": "Văn bản xác nhận của cơ sở y tế đã thực hiện kỹ thuật hỗ trợ sinh sản cho việc mang thai hộ.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 565,
+        "locator": "Phụ lục V, 3.2, tr. PDF 565",
+        "anchor": "thác được dữ liệu điện tử có ký số của Giấy chứng sinh thì không phải nộp bản giấy. - Trường hợp khai sinh cho trẻ em sinh ra do mang thai hộ phải có văn bản xác nhận của cơ sở y tế đã thực hiện kỹ thuật hỗ trợ sinh sản cho việc mang thai hộ. X * Giấy tờ phải xuất trình: - Hộ chiếu/Thẻ căn cư ớc công dân/Th ẻ căn cư ớc/Căn cư ớc đi ện tử/Giấy chứng nhận căn cư ớc hoặc các gi ấy tờ khác có dán ảnh và thông tin cá nhân do cơ quan có thẩm quyền cấp, còn giá trị sử dụng"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-567-119",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Kết quả khai sinh lưu động có thể được trả tại những địa điểm đặc thù nào?",
+    "claims": [
+      {
+        "text": "Tại nhà riêng của công dân hoặc địa điểm đăng ký khai sinh lưu động.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 567,
+        "locator": "Phụ lục V, 3.7, tr. PDF 567",
+        "anchor": "Dịch vụ công Quốc gia - Trung tâm Phục vụ hành chính công, Địa điểm tiếp nhận và trả kết quả giải quyết TTHC (Theo thông báo của cấp có thẩm quyền) - Tại nhà riêng của công dân hoặc tại địa điểm đăng ký khai sinh lưu động 3.8 Lệ phí - Miễn lệ phí đối với trường hợp khai sinh đúng hạn, người thuộc gia đình có công với cách mạng; người thuộc hộ nghèo; người khuyết tật. - Trường hợp đăng ký khai sinh quá thời hạn 60 ngày kể từ ngày sinh: Nếu công dân"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-568-121",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Công chức tư pháp – hộ tịch hỗ trợ người dân kê khai khai sinh lưu động trên hệ thống nào?",
+    "claims": [
+      {
+        "text": "Hệ thống Dịch vụ công trực tuyến.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 568,
+        "locator": "Phụ lục V, 3.8, tr. PDF 568",
+        "anchor": "tiếp ghi Tờ khai, sau đó đọc cho người yêu cầu nghe lại nội dung và hướng dẫn người đó điểm chỉ vào Tờ khai. Công chức làm công tác Tư pháp - hộ tịch hỗ trợ công dân kê khai trên Hệ thống Dịch vụ công trực tuyến - Trường hợp gửi hồ sơ qua hệ thống bưu chính thì ph ải g ửi kèm theo b ản sao có chứng thực các giấy tờ phải xuất trình nêu tại Thành phần hồ sơ theo Mục 3.2 B2 Công chức Bộ phận Một cửa chuyển hồ sơ đã tiếp nhận đến Công chức l"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-569-122",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Khi trả kết quả lưu động, công chức phải mang theo những gì?",
+    "claims": [
+      {
+        "text": "Giấy khai sinh và Sổ đăng ký khai sinh.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 569,
+        "locator": "Phụ lục V, 3.8, tr. PDF 569",
+        "anchor": "803 Công chức Tư pháp – Hộ tịch; Công chức Bộ phận Một cửa B5 - Công chức làm công tác Tư pháp - hộ tịch đem theo Giấy khai sinh và Sổ đăng ký khai sinh để trả kết quả cho người yêu cầu tại địa điểm đăng ký lưu động; hướng dẫn người yêu cầu kiểm tra nội dung Giấy khai sinh và Sổ đăng ký khai sinh; tại mục “Ghi chú” trong Sổ đăng ký khai sinh ghi rõ “Đăng ký lưu động”. - Trường hợp người yêu cầu"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-569-123",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Khi trả kết quả khai sinh lưu động, người yêu cầu được hướng dẫn kiểm tra những gì?",
+    "claims": [
+      {
+        "text": "Kiểm tra nội dung Giấy khai sinh và Sổ đăng ký khai sinh.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 569,
+        "locator": "Phụ lục V, 3.8, tr. PDF 569",
+        "anchor": "g chức làm công tác Tư pháp - hộ tịch đem theo Giấy khai sinh và Sổ đăng ký khai sinh để trả kết quả cho người yêu cầu tại địa điểm đăng ký lưu động; hướng dẫn người yêu cầu kiểm tra nội dung Giấy khai sinh và Sổ đăng ký khai sinh; tại mục “Ghi chú” trong Sổ đăng ký khai sinh ghi rõ “Đăng ký lưu động”. - Trường hợp người yêu cầu không biết chữ thì Công chức làm công tác Tư pháp - hộ tịch trực tiếp ghi Tờ khai, sau đó đọc cho người yêu cầu nghe lại nội dung"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-569-124",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Sổ đăng ký khai sinh khi giải quyết lưu động phải ghi chú thế nào?",
+    "claims": [
+      {
+        "text": "Tại mục Ghi chú ghi rõ “Đăng ký lưu động”.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 569,
+        "locator": "Phụ lục V, 3.8, tr. PDF 569",
+        "anchor": "inh để trả kết quả cho người yêu cầu tại địa điểm đăng ký lưu động; hướng dẫn người yêu cầu kiểm tra nội dung Giấy khai sinh và Sổ đăng ký khai sinh; tại mục “Ghi chú” trong Sổ đăng ký khai sinh ghi rõ “Đăng ký lưu động”. - Trường hợp người yêu cầu không biết chữ thì Công chức làm công tác Tư pháp - hộ tịch trực tiếp ghi Tờ khai, sau đó đọc cho người yêu cầu nghe lại nội dung và hướng dẫn người đó điểm chỉ vào Tờ khai. Khi trả kết quả đăng ký hộ"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-569-125",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Người không biết chữ khi trả kết quả lưu động thực hiện xác nhận bằng cách nào?",
+    "claims": [
+      {
+        "text": "Được hướng dẫn điểm chỉ vào tờ khai sau khi công chức ghi và đọc lại nội dung.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 569,
+        "locator": "Phụ lục V, 3.8, tr. PDF 569",
+        "anchor": "ợp người yêu cầu không biết chữ thì Công chức làm công tác Tư pháp - hộ tịch trực tiếp ghi Tờ khai, sau đó đọc cho người yêu cầu nghe lại nội dung và hướng dẫn người đó điểm chỉ vào Tờ khai. Khi trả kết quả đăng ký hộ tịch, Công chức làm công tác Tư pháp - hộ tịch phải đọc lại nội dung Giấy khai sinh cho người yêu cầu nghe. Công chức làm công tác Tư pháp - hộ tịch Khôn g quá 01 ngày làm việc Hệ thống Dịch vụ công tr"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-003-126",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Khai sinh cho trẻ bị bỏ rơi cần thêm giấy tờ gì?",
+    "claims": [
+      {
+        "text": "Phải có biên bản về việc trẻ bị bỏ rơi do cơ quan có thẩm quyền lập.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 3,
+        "locator": "Phụ lục V, 3.2, tr. PDF 3",
+        "anchor": "điện tử Giấy chứng sinh ho ặc cơ quan đăng ký h ộ tịch đã khai thác đư ợc dữ liệu điện tử có ký số của Giấy chứng sinh thì không phải nộp bản giấy. - Trường hợp trẻ em bị bỏ rơi thì phải có biên b ản về việc trẻ bị bỏ rơi do cơ quan có thẩm quyền lập. - Trường hợp khai sinh cho trẻ em sinh ra do mang thai hộ phải có văn bản xác nhận của cơ sở y tế đã thực hiện kỹ thuật hỗ trợ sinh sản cho việc mang thai hộ. - Văn bản ủy quyền (được chứng thực) the"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-003-127",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Người được ủy quyền đi đăng ký khai sinh phải nộp văn bản ủy quyền ở dạng nào?",
+    "claims": [
+      {
+        "text": "Văn bản ủy quyền phải được chứng thực, trừ trường hợp người được ủy quyền là ông bà, cha mẹ, vợ chồng, con, anh chị em ruột.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 3,
+        "locator": "Phụ lục V, 3.2, tr. PDF 3",
+        "anchor": "p khai sinh cho trẻ em sinh ra do mang thai hộ phải có văn bản xác nhận của cơ sở y tế đã thực hiện kỹ thuật hỗ trợ sinh sản cho việc mang thai hộ. - Văn bản ủy quyền (được chứng thực) theo quy đ ịnh của pháp luật trong trường hợp ủy quyền thực hiện việc đăng ký khai sinh. X * Giấy tờ phải xuất trình: - Hộ chiếu/Thẻ căn cư ớc công dân/Th ẻ căn cư ớc/Căn cước điện tử/Giấy chứng nhận căn cước hoặc các giấy tờ khá"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-005-128",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Ông bà hoặc người thân đi đăng ký khai sinh phải thống nhất với cha mẹ trẻ về nội dung nào?",
+    "claims": [
+      {
+        "text": "Phải thống nhất với cha mẹ trẻ về các nội dung khai sinh.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 5,
+        "locator": "Phụ lục V, 3.2, tr. PDF 5",
+        "anchor": ". - Trường hợp người đi đăng ký khai sinh cho tr ẻ em là ông, bà, người thân thích khác thì không ph ải có văn bản ủy quyền của cha, mẹ trẻ em, nhưng phải thống nhất với cha, mẹ trẻ em về các nội dung khai sinh. - Đối với việc xác định họ, dân tộc, quê quán, đặt tên cho trẻ: + Việc xác định họ, dân tộc, đặt tên cho trẻ em phải phù hợp với pháp luậtvà yêu cầu giữ gìn bản sắc dân tộc, tập quán, truyền thống văn hóa tốt đẹp của Việt Nam; k"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-005-129",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Tên trẻ khi khai sinh không được có đặc điểm nào?",
+    "claims": [
+      {
+        "text": "Không đặt tên quá dài, khó sử dụng.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 5,
+        "locator": "Phụ lục V, 3.2, tr. PDF 5",
+        "anchor": "nh họ, dân tộc, đặt tên cho trẻ em phải phù hợp với pháp luậtvà yêu cầu giữ gìn bản sắc dân tộc, tập quán, truyền thống văn hóa tốt đẹp của Việt Nam; không đặt tên quá dài, khó sử dụng. + Trường hợp cha, mẹ không thỏa thuận được về họ, dân tộc, quê quán của con khi đăng ký khai sinh thì h ọ, dân tộc, quê quán của con được xác định theo tập quán nhưng phải bảo đảm theo họ, dân tộc, quê quán của cha hoặc mẹ. - Tr"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-046-131",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Mẫu điện tử đăng ký lại khai sinh yêu cầu người nộp cam đoan thêm điều gì về giấy tờ hiện có?",
+    "claims": [
+      {
+        "text": "Cam đoan đã nộp đủ các giấy tờ hiện có.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 46,
+        "locator": "Phụ lục V, 3.2, tr. PDF 46",
+        "anchor": "280 - Tờ khai đăng ký lại khai sinh theo mẫu, trong đó có cam đoan của người yêu cầu về việc đã nộp đủ các giấy tờ hiện có (nếu người yêu cầu lựa chọn nộp hồ sơ theo hình thức trực tiếp hoặc gửi hồ sơ qua hệ thống bưu chính); - Mẫu hộ tịch điện tử tương tác đăng ký lại khai sinh, trong đó có cam đoan các thông tin cung cấp là đúng sự thật, không còn"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-091-132",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Khi nhận cha, mẹ, con, người tiếp nhận khai thác CSDL quốc gia về dân cư sau khi người yêu cầu cung cấp những dữ liệu nhận dạng nào?",
+    "claims": [
+      {
+        "text": "Sau khi người yêu cầu cung cấp họ tên, ngày tháng năm sinh và số định danh hoặc thông tin căn cước theo quy định.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 91,
+        "locator": "Phụ lục V, 3.2, tr. PDF 91",
+        "anchor": "êu cầu người đăng ký hộ tịch nộp thêm giấy tờ mà pháp luật hộ tịch không quy định phải nộp. Người tiếp nhận hồ sơ thực hiện khai thác thông tin trong CSDLQGVDC theo quy định pháp luật nếu người yêu cầu đăng ký hộ tịch đã cung cấp họ, chữ đệm, tên; ngày, tháng, năm sinh; số định danh cá nhân/thẻ căn cước công dân/thẻ căn cước/căn cước điện tử. Trường hợp các thông tin c ần khai thác không có trong CSDLQGVDC thì"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-095-133",
+    "record_version": "1",
+    "procedure_family_id": "nhan-cha-me-con",
+    "question_text": "Công chức gửi biểu mẫu Trích lục điện tử đầy đủ cho người yêu cầu nhận cha, mẹ, con qua những kênh nào?",
+    "claims": [
+      {
+        "text": "Qua thư điện tử hoặc thiết bị số.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 95,
+        "locator": "Phụ lục V, 3.8, tr. PDF 95",
+        "anchor": "uyến, công chức làm công tác tư pháp - hộ tịch gửi lại biểu mẫu Trích lục đăng ký nh ận cha, mẹ, con điện tử với thông tin đ ầy đủ cho người yêu c ầu qua thư điện tử hoặc thiết bị số. Người yêu c ầu có trách nhi ệm kiểm tra tính chính xác, đầy đủ của các thông tin trên biểu mẫu Trích lục đăng ký nhận cha, mẹ, con điện tử và xác nhận (tối đa một ngày). Nếu người có yêu c ầu xác nhận thông tin đã thống nhất, đầ"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-191-134",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Khi đã có kết quả xác minh hoặc hết 20 ngày không có trả lời, điều kiện nào cho phép ghi khai sinh cho người đã có hồ sơ cá nhân?",
+    "claims": [
+      {
+        "text": "Hồ sơ phải đầy đủ, hợp lệ và đúng quy định.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 191,
+        "locator": "Phụ lục V, 3.8, tr. PDF 191",
+        "anchor": "cam đoan. + Sau khi nhận được kết quả xác minh hoặc sau thời hạn 20 ngày kể từ ngày gửi văn bản yêu cầu xác minh mà không nhận được văn bản trả lời, nếu thấy hồ sơ đầy đủ, hợp lệ, đúng quy định, trường hợp tiếp nhận hồ sơ đăng ký khai sinh theo hình thức trực tiếp, thì công chức tư pháp - hộ tịch thực hiện việc ghi vào Sổ đăng ký khai sinh, cập nhật thông tin đăng ký khai sinh và lưu chính thức trên Phần mềm đăng ký, qu"
+      }
+    ]
+  },
+  {
+    "key": "hn387v-568-135",
+    "record_version": "1",
+    "procedure_family_id": "dang-ky-khai-sinh",
+    "question_text": "Trong khai sinh lưu động, sau khi công chức ghi tờ khai cho người không biết chữ, người đó xác nhận bằng cách nào?",
+    "claims": [
+      {
+        "text": "Điểm chỉ vào Tờ khai sau khi được đọc lại nội dung.",
+        "evidence_id": "HN-387-PL-V",
+        "page": 568,
+        "locator": "Phụ lục V, 3.8, tr. PDF 568",
+        "anchor": "ợp người yêu cầu không biết chữ thì Công chức làm công tác Tư pháp - hộ tịch trực tiếp ghi Tờ khai, sau đó đọc cho người yêu cầu nghe lại nội dung và hướng dẫn người đó điểm chỉ vào Tờ khai. Công chức làm công tác Tư pháp - hộ tịch hỗ trợ công dân kê khai trên Hệ thống Dịch vụ công trực tuyến - Trường hợp gửi hồ sơ qua hệ thống bưu chính thì ph ải g ửi kèm theo b ản sao có chứng thực các giấy tờ phải xuất trình nêu"
+      }
+    ]
+  }
+]

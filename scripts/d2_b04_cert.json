@@ -1,0 +1,846 @@
+[
+  {
+    "key": "b04-ct-translator-status",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Tôi dịch giấy tờ giúp một người quen và có bằng ngoại ngữ nhưng chưa làm cộng tác viên. Xã có thể chứng thực chữ ký của tôi theo diện người tự dịch không?",
+    "claims": [
+      {
+        "text": "Không. UBND cấp xã chỉ áp dụng thủ tục dành cho người ngoài danh sách cộng tác viên khi người đó tự dịch giấy tờ, văn bản của chính mình.",
+        "evidence_id": "BTP-PL-858",
+        "locator": "BTP-PL-858, trang PDF 10",
+        "page": 10,
+        "anchor": "* Ủy ban nhân dân cấp xã chỉ chứng thực chữ ký người dịch không phải là cộng tác viên khi người đó tự dịch giấy tờ, văn bản của mình."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-capacity",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Tôi có bằng đại học đúng ngoại ngữ cần dịch. Về năng lực hành vi, tôi còn phải đáp ứng điều kiện gì để làm người dịch?",
+    "claims": [
+      {
+        "text": "Người dịch phải có năng lực hành vi dân sự đầy đủ theo quy định của pháp luật.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 16",
+        "page": 16,
+        "anchor": "Có năng lực hành vi dân sự đầy đủ theo quy định của pháp luật."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-diploma",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Tôi tự dịch giấy tờ của mình. Ngoài bằng cử nhân ngoại ngữ, quy định chấp nhận trình độ nào gắn với thứ tiếng cần dịch?",
+    "claims": [
+      {
+        "text": "Có thể dùng bằng tốt nghiệp đại học trở lên đối với thứ tiếng nước ngoài cần dịch.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 16",
+        "page": 16,
+        "anchor": "Có bằng cử nhân ngoại ngữ trở lên về thứ tiếng nước ngoài cần dịch hoặc có bằng tốt nghiệp đại học trở lên đối với thứ tiếng nước ngoài cần dịch."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-diploma-copy",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Để chứng minh trình độ khi tự dịch giấy tờ cá nhân, tôi có phải giao bản gốc bằng ngoại ngữ hay có thể dùng bản sao?",
+    "claims": [
+      {
+        "text": "Có thể xuất trình bản chính, bản sao từ sổ gốc hoặc bản sao có chứng thực của văn bằng phù hợp.",
+        "evidence_id": "BTP-PL-858",
+        "locator": "BTP-PL-858, trang PDF 9",
+        "page": 9,
+        "anchor": "+ Bản chính hoặc bản sao từ sổ gốc, bản sao có chứng thực bằng cử nhân (đại học) ngoại ngữ trở lên về thứ tiếng nước ngoài cần dịch hoặc có bằng tốt nghiệp đại học trở lên đối với thứ tiếng nước ngoài cần dịch;"
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-rare-definition",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Thế nào là ngôn ngữ không phổ biến khi xét hồ sơ chứng thực chữ ký người tự dịch?",
+    "claims": [
+      {
+        "text": "Đó là ngôn ngữ ít xuất hiện trên giấy tờ dùng tại Việt Nam và ít người có thể dịch giữa ngôn ngữ đó với tiếng Việt.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 18",
+        "page": 18,
+        "anchor": "Ngôn ngữ không phổ biến là ngôn ngữ ít được thể hiện trên giấy tờ, văn bản sử dụng tại Việt Nam và ít người có thể dịch được ngôn ngữ này ra tiếng Việt hoặc ngược lại."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-rare-conditions",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Người thông thạo một ngôn ngữ không phổ biến nhưng không có bằng đại học theo yêu cầu có được xét chứng thực chữ ký trên bản tự dịch không?",
+    "claims": [
+      {
+        "text": "Có ngoại lệ về văn bằng cho người thông thạo ngôn ngữ không phổ biến cần dịch.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 18",
+        "page": 18,
+        "anchor": "b) Bản chính hoặc bản sao từ sổ gốc, bản sao có chứng thực một trong các giấy tờ quy định tại khoản 2 Điều 27 của Nghị định này; trừ trường hợp dịch ngôn ngữ không phổ biến mà người dịch không có bằng cử nhân ngoại ngữ, bằng tốt nghiệp đại học nhưng thông thạo ngôn ngữ cần dịch."
+      },
+      {
+        "text": "Người dịch phải chứng minh mình từng hoặc đang sinh sống, học tập hoặc làm việc trong môi trường dùng tiếng đó, cam kết bằng văn bản về khả năng thông thạo và chịu trách nhiệm về nội dung bản dịch.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 18",
+        "page": 18,
+        "anchor": "Người dịch cần chứng minh bản thân đã hoặc đang sinh sống, học tập, làm việc trong môi trường có sử dụng ngôn ngữ không phổ biến, phải có bản cam kết về việc thông thạo loại ngôn ngữ đó và chịu trách nhiệm về nội dung bản dịch."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-applicant",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Tôi muốn tra cứu xem xã đã có cộng tác viên dịch một thứ tiếng hay chưa. Danh sách đã được duyệt có thể tìm ở đâu?",
+    "claims": [
+      {
+        "text": "Danh sách được niêm yết tại UBND cấp xã, Trung tâm Phục vụ hành chính công cấp xã, tổ chức hành nghề công chứng và được đăng, cập nhật trên cổng hoặc trang thông tin điện tử của Sở Tư pháp.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 17",
+        "page": 17,
+        "anchor": "Ủy ban nhân dân cấp xã, Trung tâm Phục vụ hành chính công cấp xã, tổ chức hành nghề công chứng niêm yết công khai danh sách cộng tác viên dịch thuật đã được Sở Tư pháp phê duyệt tại trụ sở của mình, đồng thời đăng tải, cập nhật thường xuyên trên Cổng thông tin điện tử hoặc Trang thông tin điện tử của Sở Tư pháp."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-approval",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Ai duyệt danh sách cộng tác viên sau khi xã kiểm tra điều kiện và ký hợp đồng dịch thuật?",
+    "claims": [
+      {
+        "text": "UBND cấp xã lập danh sách sau khi kiểm tra điều kiện và ký hợp đồng với người dịch rồi báo cáo Sở Tư pháp phê duyệt.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 17",
+        "page": 17,
+        "anchor": "Ủy ban nhân dân cấp xã, tổ chức hành nghề công chứng có trách nhiệm kiểm tra tiêu chuẩn, điều kiện của cộng tác viên dịch thuật, thực hiện ký hợp đồng cộng tác viên dịch thuật với người dịch, trong đó xác định rõ trách nhiệm của người dịch đối với nội dung, chất lượng của bản dịch, sau đó lập danh sách cộng tác viên dịch thuật, báo cáo Sở Tư pháp phê duyệt."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-contract",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Hợp đồng cộng tác viên dịch thuật với xã cần làm rõ trách nhiệm chuyên môn nào của người dịch?",
+    "claims": [
+      {
+        "text": "Hợp đồng phải nêu rõ trách nhiệm của người dịch đối với nội dung và chất lượng bản dịch.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 17",
+        "page": 17,
+        "anchor": "Ủy ban nhân dân cấp xã, tổ chức hành nghề công chứng có trách nhiệm kiểm tra tiêu chuẩn, điều kiện của cộng tác viên dịch thuật, thực hiện ký hợp đồng cộng tác viên dịch thuật với người dịch, trong đó xác định rõ trách nhiệm của người dịch đối với nội dung, chất lượng của bản dịch, sau đó lập danh sách cộng tác viên dịch thuật, báo cáo Sở Tư pháp phê duyệt."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-country",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Người đủ tiêu chuẩn làm cộng tác viên dịch thuật có bị giới hạn chỉ được làm cộng tác viên cho xã nơi cư trú không?",
+    "claims": [
+      {
+        "text": "Người đủ tiêu chuẩn theo Điều 27 có thể làm cộng tác viên dịch thuật của UBND cấp xã hoặc tổ chức hành nghề công chứng trong phạm vi cả nước.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 17",
+        "page": 17,
+        "anchor": "Người có đủ tiêu chuẩn, điều kiện theo quy định tại Điều 27 của Nghị định này được làm cộng tác viên dịch thuật của Ủy ban nhân dân cấp xã, tổ chức hành nghề công chứng trong phạm vi cả nước."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-signature-location",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Tôi cộng tác dịch thuật với một UBND xã. Tôi đăng ký chữ ký mẫu tại xã đó hay ở bất kỳ văn phòng công chứng nào?",
+    "claims": [
+      {
+        "text": "Cộng tác viên của xã đăng ký tại UBND cấp xã mà mình cộng tác. Cộng tác viên của tổ chức hành nghề công chứng đăng ký tại tổ chức đó.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 17",
+        "page": 17,
+        "anchor": "Đăng ký chữ ký mẫu36 Người dịch là cộng tác viên của Ủy ban nhân dân cấp xã phải đăng ký chữ ký mẫu tại Ủy ban nhân dân cấp xã; người dịch là cộng tác viên của tổ chức hành nghề công chứng phải đăng ký chữ ký mẫu tại tổ chức hành nghề công chứng."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-specimen",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Tôi muốn gửi một ảnh chữ ký cho xã để đăng ký chữ ký mẫu của cộng tác viên dịch thuật. Thủ tục yêu cầu ký thế nào?",
+    "claims": [
+      {
+        "text": "Phải nộp văn bản đề nghị và trực tiếp ký ba chữ ký mẫu giống nhau trong văn bản đó, trước mặt Chủ tịch UBND cấp xã hoặc người được Chủ tịch ủy quyền.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 17",
+        "page": 17,
+        "anchor": "Khi đăng ký chữ ký mẫu, người dịch phải nộp văn bản đề nghị đăng ký chữ ký mẫu và trực tiếp ký 03 chữ ký mẫu giống nhau trong văn bản đề nghị đăng ký chữ ký mẫu trước mặt Chủ tịch Ủy ban nhân dân cấp xã hoặc người được Chủ tịch Ủy ban nhân dân cấp xã ủy quyền, Trưởng Phòng công chứng, Trưởng Văn phòng công chứng."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-wrong-content",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Cơ quan đã chứng thực chữ ký người dịch nhưng tôi thấy bản dịch sai nội dung. Ai chịu trách nhiệm về tính chính xác, ai chịu trách nhiệm về chữ ký?",
+    "claims": [
+      {
+        "text": "Người dịch chịu trách nhiệm trước khách hàng và cơ quan thực hiện chứng thực về tính chính xác của nội dung dịch.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 17",
+        "page": 17,
+        "anchor": "Người dịch phải chịu trách nhiệm trước khách hàng, trước cơ quan thực hiện chứng thực về tính chính xác của nội dung bản dịch;"
+      },
+      {
+        "text": "Người thực hiện chứng thực chịu trách nhiệm về tính xác thực của chữ ký người dịch trên bản dịch.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 17",
+        "page": 17,
+        "anchor": "Người thực hiện chứng thực chịu trách nhiệm về tính xác thực về chữ ký của người dịch trong bản dịch."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-original",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Cộng tác viên dịch thuật đã đăng ký chữ ký mẫu có thể chỉ đưa bản dịch đến xã, không mang giấy tờ cần dịch không?",
+    "claims": [
+      {
+        "text": "Không. Cộng tác viên phải xuất trình cả bản dịch và giấy tờ, văn bản cần dịch.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 18",
+        "page": 18,
+        "anchor": "Người dịch là cộng tác viên của Ủy ban nhân dân cấp xã, tổ chức hành nghề công chứng yêu cầu chứng thực chữ ký phải xuất trình bản dịch và giấy tờ, văn bản cần dịch."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-mismatch",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Tôi đã đăng ký chữ ký mẫu với xã nhưng cán bộ nghi chữ ký trên bản dịch khác mẫu. Tôi cần làm gì?",
+    "claims": [
+      {
+        "text": "Sau khi đối chiếu với mẫu mà vẫn nghi ngờ, người thực hiện chứng thực yêu cầu người dịch ký trước mặt.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 18",
+        "page": 18,
+        "anchor": "Khi thực hiện chứng thực, người thực hiện chứng thực phải đối chiếu chữ ký của người dịch trên bản dịch với chữ ký mẫu trước khi thực hiện chứng thực; trường hợp nghi ngờ chữ ký trên bản dịch so với chữ ký mẫu thì yêu cầu người dịch ký trước mặt."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-signed-before",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Tại sao danh sách hồ sơ của người tự dịch không cho phép tôi dùng chữ ký mẫu của người quen là cộng tác viên?",
+    "claims": [
+      {
+        "text": "Chữ ký mẫu dùng để đối chiếu với chữ ký của chính cộng tác viên trên bản dịch.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 18",
+        "page": 18,
+        "anchor": "Khi thực hiện chứng thực, người thực hiện chứng thực phải đối chiếu chữ ký của người dịch trên bản dịch với chữ ký mẫu trước khi thực hiện chứng thực;"
+      },
+      {
+        "text": "Người ngoài danh sách nộp bản tự dịch kèm văn bản cần dịch và ký trước mặt người thực hiện chứng thực, trừ trường hợp tiếp nhận theo khoản 3 Điều 24.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 18",
+        "page": 18,
+        "anchor": "c) Bản dịch đính kèm giấy tờ, văn bản cần dịch. Người yêu cầu chứng thực phải ký trước mặt người thực hiện chứng thực, trừ trường hợp quy định tại khoản 3 Điều 24 của Nghị định này."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-look-up-ident",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Khi xã đã khai thác được thông tin căn cước của tôi từ Cơ sở dữ liệu quốc gia về dân cư, có phải xuất trình lại thẻ khi chứng thực chữ ký trên bản tự dịch không?",
+    "claims": [
+      {
+        "text": "Không. Khi cơ quan giải quyết khai thác được thông tin thẻ căn cước công dân, thẻ căn cước hoặc giấy chứng nhận căn cước từ cơ sở dữ liệu này thì không yêu cầu xuất trình giấy tờ nhận dạng ấy.",
+        "evidence_id": "BTP-PL-858",
+        "locator": "BTP-PL-858, trang PDF 9",
+        "page": 9,
+        "anchor": "bản chính hoặc bản sao của Thẻ căn cước công dân hoặc Thẻ căn cước hoặc Giấy chứng nhận căn cước hoặc Hộ chiếu hoặc giấy tờ xuất nhập cảnh hoặc giấy tờ có giá trị đi lại quốc tế còn giá trị sử dụng (Không yêu cầu người yêu cầu chứng thực xuất trình giấy tờ này khi cơ quan giải quyết thủ tục hành chính khai thác được thông tin về Thẻ căn cước công dân hoặc Thẻ căn cước hoặc Giấy chứng nhận căn cước trên Cơ sở dữ liệu quốc gia về dân cư);"
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-electronic-id",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Tự dịch tài liệu của mình và đến xã chứng thực chữ ký, tôi có thể dùng căn cước điện tử thay cho thẻ vật lý không?",
+    "claims": [
+      {
+        "text": "Có. Căn cước điện tử là một giấy tờ nhận dạng được chấp nhận khi người dịch ngoài danh sách cộng tác viên làm thủ tục.",
+        "evidence_id": "BTP-PL-858",
+        "locator": "BTP-PL-858, trang PDF 9",
+        "page": 9,
+        "anchor": "- Thành phần hồ sơ: Người yêu cầu chứng thực xuất trình các giấy tờ sau: + Một trong các giấy tờ sau: Căn cước điện tử; bản chính hoặc bản sao của Thẻ căn cước công dân hoặc Thẻ căn cước hoặc Giấy chứng nhận căn cước hoặc Hộ chiếu hoặc giấy tờ xuất nhập cảnh hoặc giấy tờ có giá trị đi lại quốc tế còn giá trị sử dụng (Không yêu cầu người yêu cầu chứng thực xuất trình giấy tờ này khi cơ quan giải quyết thủ tục hành chính khai thác được thông tin về Thẻ căn cước công dân hoặc Thẻ căn cước hoặc Giấy chứng nhận căn cước trên Cơ sở dữ liệu quốc gia về dân cư);"
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-data-missing",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Nếu hồ sơ tự dịch dùng dữ liệu sẵn có nhưng kết quả tra cứu bị thiếu hoặc sai, người nộp có phải làm lại cả bộ hồ sơ không?",
+    "claims": [
+      {
+        "text": "Cơ quan yêu cầu bổ sung thành phần hồ sơ cần thiết và đề nghị người nộp cập nhật, điều chỉnh thông tin trong cơ sở dữ liệu theo quy định.",
+        "evidence_id": "BTP-PL-858",
+        "locator": "BTP-PL-858, trang PDF 9",
+        "page": 9,
+        "anchor": "+ Người thực hiện chứng thực khai thác, sử dụng thông tin đã có trong các cơ sở dữ liệu để thay thế thành phần hồ sơ giải quyết thủ tục hành chính. Trường hợp không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, không chính xác thì cơ quan, người có thẩm quyền tiếp nhận, giải quyết thủ tục hành chính yêu cầu cá nhân, tổ chức bổ sung thành phần hồ sơ để giải quyết thủ tục hành chính; đồng thời đề nghị cá nhân, tổ chức thực hiện cập nhật, điều chỉnh thông tin trong các cơ sở dữ liệu theo quy định của pháp luật."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-attachments",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Tôi không phải cộng tác viên, mang bằng ngoại ngữ đi chứng thực chữ ký người dịch thì còn phải mang tài liệu nào thể hiện nội dung đã dịch?",
+    "claims": [
+      {
+        "text": "Mang bản dịch kèm chính giấy tờ, văn bản cần dịch để cơ quan kiểm tra.",
+        "evidence_id": "BTP-PL-858",
+        "locator": "BTP-PL-858, trang PDF 9",
+        "page": 9,
+        "anchor": "+ Bản dịch đính kèm giấy tờ, văn bản cần dịch."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-id-prohibited",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Hồ sơ tôi dịch từ một tài liệu bị thêm vài dòng không hợp lệ. Chữ ký người dịch có được chứng thực trên bản dịch này không?",
+    "claims": [
+      {
+        "text": "Không. Tài liệu bị tẩy xóa, sửa chữa hoặc thêm, bớt nội dung không hợp lệ thuộc nhóm không được dịch để chứng thực chữ ký người dịch.",
+        "evidence_id": "BTP-PL-858",
+        "locator": "BTP-PL-858, trang PDF 10",
+        "page": 10,
+        "anchor": "* Giấy tờ, văn bản không được dịch để chứng thực chữ ký người dịch: + Giấy tờ, văn bản đã bị tẩy xóa, sửa chữa; thêm, bớt nội dung không hợp lệ."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-damaged",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Giấy cần dịch đã cũ, một số phần hỏng khiến không xác định được nội dung. Tôi nhớ nội dung cũ thì có dùng làm căn cứ để chứng thực chữ ký người dịch không?",
+    "claims": [
+      {
+        "text": "Không. Khi bản giấy hư hỏng, cũ nát đến mức không xác định được nội dung thì không được dịch để chứng thực chữ ký.",
+        "evidence_id": "BTP-PL-858",
+        "locator": "BTP-PL-858, trang PDF 10",
+        "page": 10,
+        "anchor": "+ Giấy tờ, văn bản bị hư hỏng, cũ nát không xác định được nội dung."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-secrecy",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Tài liệu không đóng dấu mật nhưng ghi rõ “không được dịch”. Xã có chứng thực chữ ký trên bản dịch của tôi không?",
+    "claims": [
+      {
+        "text": "Không. Hạn chế áp dụng cho cả văn bản đóng dấu mật của cơ quan có thẩm quyền và văn bản không có dấu mật nhưng ghi rõ không được dịch.",
+        "evidence_id": "BTP-PL-858",
+        "locator": "BTP-PL-858, trang PDF 10",
+        "page": 10,
+        "anchor": "+ Giấy tờ, văn bản đóng dấu mật của cơ quan, tổ chức có thẩm quyền hoặc không đóng dấu mật nhưng ghi rõ không được dịch."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-arrival",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Tôi tự dịch giấy của mình, không phải cộng tác viên, muốn nộp trực tiếp theo Phụ lục 858 thì đến những loại cơ quan nào?",
+    "claims": [
+      {
+        "text": "Phụ lục nêu hai nơi nhận trực tiếp là UBND cấp xã và tổ chức hành nghề công chứng.",
+        "evidence_id": "BTP-PL-858",
+        "locator": "BTP-PL-858, trang PDF 9",
+        "page": 9,
+        "anchor": "- Cách thức thực hiện: Nộp hồ sơ trực tiếp tại Ủy ban nhân dân cấp xã, tổ chức hành nghề công chứng."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-receipt",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Phiếu hẹn trả kết quả chứng thực chữ ký trên bản tự dịch chỉ ghi “ngày mai”, chưa ghi giờ. Phụ lục 858 yêu cầu những thông tin nào?",
+    "claims": [
+      {
+        "text": "Nếu trả vào ngày làm việc tiếp theo hoặc kéo dài theo thỏa thuận thì người tiếp nhận phải lập phiếu hẹn ghi rõ cả giờ và ngày trả.",
+        "evidence_id": "BTP-PL-858",
+        "locator": "BTP-PL-858, trang PDF 10",
+        "page": 10,
+        "anchor": "Trường hợp trả kết quả trong ngày làm việc tiếp theo hoặc phải kéo dài thời gian theo thỏa thuận thì người tiếp nhận hồ sơ phải có phiếu hẹn ghi rõ thời gian (giờ, ngày) trả kết quả cho người yêu cầu chứng thực."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-time",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Nếu chính tôi dịch giấy tờ của mình rồi yêu cầu xã chứng thực chữ ký lúc 16 giờ thì mốc trả thông thường là khi nào? Có thể kéo dài hơn bằng thỏa thuận miệng không?",
+    "claims": [
+      {
+        "text": "Yêu cầu nhận sau 15 giờ được giải quyết trong ngày làm việc tiếp theo. Nếu kéo dài hơn, hai bên phải thỏa thuận bằng văn bản.",
+        "evidence_id": "BTP-PL-858",
+        "locator": "BTP-PL-858, trang PDF 10",
+        "page": 10,
+        "anchor": "- Thời hạn thực hiện: Thời hạn thực hiện yêu cầu chứng thực là ngay trong ngày cơ quan, tổ chức tiếp nhận yêu cầu hoặc trong ngày làm việc tiếp theo nếu tiếp nhận yêu cầu sau 15 giờ hoặc có thể kéo dài hơn theo thỏa thuận bằng văn bản với người yêu cầu chứng thực."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-charge",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Tôi tự dịch và làm thủ tục chứng thực chữ ký trực tiếp. Phụ lục 858 quy định mức phí chứng thực cho từng trường hợp là bao nhiêu?",
+    "claims": [
+      {
+        "text": "Mức phí chứng thực theo thủ tục này là 10.000 đồng một trường hợp.",
+        "evidence_id": "BTP-PL-858",
+        "locator": "BTP-PL-858, trang PDF 10",
+        "page": 10,
+        "anchor": "- Phí: 10.000 đồng/trường hợp."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-form",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Trong danh mục hồ sơ của Phụ lục 858, người không phải cộng tác viên muốn chứng thực chữ ký trên bản dịch có phải điền một mẫu tờ khai chung không?",
+    "claims": [
+      {
+        "text": "Thủ tục không quy định tên mẫu đơn hay mẫu tờ khai.",
+        "evidence_id": "BTP-PL-858",
+        "locator": "BTP-PL-858, trang PDF 10",
+        "page": 10,
+        "anchor": "- Tên mẫu đơn, mẫu tờ khai: Không."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-result",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Kết quả mà người tự dịch nhận sau khi chứng thực chữ ký là giấy công nhận trình độ ngoại ngữ hay tài liệu gì?",
+    "claims": [
+      {
+        "text": "Kết quả là giấy tờ, văn bản có chứng thực chữ ký của người dịch.",
+        "evidence_id": "BTP-PL-858",
+        "locator": "BTP-PL-858, trang PDF 10",
+        "page": 10,
+        "anchor": "- Kết quả thực hiện thủ tục hành chính: Giấy tờ, văn bản được chứng thực chữ ký người dịch."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-page-sign",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Bản dịch dài ba trang. Chỉ người dịch ký trang cuối, cán bộ ký lời chứng thì đủ chưa?",
+    "claims": [
+      {
+        "text": "Chưa đủ. Từ hai trang trở lên, từng trang phải được đánh số và có chữ ký của cả người dịch lẫn người thực hiện chứng thực.",
+        "evidence_id": "BTP-PL-858",
+        "locator": "BTP-PL-858, trang PDF 9",
+        "page": 9,
+        "anchor": "Đối với bản dịch giấy tờ, văn bản có từ 02 trang trở lên thì từng trang phải được đánh số thứ tự, có chữ ký của người dịch và người thực hiện chứng thực;"
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-last-page",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Khi trang cuối bản dịch không còn chỗ, số trang, số tờ và lời chứng có thể ghi ở đâu?",
+    "claims": [
+      {
+        "text": "Có thể ghi ba nội dung này trên trang liền sau trang cuối của bản dịch.",
+        "evidence_id": "BTP-PL-858",
+        "locator": "BTP-PL-858, trang PDF 9",
+        "page": 9,
+        "anchor": "số lượng trang, tờ và lời chứng được ghi tại trang cuối của bản dịch hoặc trang liền sau trang cuối của bản dịch;"
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-seal",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Tôi in bản dịch trên nhiều tờ rời. Các tờ đã đánh số có còn phải đóng dấu giáp lai không?",
+    "claims": [
+      {
+        "text": "Có. Từ hai tờ trở lên phải đóng dấu giáp lai.",
+        "evidence_id": "BTP-PL-858",
+        "locator": "BTP-PL-858, trang PDF 9",
+        "page": 9,
+        "anchor": "nếu giấy tờ, văn bản có từ 02 tờ trở lên thì phải đóng dấu giáp lai."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-certified-signoff",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Người dịch đã ký bản dịch. Cơ quan còn phải làm gì với lời chứng, con dấu và sổ chứng thực?",
+    "claims": [
+      {
+        "text": "Người thực hiện ghi đầy đủ lời chứng theo mẫu, ký và ghi rõ họ tên, đóng dấu cơ quan hoặc tổ chức thực hiện, rồi ghi vào sổ chứng thực.",
+        "evidence_id": "BTP-PL-858",
+        "locator": "BTP-PL-858, trang PDF 9",
+        "page": 9,
+        "anchor": "* Ghi đầy đủ lời chứng chứng thực chữ ký người dịch theo mẫu quy định; * Ký, ghi rõ họ tên, đóng dấu của cơ quan, tổ chức thực hiện chứng thực và ghi vào sổ chứng thực."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-source-target",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Trong lời cam đoan của Mẫu số 8, người dịch chỉ ghi tên tiếng nước ngoài là đủ để xác định chiều dịch chưa?",
+    "claims": [
+      {
+        "text": "Phải nêu rõ dịch từ tiếng nào sang tiếng nào và cam đoan đã dịch chính xác nội dung của giấy tờ, văn bản.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 40",
+        "page": 40,
+        "anchor": "10 Mẫu số 8 Lời chứng chứng thực chữ ký người dịch Tôi……………………… Giấy tờ tùy thân (1) số………………….,cam đoan đã dịch chính xác nội dung của giấy tờ/văn bản này từ tiếng…………… sang tiếng……………………………………………………………… Ngày ………… tháng ………."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-print-name",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Trên Mẫu số 8, dưới phần cam đoan đã dịch chính xác có cần ghi họ tên của chính người dịch không?",
+    "claims": [
+      {
+        "text": "Có. Người dịch ký và ghi rõ họ tên ở phần cam đoan của mình.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 40",
+        "page": 40,
+        "anchor": "10 Mẫu số 8 Lời chứng chứng thực chữ ký người dịch Tôi……………………… Giấy tờ tùy thân (1) số………………….,cam đoan đã dịch chính xác nội dung của giấy tờ/văn bản này từ tiếng…………… sang tiếng……………………………………………………………… Ngày ………… tháng ………. năm ………………… Người dịch ký và ghi rõ họ tên Ngày ………… tháng ………."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-delete-witnessing",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Tôi là cộng tác viên đã đăng ký chữ ký mẫu. Lời chứng trên bản dịch vẫn ghi tôi ký “trước mặt” dù cơ quan chỉ đối chiếu mẫu thì cần điều chỉnh phần nào?",
+    "claims": [
+      {
+        "text": "Bỏ cụm “trước mặt tôi”. Ghi việc đã đối chiếu và thấy phù hợp với mẫu đã đăng ký, nêu đầy đủ tên UBND cấp xã hoặc tổ chức hành nghề công chứng nơi đăng ký mẫu.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 40",
+        "page": 40,
+        "anchor": "(7)Trường hợp đã đăng ký chữ ký mẫu, thì bỏ cụm từ “trước mặt tôi”. Nếu người dịch là cộng tác viên dịch thuật đã đăng ký chữ ký mẫu thì bổ sung nội dung: “Người thực hiện chứng thực đã đối chiếu chữ ký của người dịch trên bản dịch và nhận thấy phù hợp với chữ ký mẫu của cộng tác viên dịch thuật đã đăng ký tại UBND cấp xã (ghi đầy đủ tên của UBND cấp xã) hoặc tổ chức hành nghề công chứng (ghi đầy đủ tên của tổ chức hành nghề công chứng)”."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-original-custody",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Theo mẫu lời chứng của người dịch, cơ quan giữ bản gốc hay bản chụp và ghi số bản thế nào?",
+    "claims": [
+      {
+        "text": "Lời chứng ghi tổng số bản gốc, số tờ và số trang của mỗi bản, đồng thời ghi nơi lưu một bản gốc.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 40",
+        "page": 40,
+        "anchor": "(7) Văn bản chứng thực này được lập thành ……… bản gốc (mỗi bản gốc gồm ……. tờ, ....trang), lưu 01 (một) bản gốc tại……………….."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-book-number",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Khi tra quyển sổ từ lời chứng trên bản dịch, số quyển tại Mẫu 8 lấy theo thông tin ở đâu?",
+    "claims": [
+      {
+        "text": "Số quyển gắn với ký hiệu SCT/CKND.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 40",
+        "page": 40,
+        "anchor": "Số chứng thực …………. quyển số ………….(8) -SCT/CKND Người thực hiện chứng thực ký, ghi rõ họ, tên và đóng dấu Ghi chú: (1) Ghi rõ loại giấy tờ tùy thân là Căn cước điện tử hoặc Thẻ căn cước công dân hoặc Thẻ căn cước hoặc Giấy chứng nhận căn cước hoặc Hộ chiếu hoặc giấy tờ xuất nhập cảnh hoặc giấy tờ có giá trị đi lại quốc tế còn giá trị sử dụng."
+      },
+      {
+        "text": "Điền theo thông tin ghi tại bìa sổ chứng thực.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 40",
+        "page": 40,
+        "anchor": "(8) Ghi theo thông tin đã ghi tại bìa sổ chứng thực."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-register-direction",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Các bản dịch cùng tên tài liệu nhưng có chiều dịch khác nhau. Sổ chứng thực chữ ký người dịch có chỗ ghi sự khác biệt đó không?",
+    "claims": [
+      {
+        "text": "Có. Mẫu sổ có cột tên giấy tờ đã dịch và cột riêng ghi dịch từ tiếng nào sang tiếng nào.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 64",
+        "page": 64,
+        "anchor": "Nội dung sổ Số thứ tự/số chứng thực Ngày, tháng, năm chứng thực Họ tên, số Căn cước điện tử hoặc Thẻ căn cước công dân hoặc Thẻ căn cước hoặc Giấy chứng nhận căn cước hoặc Hộ chiếu hoặc giấy tờ xuất nhập cảnh hoặc giấy tờ có giá trị đi lại quốc tế còn giá trị sử dụng của người yêu cầu chứng thực Tên của giấy tờ, văn bản đã được dịch Dịch từ tiếng sang tiếng Họ tên, chức danh người ký chứng thực Số lượng bản dịch đã được chứng thực chữ ký Phí chứng thực Ghi chú (1) (2) (3) (4) (5) (6) (7) (8) (9)"
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-register-quantity",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Sổ chữ ký người dịch ghi số trang bản dịch hay số lượng bản dịch đã chứng thực chữ ký ở cột số lượng?",
+    "claims": [
+      {
+        "text": "Cột này ghi số lượng bản dịch đã được chứng thực chữ ký. Phí chứng thực được ghi ở một cột riêng.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 64",
+        "page": 64,
+        "anchor": "Nội dung sổ Số thứ tự/số chứng thực Ngày, tháng, năm chứng thực Họ tên, số Căn cước điện tử hoặc Thẻ căn cước công dân hoặc Thẻ căn cước hoặc Giấy chứng nhận căn cước hoặc Hộ chiếu hoặc giấy tờ xuất nhập cảnh hoặc giấy tờ có giá trị đi lại quốc tế còn giá trị sử dụng của người yêu cầu chứng thực Tên của giấy tờ, văn bản đã được dịch Dịch từ tiếng sang tiếng Họ tên, chức danh người ký chứng thực Số lượng bản dịch đã được chứng thực chữ ký Phí chứng thực Ghi chú (1) (2) (3) (4) (5) (6) (7) (8) (9)"
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-file-time",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Tôi cần tra một bản dịch đã chứng thực chữ ký từ ba năm trước. Thời hạn lưu bản dịch và thời hạn lưu sổ có giống nhau không?",
+    "claims": [
+      {
+        "text": "Cơ quan lưu một bản giấy tờ đã chứng thực chữ ký người dịch trong hai năm.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 10",
+        "page": 10,
+        "anchor": "Đối với việc chứng thực chữ ký và chứng thực chữ ký người dịch, cơ quan, tổ chức thực hiện chứng thực phải lưu một bản giấy tờ, văn bản đã chứng thực; thời hạn lưu trữ là 02 (hai) năm."
+      },
+      {
+        "text": "Sổ chứng thực được lưu vĩnh viễn tại trụ sở cơ quan, tổ chức thực hiện.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 10",
+        "page": 10,
+        "anchor": "Sổ chứng thực là tài liệu lưu trữ của Nhà nước, được bảo quản, lưu trữ vĩnh viễn tại trụ sở cơ quan, tổ chức thực hiện chứng thực."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-record-custody",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Cơ quan giữ lại một bản dịch để lưu có được thu thêm phí đối với riêng bản lưu không?",
+    "claims": [
+      {
+        "text": "Không. Đối với bản chứng thực phải lưu theo quy định, cơ quan không được thu phí hoặc chi phí khác và có trách nhiệm bảo quản bản lưu.",
+        "evidence_id": "BTP-VBHN-753",
+        "locator": "BTP-VBHN-753, trang PDF 10",
+        "page": 10,
+        "anchor": "Cơ quan, tổ chức thực hiện chứng thực không được thu phí 25, chi phí khác đối với văn bản chứng thực lưu trữ quy định tại khoản 2 và khoản 3 Điều này; có trách nhiệm bảo quản, lưu trữ sổ chứng thực và văn bản chứng thực."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-collaborator-reception",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Cộng tác viên của xã tại Hà Nội muốn mang bản dịch đến chứng thực thì tìm điểm nhận theo nguồn nào, vào thời gian nào trong ngày?",
+    "claims": [
+      {
+        "text": "Theo quy trình 387, nơi tiếp nhận là Trung tâm Phục vụ hành chính công hoặc địa điểm tiếp nhận và trả kết quả do cấp có thẩm quyền thông báo.",
+        "evidence_id": "HN-387-PL-VII",
+        "locator": "HN-387-PL-VII, trang PDF 17",
+        "page": 17,
+        "anchor": "3.6 Nơi tiếp nhận và trả kết quả Trung tâm Phục vụ hành chính công, Địa điểm tiếp nhận và trả kết quả giải quyết TTHC (Theo thông báo của cấp có thẩm quyền)."
+      },
+      {
+        "text": "Bước nộp trực tiếp diễn ra trong giờ hành chính.",
+        "evidence_id": "HN-387-PL-VII",
+        "locator": "HN-387-PL-VII, trang PDF 18",
+        "page": 18,
+        "anchor": "B1 Trung tâm Phục vụ hành chính công, Địa điểm tiếp nhận và trả kết quả giải quyết TTHC (Theo thông báo của cấp có thẩm quyền) Cá nhân Trong giờ hành chính Theo Mục"
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-collaborator-sets",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Quy trình 387 của Hà Nội có ấn định số bộ hồ sơ riêng cho việc chứng thực chữ ký của cộng tác viên dịch thuật không?",
+    "claims": [
+      {
+        "text": "Mục 3.4 của quy trình này ghi không quy định số lượng hồ sơ.",
+        "evidence_id": "HN-387-PL-VII",
+        "locator": "HN-387-PL-VII, trang PDF 17",
+        "page": 17,
+        "anchor": "3.4 Số lượng hồ sơ: Không quy định"
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-collaborator-counter",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Khi cộng tác viên đưa bản dịch đến Một cửa, công chức có thể nhận ngay vào hệ thống chỉ dựa vào việc người dịch có tên trong danh sách không?",
+    "claims": [
+      {
+        "text": "Công chức còn kiểm tra giấy tờ xuất trình và xem tài liệu có thuộc trường hợp không được dịch để chứng thực chữ ký hay không. Khi đủ điều kiện mới tiếp nhận và nhập hệ thống.",
+        "evidence_id": "HN-387-PL-VII",
+        "locator": "HN-387-PL-VII, trang PDF 18",
+        "page": 18,
+        "anchor": "- Công ch ức B ộ phận M ột c ửa th ực hiện kiểm tra giấy tờ do người yêu cầu chứng th ực xu ất trình, n ếu th ấy đ ủ giấy tờ theo quy đ ịnh và gi ấy tờ, văn bản được dịch không thuộc các trường hợp giấy tờ, văn bản không được dịch để chứng th ực ch ữ ký ngư ời d ịch thì thực hiện tiếp nhận hồ sơ; nhập vào hệ thống thông tin giải quyết TTHC."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-collaborator-digital",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Ai chuyển hồ sơ giấy của cộng tác viên thành tài liệu điện tử và ký số trên hồ sơ đó tại bước tiếp nhận?",
+    "claims": [
+      {
+        "text": "Công chức Bộ phận Một cửa số hóa và ký số trên tài liệu, hồ sơ thủ tục hành chính đã số hóa.",
+        "evidence_id": "HN-387-PL-VII",
+        "locator": "HN-387-PL-VII, trang PDF 18",
+        "page": 18,
+        "anchor": "- Công ch ức B ộ phận M ột c ửa th ực hiện s ố hóa (sao ch ụp, chuy ển thành tài liệu điện tử trên hệ thống thông tin, cơ sở dữ liệu) và ký số vào tài liệu, hồ sơ gi ải quy ết th ủ tục hành chính đã được số hóa theo quy định."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-collaborator-continuation",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Sau khi Một cửa nhận hồ sơ chứng thực chữ ký cộng tác viên, ai xử lý phần chuyên môn và ai theo dõi theo quy trình 387?",
+    "claims": [
+      {
+        "text": "Hồ sơ được chuyển cho công chức tư pháp – hộ tịch xử lý, đồng thời chuyển cho lãnh đạo UBND cấp xã và Chánh Văn phòng HĐND – UBND cấp xã theo dõi.",
+        "evidence_id": "HN-387-PL-VII",
+        "locator": "HN-387-PL-VII, trang PDF 18",
+        "page": 18,
+        "anchor": "- Chuyển h ồ sơ đ ến công ch ức làm công tác tư pháp - hộ tịch đ ể xử lý, đồng thời chuyến đến lãnh đạo UBND cấp xã, Chánh Văn phòng HĐND – UBND cấp xã để theo dõi."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-collaborator-issuance",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Trong quy trình 387 của Hà Nội, văn thư chuyển bản dịch đã chứng thực về đâu để trả người dân và ghi sổ?",
+    "claims": [
+      {
+        "text": "Văn thư phát hành bản giấy và bản điện tử, chuyển Bộ phận Một cửa để trả và chuyển công chức tham mưu để ghi sổ, lưu hồ sơ.",
+        "evidence_id": "HN-387-PL-VII",
+        "locator": "HN-387-PL-VII, trang PDF 19",
+        "page": 19,
+        "anchor": "B5 Bộ phận văn thư: phát hành bản giấy và bản điện tử, chuyển đến Bộ phận Một cửa để trả kết quả cho người yêu c ầu, chuyển đến công chức tham mưu để ghi vào sổ chứng thực và lưu hồ sơ."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-collaborator-who-signs",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Khi chuyên viên đã đối chiếu xong chữ ký cộng tác viên dịch thuật, người nào ký kết quả trước khi chuyển văn thư?",
+    "claims": [
+      {
+        "text": "Theo bước B4, lãnh đạo UBND cấp xã hoặc công chức được ủy quyền ký hoặc ký số, ghi rõ họ tên, rồi chuyển văn thư.",
+        "evidence_id": "HN-387-PL-VII",
+        "locator": "HN-387-PL-VII, trang PDF 19",
+        "page": 19,
+        "anchor": "B4 Trình Lãnh đạo Ủy ban nhân dân c ấp xã ho ặc công ch ức đư ợc u ỷ quyền chứng th ực ký/ký s ố ghi rõ h ọ tên chuyển đến bộ phận văn thư Lãnh đạo UBND cấp xã hoặc công chức được uỷ quyền 01 giờ Hồ sơ"
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-collaborator-fee-desk",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Tôi làm cộng tác viên dịch thuật, đã hoàn tất việc chứng thực chữ ký ở xã Hà Nội. Khâu thu phí và trả kết quả thuộc bộ phận nào?",
+    "claims": [
+      {
+        "text": "Công chức Bộ phận Một cửa thu phí và trả giấy tờ đã được chứng thực chữ ký người dịch trong giờ hành chính.",
+        "evidence_id": "HN-387-PL-VII",
+        "locator": "HN-387-PL-VII, trang PDF 19",
+        "page": 19,
+        "anchor": "B6 Thu phí, trả kết quả cho công dân Công chức Bộ phận Một cửa Trong giờ hành chính Giấy t ờ, văn bản đư ợc chứng th ực chữ ký ngư ời dịch. 4 Biểu mẫu Biểu mẫu theo Thông tư số 03/2025/TT-VPCP của Văn phòng Chính phủ."
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-hanoi-counter",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Tôi tự dịch giấy tờ của mình tại Hà Nội. Nếu đến nộp trực tiếp theo 663 thì tìm địa điểm tiếp nhận tại đâu?",
+    "claims": [
+      {
+        "text": "Quy trình chỉ đến các chi nhánh Trung tâm Phục vụ hành chính công Thành phố hoặc điểm tiếp nhận và trả kết quả theo thông báo của cấp có thẩm quyền.",
+        "evidence_id": "HN-PL-663",
+        "locator": "HN-PL-663, trang PDF 80",
+        "page": 80,
+        "anchor": "3.5 Nơi tiếp nhận và trả kết quả - Trực tiếp: Các Chi nhánh Trung tâm phục vụ hành chính công Thành phố, Địa điểm tiếp nhận và trả kết quả giải quyết TTHC (Theo thông báo của cấp có thẩm quyền)"
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-hanoi-education-data",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Bằng đại học đúng thứ tiếng của người tự dịch tra được từ Cơ sở dữ liệu ngành Giáo dục. Quy trình 663 tại Hà Nội xử lý phần xuất trình văn bằng thế nào?",
+    "claims": [
+      {
+        "text": "Quy trình cho phép không yêu cầu xuất trình lại văn bằng nếu cơ quan giải quyết khai thác được thông tin.",
+        "evidence_id": "HN-PL-663",
+        "locator": "HN-PL-663, trang PDF 78",
+        "page": 78,
+        "anchor": "+ Bản chính hoặc bản sao từ sổ gốc, bản sao có chứng thực bằng cử nhân (đại học) ngoại ngữ trở lên về thứ tiếng nước ngoài cần dịch hoặc có bằng tốt nghiệp đại học tr ở lên đ ối v ới th ứ tiếng nước ngoài cần dịch; trừ trường hợp dịch những ngôn ngữ không phổ biến mà ngư ời dịch không có bằng c ử nhân ngo ại ng ữ, bằng tốt nghi ệp đ ại h ọc nhưng thông th ạo ngôn ng ữ cần d ịch. (Không yêu c ầu người yêu c ầu chứng th ực xu ất trình gi ấy t ờ này khi cơ quan gi ải quyết thủ tục hành chính khai thác đư ợc x x"
+      },
+      {
+        "text": "Nguồn dữ liệu được nêu cho trường hợp văn bằng là Cơ sở dữ liệu ngành Giáo dục.",
+        "evidence_id": "HN-PL-663",
+        "locator": "HN-PL-663, trang PDF 79",
+        "page": 79,
+        "anchor": "79 thông tin từ Cơ sở dữ liệu ngành Giáo dục) 3 Bản dịch đính kèm gi ấy tờ, văn bản cần dịch x"
+      }
+    ]
+  },
+  {
+    "key": "b04-ct-translator-hanoi-online",
+    "record_version": "1",
+    "procedure_family_id": "chung-thuc-chu-ky-nguoi-dich",
+    "question_text": "Quy trình 663 ghi những cổng nào ở mục nộp trực tuyến cho chữ ký người dịch ngoài danh sách cộng tác viên?",
+    "claims": [
+      {
+        "text": "Ba địa chỉ được liệt kê là dichvucong.hanoi.gov.vn, dichvucong.gov.vn và motcua.gov.moj.vn. Đây là các địa chỉ ghi trong quy trình.",
+        "evidence_id": "HN-PL-663",
+        "locator": "HN-PL-663, trang PDF 80",
+        "page": 80,
+        "anchor": "- Trực tuyến: + dichvucong.hanoi.gov.vn + dichvucong.gov.vn + motcua.gov.moj.vn"
+      }
+    ]
+  }
+]

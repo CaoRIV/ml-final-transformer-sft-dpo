@@ -291,6 +291,86 @@ def sample_rows(rows: list[dict], stage: str, seed: int, sampled_at: str) -> lis
     return result
 
 
+def compose(args: argparse.Namespace) -> dict:
+    """Compose a new recipe without changing the split of any existing family."""
+    spec = json.loads(args.spec.read_bytes())
+    directory = args.spec.parent
+    base = json.loads((directory / spec["base_recipes"]).read_bytes())
+    require(spec["dataset_version"] != base["dataset_version"], "Cần dataset_version mới")
+    split = dict(base["family_splits"])
+    for family in spec["new_train_families"]:
+        require(family not in split, f"Không đổi split của họ đã có: {family}")
+        split[family] = "train"
+
+    items = {row["key"]: row for row in base["items"]}
+    require(len(items) == len(base["items"]), "Recipe gốc có key trùng")
+    revised = set()
+    revision_file = spec.get("revisions")
+    revisions = json.loads((directory / revision_file).read_bytes())["items"] if revision_file else ()
+    for row in revisions:
+        key = row["key"]
+        prior = items.get(key)
+        require(prior is not None and key not in revised
+                and prior["procedure_family_id"] == row["procedure_family_id"]
+                and prior["record_version"] != row["record_version"],
+                f"{key}: sửa câu phải giữ họ, có key gốc và dùng record_version mới")
+        items[key] = row
+        revised.add(key)
+
+    excluded = spec["exclude_as_redundant"]
+    deferred = {key for group in spec.get("deferred", {}).values() for key in group}
+    require(not deferred & excluded.keys(), "Câu chờ xử lý không đồng thời thuộc danh sách loại trùng")
+    seen = set(items)
+    for file in spec["additions"]:
+        for row in json.loads((directory / file).read_bytes()):
+            key = row["key"]
+            require(key not in seen and split.get(row["procedure_family_id"]) == "train",
+                    f"{key}: câu bổ sung bị trùng key hoặc không thuộc train")
+            seen.add(key)
+            if key not in excluded and key not in deferred:
+                items[key] = row
+    require((excluded.keys() | deferred) <= seen - items.keys(), "Danh sách bỏ qua có key không tồn tại")
+    require(set(excluded.values()) <= items.keys(), "Câu tương đương phải trỏ về recipe được giữ")
+
+    result = {**base, "dataset_version": spec["dataset_version"], "family_splits": split, "items": list(items.values())}
+    output = private_path(args.output)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with output.open("xb") as stream:
+        stream.write(json_bytes(result))
+    return {"dataset_version": spec["dataset_version"], "recipe_rows": len(items),
+            "revised": len(revised), "excluded_as_redundant": len(excluded), "recipes": str(output)}
+
+
+def compose_ledger(args: argparse.Namespace) -> dict:
+    """Add cited provisions without rewriting or changing the D.1 parent ledger."""
+    supplement = json.loads(args.supplement.read_bytes())
+    base = (args.supplement.parent / supplement["base_ledger"]).read_bytes()
+    parent_hash = sha(base)
+    require(parent_hash == supplement["base_sha256"], "Hash sổ D.1 gốc không khớp")
+    ledger = json.loads(base)
+    review = ledger["d1_review"]
+    families = {family["id"]: family for family in ledger["procedure_families"]}
+    evidence = supplement["evidence"]
+    ids = {entry["evidence_id"] for entry in evidence}
+    existing = {entry["evidence_id"] for entry in review["evidence"]}
+    require(len(ids) == len(evidence) and not ids & existing, "Bằng chứng bổ sung bị trùng ID")
+    linked = set()
+    for family, additions in supplement["family_evidence"].items():
+        require(family in families and set(additions) <= ids and len(set(additions)) == len(additions),
+                f"{family}: liên kết bằng chứng bổ sung không hợp lệ")
+        families[family]["d1_evidence_ids"].extend(additions)
+        linked.update(additions)
+    require(linked == ids, "Có bằng chứng bổ sung chưa gắn họ thủ tục")
+    review["evidence"].extend(evidence)
+    review["supplement_note"] = supplement["scope_note"]
+    ledger.update(audit_version=supplement["audit_version"], parent_ledger_sha256=parent_hash)
+    output = private_path(args.output)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with output.open("xb") as stream:
+        stream.write(json_bytes(ledger))
+    return {"audit_version": ledger["audit_version"], "added_evidence": len(ids), "ledger": str(output)}
+
+
 def prepare(args: argparse.Namespace) -> dict:
     output = private_path(args.output)
     ledger_bytes = args.ledger.read_bytes()
@@ -507,6 +587,12 @@ def review_gate(args: argparse.Namespace) -> tuple[dict, int]:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
+    merge = commands.add_parser("compose", help="Hợp nhất recipe gốc, bản sửa và câu train mới")
+    merge.add_argument("--spec", type=Path, required=True)
+    merge.add_argument("--output", type=Path, required=True, help="Tệp recipe mới, không ghi đè")
+    ledger_merge = commands.add_parser("compose-ledger", help="Ghép bằng chứng bổ sung vào bản sao sổ D.1")
+    ledger_merge.add_argument("--supplement", type=Path, required=True)
+    ledger_merge.add_argument("--output", type=Path, required=True, help="Tệp sổ nguồn mới, không ghi đè")
     build = commands.add_parser("prepare", help="Tạo gói candidate, không phát hành train")
     build.add_argument("--recipes", type=Path, default=SEED)
     build.add_argument("--ledger", type=Path, default=LEDGER)
@@ -523,7 +609,11 @@ def main() -> int:
     check.add_argument("--output", type=Path, help="Thư mục thuần SFT mới, không chứa USER_TEST")
     args = parser.parse_args()
     try:
-        if args.command == "prepare":
+        if args.command == "compose":
+            result, code = compose(args), 0
+        elif args.command == "compose-ledger":
+            result, code = compose_ledger(args), 0
+        elif args.command == "prepare":
             result, code = prepare(args), 0
         elif args.command == "review-sheet":
             result, code = review_sheet(args), 0

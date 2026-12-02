@@ -1,19 +1,18 @@
-\section{Phần C --- Bài tập tính toán và phân tích}
+\chapter{Phần C --- Bài tập tính toán và phân tích}
 \label{sec:phan-c}
 
 Phần~C nối lý thuyết ở Phần~B với mã ở Phần~A: mỗi bài được giải bằng tay hoặc
 bằng công thức tường minh, rồi đối chiếu số với cài đặt của nhóm trên CPU
 \cite[tr.~19]{de}.
 
-\textbf{Về đầu vào chính thức.} Đề ghi C.1 dùng ``ma trận Q/K/V do giảng viên cung
-cấp''. Theo thông tin nhóm nhận được, giảng viên không phát bộ ma trận riêng; C.4
-nêu ``cho log-xác suất'' nhưng không kèm số. Nhóm vì vậy dùng \emph{bộ minh họa có
-ghi nguồn và tái lập được}, và ghi rõ đây không phải số liệu chính thức. Nếu nhận
-được đầu vào riêng, chỉ cần thay số ở ô đầu vào của notebook; toàn bộ phép tính và
-phần đối chiếu giữ nguyên.
+\textbf{Nguồn đầu vào.} Đề ghi C.1 dùng ``ma trận Q/K/V do giảng viên cung cấp''.
+Theo thông tin nhóm nhận được, giảng viên không phát bộ ma trận riêng; nhóm chọn
+và chốt lời giải C.1 với bộ minh họa tái lập được dưới đây. C.4 không kèm bộ số
+trong đề, nên dùng một ví dụ minh họa. Hai bộ số không phải đầu vào chính thức;
+nếu giảng viên chỉ định bộ khác, chỉ cần thay số và tính lại theo cùng quy trình.
 
 %--------------------------------------------------------------------
-\subsection{C.1 --- Tính tay một đầu attention có mặt nạ nhân quả}
+\section{C.1 --- Tính tay một đầu attention có mặt nạ nhân quả}
 \label{sec:c1}
 
 \textbf{Đề bài.} Ba token, một đầu chú ý, $d_k=2$, có mặt nạ nhân quả.
@@ -27,7 +26,7 @@ hàng là một token; chọn $d_v=2$.
   V=\begin{bmatrix}-1&0\\-1&1\\0&-1\end{bmatrix}.
 \]
 
-\subsubsection{Bước 1: điểm số, chia tỷ lệ, che tương lai}
+\subsection{Bước 1: điểm số, chia tỷ lệ, che tương lai}
 
 Phần tử $(i,j)$ của $QK^\top$ là tích vô hướng của query token $i$ với key token
 $j$. Ví dụ hàng 2: $(-1)(-1)+(-2)(-1)=3$; $(-1)2+(-2)1=-4$; $(-1)0+(-2)2=-4$.
@@ -45,7 +44,7 @@ Mặt nạ cộng $M_{ij}=0$ nếu $j\le i$ và $-\infty$ nếu $j>i$. Việc ch
 vào cả tử \emph{và} mẫu. Đường chéo được giữ, nên mỗi hàng luôn còn ít nhất một
 khóa hợp lệ.
 
-\subsubsection{Bước 2: softmax từng hàng và tổng có trọng số}
+\subsection{Bước 2: softmax từng hàng và tổng có trọng số}
 
 Gọi $A=\softmax_{\mathrm{hàng}}(S)$ và $o_i=\sum_{j\le i}A_{ij}v_j$. Trừ điểm lớn
 nhất của hàng trước khi lấy mũ không làm đổi softmax (tính bất biến dịch), và
@@ -77,21 +76,20 @@ $o_3=\bigl[(-1,0)+u(-1,1)+v(0,-1)\bigr]/D=\bigl(-(1+u)/D,\ (u-v)/D\bigr)$.
 Bảng được làm tròn \emph{sau} khi tính $O=AV$; không dùng trọng số đã làm tròn để
 tính tiếp.
 
-\subsubsection{Đối chiếu \dalam}
+\subsection{Đối chiếu \dalam}
 
-Notebook C.1 chạy \texttt{scaled\_dot\_product\_attention} và \texttt{causal\_mask}
-của A.1 ở \texttt{float64} trên CPU, so với biểu thức đóng ở trên bằng
-\texttt{torch.testing.assert\_close} với \texttt{atol=1e-12}, và kiểm thêm
-\texttt{weights.triu(1).count\_nonzero() == 0} --- tức không có trọng số dương nào
-ở phần tam giác trên, xác nhận không rò rỉ tương lai.
+Notebook C.1 chạy \nolinkurl{scaled_dot_product_attention} và
+\nolinkurl{causal_mask} của A.1 ở \texttt{float64} trên CPU. Đầu ra khớp biểu thức
+trên theo \nolinkurl{torch.testing.assert_close} với \texttt{atol=1e-12}. Phép kiểm
+\nolinkurl{weights.triu(1).count_nonzero()} cũng xác nhận tất cả trọng số phía
+trên đường chéo đều bằng 0: không vị trí nào nhìn được token tương lai.
 
-\textbf{Nhận xét đáng nêu ở vấn đáp.} Trọng số của token 2 đặt $99{,}3\%$ khối
-lượng vào key 1 vì chênh lệch điểm là $7c\approx4{,}95$ --- đúng hiện tượng bão hòa
-mô tả ở \eqref{eq:b1-sat} với $m=2$, $g=7c$. Đây là ví dụ cụ thể cho thấy vì sao
-hệ số $1/\sqrt{d_k}$ có ý nghĩa.
+\textbf{Phân tích.} Token 2 phân bổ $99{,}3\%$ trọng số chú ý cho key 1 do
+chênh lệch điểm $7c\approx4{,}95$. Ví dụ này minh họa xu hướng bão hòa của
+softmax trong \eqref{eq:b1-sat}, với $m=2$ và $g=7c$.
 
 %--------------------------------------------------------------------
-\subsection{C.2 --- Đếm tham số và phép tính của một khối Transformer}
+\section{C.2 --- Đếm tham số và phép tính của một khối Transformer}
 \label{sec:c2}
 
 \textbf{Phạm vi.} Một lần forward của \emph{một khối} trên một chuỗi
@@ -99,7 +97,7 @@ $X\in\R^{n\times d}$, với $d=\dmodel$, $f=d_{ff}$, $h$ đầu, $h\mid d$,
 $d_h=d/h$. Không tính embedding, PE, LayerNorm cuối mô hình, đầu đọc từ vựng,
 backward hay optimizer. Mặt nạ nhân quả là buffer cố định, không phải tham số.
 
-\subsubsection{Số tham số}
+\subsection{Số tham số}
 
 \texttt{Linear(a,b)} học $ab$ trọng số và $b$ bias. LayerNorm trên $d$ chiều học cả
 $\gamma$ và $\beta$, mỗi vector dài $d$. Phép reshape chia đầu chỉ tổ chức lại cùng
@@ -129,7 +127,7 @@ Hai LayerNorm & $2d$ & $2d$ & $4d$\\
 Với $d,f$ cố định, số tham số \emph{không} phụ thuộc $n$ hay $h$. ReLU, softmax,
 phép cộng residual và mặt nạ không có tham số học.
 
-\subsubsection{Số phép tính forward}
+\subsection{Số phép tính forward}
 
 Quy ước MAC: tích $(a\times b)(b\times c)$ dùng $abc$ lượt nhân--tích lũy; khi đối
 chiếu profiler dùng 1 MAC $=$ 2 FLOP theo quy ước GEMM.
@@ -155,14 +153,14 @@ FFN hai lớp & $(n\times d)(d\times f)$, $(n\times f)(f\times d)$ & $2ndf$\\
   \label{eq:c2-mac}
 \end{equation}
 
-Lưu ý phép triệt tiêu $h\,d_h=d$: chi phí attention \emph{không} phụ thuộc số đầu
-khi $d$ giữ nguyên. Đây là điểm bị hỏi thường xuyên.
+Vì $h\,d_h=d$, số MAC của hai tích ma trận attention không đổi theo số đầu khi
+giữ cố định $d$. Chi phí softmax vẫn phụ thuộc $h$.
 
 \textbf{Ngoài các tích ma trận:} cộng bias $n(5d+f)$; hai residual $2nd$; ReLU
 $\Theta(nf)$; hai LayerNorm $\Theta(nd)$; chia tỷ lệ điểm $hn^2$ phép nhân và
 softmax xử lý $hn^2$ phần tử, chi phí $\Theta(hn^2)$.
 
-\subsubsection{Hạng tử bậc hai theo $n$}
+\subsection{Hạng tử bậc hai theo $n$}
 
 Trong \eqref{eq:c2-mac}, hai hạng $n^2d$ đến từ $QK^\top$ và $PV$; phần chiếu và
 FFN tăng \emph{tuyến tính} theo $n$. Vì $h\le d$, độ phức tạp toàn khối là
@@ -176,7 +174,7 @@ dense đủ kích thước dù các trọng số bị che bằng $0$. Chỉ thu�
 bỏ qua} ô bị che mới khai thác được $n(n+1)/2$ cặp hợp lệ; mặt nạ trong A.1 không
 làm việc đó. Đây là khác biệt giữa đúng về ngữ nghĩa và tối ưu về chi phí.
 
-\subsubsection{Thay số theo cấu hình A.2 \dalam}
+\subsection{Thay số theo cấu hình A.2 \dalam}
 
 Với $d=64$, $f=128$, $h=4$, $n=128$:
 \begin{align*}
@@ -198,11 +196,11 @@ gấp bốn --- xác nhận hạng tử $O(n^2)$ bằng số.
 Không dùng số FLOP của một khối forward làm FLOP huấn luyện toàn mô hình.
 
 %--------------------------------------------------------------------
-\subsection{C.3 --- Tham số LoRA ở Q/V và bộ nhớ QLoRA 4 bit}
+\section{C.3 --- Tham số LoRA ở Q/V và bộ nhớ QLoRA 4 bit}
 \label{sec:c3}
 
 \textbf{Mô hình nền dùng để tính.} Qwen2.5-1.5B-Instruct, khóa theo revision
-\texttt{989aa7980e4cf806f80c7fef2b1adb7bc71aa306} \cite{qwen}. Đây là mô hình dùng
+\nolinkurl{989aa7980e4cf806f80c7fef2b1adb7bc71aa306} \cite{qwen}. Đây là mô hình dùng
 cho \emph{phép tính} C.3; nó không đồng nghĩa với quyết định mô hình của D.3.
 
 Kiến trúc: $L=28$ khối, chiều ẩn $d=1536$, 12 đầu Q nhưng chỉ 2 đầu K/V
@@ -210,7 +208,7 @@ Kiến trúc: $L=28$ khối, chiều ẩn $d=1536$, 12 đầu Q nhưng chỉ 2 �
 $1536\times1536$ còn V là $256\times1536$ (đầu ra $\times$ đầu vào). Việc lặp K/V
 khi tính attention \emph{không} tạo thêm trọng số.
 
-\subsubsection{Đếm tham số học}
+\subsection{Đếm tham số học}
 
 Theo \cite[§4.1]{lora}, với $W$ kích thước $o\times i$, hai ma trận học có kích
 thước $r\times i$ và $o\times r$, tức $r(i+o)$ tham số --- đúng
@@ -242,7 +240,7 @@ Notebook C.3 kiểm số này bằng chính lớp \texttt{LoRALinear} của A.3 
 \emph{meta tensor} --- tức kiểm kích thước mà không cấp vùng nhớ, không lượng tử
 hóa và không tải Qwen.
 
-\subsubsection{Ước lượng bộ nhớ khi kết hợp QLoRA 4 bit}
+\subsection{Ước lượng bộ nhớ khi kết hợp QLoRA 4 bit}
 
 \textbf{Kịch bản:} SFT, không offload, không có reference policy của DPO. Phân biệt
 rõ \emph{trọng số lưu} NF4 với \emph{kiểu tính toán} 16 bit.
@@ -274,11 +272,11 @@ backbone đóng băng. Sau khi trạng thái optimizer đã cấp phát và grad
   \label{eq:c3-static}
 \end{equation}
 
-Notebook C.3 có một đối chứng độc lập đáng chú ý: $N_4+N_{16}=1{.}543{.}714{.}304$,
-khớp đúng tổng số phần tử BF16 của checkpoint trên Hub trước khi lượng tử hóa. Đây
-là phép kiểm bắt được lỗi đếm thiếu hoặc đếm trùng một họ ma trận.
+Tổng $N_4+N_{16}=1{.}543{.}714{.}304$ khớp với số phần tử BF16 của checkpoint
+trên Hugging Face trước khi lượng tử hóa. Đối chiếu này kiểm tra việc phân nhóm
+trọng số để tránh bỏ sót hoặc đếm trùng.
 
-\subsubsection{Từ bộ nhớ tĩnh tới kịch bản có activation}
+\subsection{Từ bộ nhớ tĩnh tới kịch bản có activation}
 
 Chọn microbatch $B=1$, chiều dài $T=512$, checkpoint từng khối, không KV cache.
 Ước lượng các tensor chính ở pha tính loss: một đầu vào FP16 cho mỗi khối
@@ -301,10 +299,10 @@ forward, backward và optimizer sau khi cấp phát trạng thái, ghi cả peak
 và peak reserved.
 
 %--------------------------------------------------------------------
-\subsection{C.4 --- Mất mát DPO, gradient và ảnh hưởng của $\beta$}
+\section{C.4 --- Mất mát DPO, gradient và ảnh hưởng của $\beta$}
 \label{sec:c4}
 
-\subsubsection{Lời giải cho một cặp bất kỳ}
+\subsection{Lời giải cho một cặp bất kỳ}
 
 Cùng một prompt $x$, gọi $w$ là đáp án được ưa thích, $l$ là đáp án bị từ chối.
 Đặt $p_i=\log\pi_\theta(y_i\mid x)$ và $r_i=\log\pref(y_i\mid x)$ với
@@ -335,7 +333,7 @@ cùng độ lớn. Gradient theo reference bằng $0$ vì reference bị
 \texttt{detach} --- phép kiểm trong notebook xác nhận điều này bằng
 \texttt{assert grw is None and grl is None}.
 
-\subsubsection{Thế số --- ví dụ minh họa}
+\subsection{Thế số --- ví dụ minh họa}
 
 Chọn $(p_w,p_l,r_w,r_l)=(\log 0{,}2,\ \log 0{,}1,\ \log 0{,}4,\ \log 0{,}1)$ và
 $\beta=1$. Hai đáp án không phải toàn bộ không gian đầu ra, nên hai xác suất của
@@ -358,7 +356,7 @@ $p_w>p_l$. Lý do: policy đã ưu tiên $w$, nhưng chưa ưu tiên mạnh \emp
 reference, nên $m<0$. Đây là điểm dễ bị hỏi vặn nhất ở C.4, và nó chính là hệ quả
 của việc \eqref{eq:b5-logit} so hai log-tỷ số chứ không so hai log-xác suất.
 
-\subsubsection{Ảnh hưởng của $\beta$ tại một cặp cố định}
+\subsection{Ảnh hưởng của $\beta$ tại một cặp cố định}
 
 Ở một cặp cố định, $\partial L/\partial\beta=-m\,\sigma(-\beta m)$. Khi
 $\beta\to0^+$, mất mát tiến tới $\log 2$ và $g\sim\beta/2$: tín hiệu gradient yếu
@@ -376,9 +374,9 @@ $m>0$: đã vượt reference & Mất mát giảm; $g$ không tăng đơn điệ
 \end{tabular}
 \end{center}
 
-Hàng giữa đáng chú ý: khi hai tỷ số bằng nhau, mất mát bằng $\log 2$ \emph{bất kể}
-$\beta$, nhưng gradient bằng $\beta/2\ne0$ --- mô hình vẫn bị đẩy đi. Đây là khác
-biệt giữa ``mất mát không đổi'' và ``không học gì''.
+Khi hiệu hai log-tỷ số bằng $0$, mất mát bằng $\log 2$ với mọi $\beta$.
+Tuy nhiên, độ lớn gradient theo mỗi log-xác suất policy là $\beta/2>0$.
+Vì vậy mất mát tại điểm này không đổi theo $\beta$ nhưng gradient theo policy vẫn khác $0$.
 
 \textbf{Phân biệt hai cách đọc $\beta$.} Bảng trên chỉ đổi $\beta$ tại policy cố
 định. Trong mục tiêu gốc $\E[R]-\beta\KL(\pi\|\pref)$ ở \eqref{eq:b5-obj}, giữ cố
@@ -395,13 +393,13 @@ Nếu $R(x,y)=c(x)$ trên hỗ trợ đó thì hệ số $e^{c(x)/\beta}$ là ch
 bị triệt tiêu khi chuẩn hóa, và $\pi^*=\pref$ với mọi $\beta>0$. Hai cách đọc này
 không được lẫn.
 
-\subsubsection{Đối chiếu \dalam}
+\subsection{Đối chiếu \dalam}
 
-Notebook C.4 kiểm trên CPU ở \texttt{float64}, dùng hai dạng ổn định số cho
-$\mathrm{softplus}(-z)$ và $\sigma(-z)$, so với \texttt{src/dpo.py} và với
-\texttt{torch.autograd.grad}: mất mát và cả hai gradient policy khớp ở
-\texttt{rel\_tol=1e-12}; gradient theo reference xác nhận là \texttt{None}. Phép
-kiểm chạy qua \textbf{ba dấu của margin} ($m=-\log2,\ 0,\ +\log2$, bằng cách đổi
+Phép đối chiếu trên CPU ở \texttt{float64} so công thức vô hướng
+$\mathrm{softplus}(-z)$ và $\sigma(-z)$ với hàm DPO ở A.4 và gradient do
+PyTorch tính. Mất mát và cả hai gradient của chính sách khớp trong ngưỡng
+sai số tương đối $10^{-12}$; mô hình tham chiếu không nhận gradient.
+Phép kiểm chạy qua \textbf{ba dấu của margin} ($m=-\log2,\ 0,\ +\log2$, bằng cách đổi
 xác suất policy cho $w$ thành $0{,}2$, $0{,}4$, $0{,}8$) và \textbf{bốn giá trị}
 $\beta\in\{0{,}1;\ 1;\ 2;\ 8\}$. Mỗi hàng là một cặp riêng; không lấy trung bình
 giữa các ví dụ.
@@ -410,18 +408,3 @@ giữa các ví dụ.
 ra của một checkpoint, và không phải nhãn người chấm ở D.4. Không dùng bảng này để
 chọn $\beta$ cho D.4 hay kết luận DPO cải thiện chất lượng.
 
-%--------------------------------------------------------------------
-\subsection{Tổng hợp trạng thái Phần C}
-
-\begin{center}
-\begin{tabular}{llp{0.42\textwidth}}
-\toprule
-\textbf{Mã} & \textbf{Trạng thái} & \textbf{Kết quả chính}\\
-\midrule
-C.1 & \dalam & Ba token giải từng hàng, khớp A.1 ở \texttt{atol=1e-12}; đầu vào minh họa seed \texttt{577893521}\\
-C.2 & \dalam & 33.472 tham số, 6.291.456 MAC tại $n=128$; hạng tử $O(n^2)$ xác nhận bằng profiler\\
-C.3 & \dalam & 544.768 / 1.089.536 / 2.179.072 tham số học; ước lượng QLoRA, chưa đo VRAM\\
-C.4 & \dalam & $L=\log3$, gradient $(-2/3,+2/3)$; khớp A.4 và autograd trên 3 dấu margin $\times$ 4 giá trị $\beta$\\
-\bottomrule
-\end{tabular}
-\end{center}

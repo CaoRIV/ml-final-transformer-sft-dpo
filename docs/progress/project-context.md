@@ -1,5 +1,7 @@
 # Bối cảnh, quyết định và tiến độ
 
+**Bàn giao D.1 ngày 02/12/2026.** Đã chốt nguồn soạn D.2 cho thủ tục trong nước ở cấp xã tại Hà Nội. [Sổ nguồn theo mã và trang](../data/source-ledger-d1-20261202.json) bao phủ 25 mã thuộc các họ train b03 và 3 mã mở rộng. Khi lập lô mới, dùng [phân bổ theo tám nhóm và quy tắc tách ý ở mục 6.3](../data/source-audit.md#63-bàn-giao-cho-mục-tiêu-2000-qa). Nếu giữ được cả 394 ứng viên train b03, D.2 còn cần 1.606 câu train khác nghĩa. Số câu được duyệt phụ thuộc kết quả kiểm nội dung.
+
 ## Phạm vi phiên làm việc
 
 Hồ sơ tuần 1 của Đề tài 9 — Kiến trúc Transformer và tinh chỉnh mô hình ngôn ngữ; trợ lý hỏi đáp thủ tục hành chính công. Không khởi động lại chọn đề tài. Mục tiêu 85–90/100 là định hướng, không bảo đảm. Nhóm gồm ba sinh viên tại một trường đại học ở Hà Nội: Cao Văn Hà, Hà Mạnh Thế, Trần Duy Hưng. Cao Văn Hà là trưởng nhóm, thực hiện chính, tổng hợp và nộp bài; tên trường/lớp chưa chốt.
@@ -20,6 +22,7 @@ Git ban đầu sạch trên nhánh `main`, có upstream `origin/main`; remote c�
 - Trong mọi phase, đối chiếu từng đầu việc và tiêu chí hoàn thành với PDF đề gốc (mục I–II, Đề tài 9 tr. 18–19). Kế hoạch, tài liệu tham khảo và ví dụ minh họa không thay yêu cầu hoặc đầu vào chính thức; ghi riêng giả định và các yêu cầu chưa có bằng chứng.
 - Người dùng đã đồng ý phương án dữ liệu: Hà Nội, hộ tịch–chứng thực; Truyện Kiều cho mô hình ký tự; khảo sát sinh viên/người thân và hai người chấm độc lập là Hà Mạnh Thế, Trần Duy Hưng, với Cao Văn Hà phân xử sau khi khóa nhãn. Chấp thuận phương án không xác nhận đã có dữ liệu, sự đồng ý của người khảo sát hoặc quyền dùng nguồn; các số lượng khảo sát/sinh cặp là mục tiêu vận hành, chưa đo.
 - Cả nhóm cùng tham gia A–D, không giao cố định theo phần. Thế và Hưng luân phiên rà soát các đầu việc do Hà thực hiện chính. Việc luân phiên không áp dụng cho hai nhãn DPO độc lập.
+- Nhóm xác nhận đã duyệt Phần A, B và C của báo cáo. Xác nhận không thay bằng chứng tái lập A.2 hoặc kết quả còn thiếu ở Phần D.
 
 ## Đề xuất kỹ thuật, chưa phải phê duyệt của người dùng
 
@@ -37,7 +40,7 @@ Git ban đầu sạch trên nhánh `main`, có upstream `origin/main`; remote c�
 | Mô hình và GPU phần D | Đã đối chiếu model card (1,54B, có tiếng Việt) và Apache-2.0 của revision pilot; còn chạy QLoRA trên release D.2, đo bộ nhớ, lưu bền vững và kiểm resume phiên mới | Chưa chốt cấu hình cuối hoặc kiểm chất lượng tiếng Việt trên tác vụ. PPL A.2 không thay phép đo D.3/D.4 |
 | Lưu trữ A.2 | Giữ Version #1 riêng tư; lưu log môi trường và đối chiếu checkpoint với cấu hình và metadata của lần chạy | Có PPL validation từ `summary.json`; chưa đối chiếu độc lập các checkpoint và log Kaggle |
 | Lịch rà và chấm | Chốt thời gian rà luân phiên theo đầu việc và thời gian chấm DPO độc lập của cả hai người | Tiến độ trước hạn hoàn thành |
-| Q/K/V bài C.1 | Theo Hà, giảng viên không cung cấp ma trận. Đã chọn [bộ số minh họa](#c1--bộ-ma-trận-minh-họa) theo yêu cầu của Hà. | Ghi rõ nguồn tự sinh trong bài làm; không coi đây là bộ số chính thức. |
+| Q/K/V bài C.1 | Theo Hà, giảng viên không cung cấp ma trận; nhóm chốt lời giải với [bộ số minh họa](#c1--bộ-ma-trận-minh-họa). | Đây là đầu vào do nhóm chọn, không phải bộ số chính thức. |
 | Logprob C.4 | Đã có lời giải tổng quát và ví dụ minh họa; thay đầu vào nếu giảng viên yêu cầu bộ số riêng | Không gắn số minh họa thành số đề gốc hoặc số đo trên checkpoint |
 | Quyền PDF và remote | Kiểm tra quyền chia sẻ, xác nhận remote trước push | Không công khai ngoài ý muốn |
 | Quy định AI | Giữ nguyên “Không dùng bản AI miễn phí”; nhóm xác nhận loại công cụ đang dùng | Liêm chính; không suy ra cấm Colab miễn phí |
@@ -80,11 +83,10 @@ Git ban đầu sạch trên nhánh `main`, có upstream `origin/main`; remote c�
 - Các phần cần con người còn nguyên: xác nhận vận hành/consent theo quy định áp dụng, review nguồn/quyền/QA, tổ chức khảo sát/chấm, thông tin trường/lớp, lịch, ngân sách và Colab. Không commit/push trong gói này.
 - Đã biên dịch lại hai PDF sau cập nhật audit bằng công cụ portable hiện có; kiểm hash Markdown–LaTeX, tên tiếng Việt, nội dung audit/mục cuối, font nhúng và hình học đạt; không có overfull/thiếu glyph/thay font trong log. Đã xem tổng quan mọi trang và mục bằng chứng mới ở trang cuối data-plan. Chưa kiểm trên Overleaf/máy khác; chẩn đoán Fontconfig thiếu cấu hình mặc định của Tectonic vẫn còn như lần trước.
 
-## Bản nháp Phần B — Chứng minh lý thuyết
+## Phần B — Chứng minh lý thuyết
 
-- [Nguồn LaTeX độc lập](../theory/part-b.tex) và [PDF 7 trang](../theory/part-b.pdf) trình bày đủ B.1–B.6 theo đề gốc tr. 18. Có phản ví dụ cho causal mask cố định, điều kiện hỗ trợ/chuẩn hóa của DPO và phân biệt trung bình theo token của PPL với tổng log-xác suất chuỗi trong DPO.
-- Đã biên dịch bằng Tectonic portable 0.17.0, xem dàn trang toàn bộ 7 trang, kiểm mục lục, phông nhúng, liên kết nguồn và biên trang. Log LaTeX không có overfull, thiếu ký tự, thay phông hay tham chiếu chưa phân giải. Tectonic có chẩn đoán cấu hình Fontconfig như lần biên dịch tuần 1, nhưng đã tạo PDF thành công. Chưa kiểm Overleaf.
-- Bản nháp có hỗ trợ AI, chưa được nhóm rà soát hoặc nộp. Không phải báo cáo cuối kỳ hay bằng chứng hoàn thành các phần A, C, D.
+- [Nguồn LaTeX độc lập](../theory/part-b.tex) và [PDF](../theory/part-b.pdf) trình bày đủ B.1–B.6 theo đề gốc tr. 18. Có phản ví dụ cho causal mask cố định, phân tích số chiều lẻ ở B.3, điều kiện hỗ trợ/chuẩn hóa của DPO và phân biệt PPL trung bình theo token với tổng log-xác suất chuỗi trong DPO.
+- Nhóm xác nhận đã chốt nội dung Phần B. Bản độc lập bỏ nhãn bản nháp; phạm vi hỗ trợ AI vẫn được ghi trong [nhật ký](ai-use.md). Xác nhận này không đồng nghĩa báo cáo cuối kỳ đã được duyệt hoặc nộp.
 
 ## Kế hoạch phối hợp ba thành viên
 
@@ -121,7 +123,7 @@ Git ban đầu sạch trên nhánh `main`, có upstream `origin/main`; remote c�
 
 - [Hàm loss](../../src/dpo.py), [dẫn xuất và ví dụ](../../notebooks/02_dpo_loss.ipynb), [bộ kiểm](../../tests/test_dpo.py). Đã thực thi tuần tự các ô code trong tiến trình sạch của môi trường A.1 (Python 3.12.0, PyTorch 2.15.0+cpu); không cài thêm gói, không dùng số ngẫu nhiên. Cảnh báo thiếu NumPy không ảnh hưởng các phép kiểm tensor.
 - Với một cặp minh họa, beta 0,5 và độ chênh policy bằng reference: loss 0,69314718, gradient theo hai log-xác suất policy là −0,25 và +0,25. Tăng log-xác suất chosen thêm 1 thì loss còn 0,47407698. Cả 4 kiểm thử CPU đạt, gồm so loss/gradient với cross-entropy hai lớp trên minibatch và kiểm biên ±1000.
-- Không dùng dữ liệu người, không huấn luyện. Cầu nối A–D trên minibatch SFT/DPO thật và bài C.4 chính thức chưa được xác nhận bởi các kiểm tra này.
+- A.4 đã chốt theo yêu cầu cài đặt và đối chiếu trên CPU. Mã D.4 gọi trực tiếp loss A.4, nhưng chưa có kết quả đối chiếu trên minibatch ưu tiên thật để chốt G5.
 
 ## A.3 — bằng chứng kiểm LoRA trên CPU
 
@@ -147,7 +149,7 @@ Git ban đầu sạch trên nhánh `main`, có upstream `origin/main`; remote c�
 
 ## C.1 — Bộ ma trận minh họa
 
-Theo Hà, giảng viên không cung cấp Q/K/V. Bộ sau được sinh ngẫu nhiên để nhóm tính tay, **không phải dữ liệu giảng viên cấp** (đề gốc tr. 19). Dùng 3 token, một head, $d_k=d_v=2$. Khởi tạo `rng = random.Random(577893521)` một lần trong Python; lấy `rng.randint(-2, 2)` theo hàng, lần lượt cho Q, K, V:
+Theo Hà, giảng viên không cung cấp Q/K/V; nhóm chốt C.1 với bộ tự sinh dưới đây, **không phải dữ liệu giảng viên cấp** (đề gốc tr. 19). Dùng 3 token, một head, $d_k=d_v=2$. Khởi tạo `rng = random.Random(577893521)` một lần trong Python; lấy `rng.randint(-2, 2)` theo hàng, lần lượt cho Q, K, V:
 
 | Token | Q | K | V |
 |---|---|---|---|
@@ -191,6 +193,8 @@ Mốc đối chiếu: $QK^\top$ có ba hàng `(2, −4, 0)`, `(3, −4, −4)`, 
 - Theo nội dung `run_manifest.json` nhóm gửi: Qwen/Qwen2.5-1.5B-Instruct revision `989aa7980e4cf806f80c7fef2b1adb7bc71aa306`, QLoRA NF4 double quantization, FP16, Q/V, rank 8, alpha 16, dropout 0, LR `1e-4`, batch 1, độ dài tối đa 512. Môi trường ghi nhận: Tesla T4, Python 3.13.16, torch 2.11.0+cu130, CUDA 13.0. Đã tính lại bốn SHA-256 từ hiện vật tại máy nhóm: manifest release-01, hai tệp Python trong ZIP mã và chat template tokenizer đều khớp. Đây là đối chiếu nội dung do nhóm cung cấp, không phải chạy lại trên GPU.
 - Resume GPU: theo `resumed_from.json` do nhóm cung cấp, lần chạy nối từ `checkpoints/epoch-0001` của lượt seed 41, `best_epoch_before_resume=1`. Đối chiếu bản ghi epoch 2 với log liên tục: cùng 1.235 token train, train NLL 1,7503168111870646; cùng 388 token validation, NLL 1,2423135324851753 và PPL 3,463617393874577. Chỉ hai trường peak VRAM khác (resume − liên tục: allocated −1.290.240 byte, reserved +2.097.152 byte). Đạt kiểm tra nối lại theo chỉ số đã ghi; chưa so sánh trọng số adapter từng byte hay đánh giá câu trả lời. Không tính resume là seed độc lập hoặc hoàn tất D.3 tập chính.
 - Hỏi thử trên Kaggle (ảnh do nhóm cung cấp): mô hình sinh được hai đáp án, nhưng đều không đạt mục tiêu của câu minh họa. Với xác nhận thông tin hộ tịch, mô hình trả 15/30 ngày làm việc và tự nhận “mới nhất”; phụ lục 1852/QĐ-TTPVHCC, B.4 tr. 3 ghi dự kiến 03 ngày, nếu cần kiểm tra/xác minh thì không quá 10 ngày làm việc. Với thị thực du lịch Nhật Bản, mô hình hướng dẫn thay vì nêu ngoài phạm vi. Cả hai chỉ ghi `[1]` không có nguồn truy xuất trong đầu ra. Giữ đây là quan sát định tính, không phải điểm D.5 hay nhãn DPO. Không chuyển hai QA validation cùng dẫn B.4 vào train để sửa kết quả demo.
+- **Pilot chọn cấu hình và chạy lặp:** đối chiếu JSON do nhóm gửi, lưu riêng tại `.cache/d3-kaggle/received-pilot-study/pilot-study.json`. Hash manifest `release-01` và ba tệp mã (trainer, loader, runner) khớp gói Kaggle cục bộ. Seed 40 so bốn cấu hình, hai epoch mỗi cấu hình, trên cùng 6 QA (388 token validation). Cấu hình được chọn: rank 16, alpha 32, LR `1e-4`, epoch 2, NLL **1,137449**, PPL **3,118803**; baseline rank 8 trên cùng seed/epoch: NLL **1,247042**, PPL **3,480035**. Peak PyTorch ở lượt chọn rank 16: allocated **2,412 GiB**, reserved **2,723 GiB**.
+- **Năm lượt lặp cùng cấu hình và epoch đã khóa:** seed 41–45, trung bình ± SD mẫu: NLL **1,130849 ± 0,002824**, PPL **3,098297 ± 0,008751**. Đã tính lại từ năm dòng trong JSON và đối chiếu PPL với `exp(NLL)`, không chạy lại GPU hay mở checkpoint. Adapter đại diện được quy định trước là `repeat/seed-41/checkpoints/epoch-0002/adapter`; không chọn seed tốt nhất. Resume đã kiểm ở cấu hình rank 8, không phải checkpoint rank 16 mới. Hoàn tất phép chọn và chạy lặp **ở pilot**; chưa có SFT tập chính hay kết quả D.5.
 
 ## D.2 — lô đầu của tập chính sau khi hỏi thử
 
@@ -198,6 +202,8 @@ Mốc đối chiếu: $QK^\top$ có ba hàng `(2, −4, 0)`, `(3, −4, −4)`, 
 - Kiểm trên CPU: 84 mệnh đề định vị được, 0 cảnh báo gần trùng từ vựng; hash manifest `release-01` không đổi. Lệnh `check` chặn do chưa đạt 2.000 train, 0/18 phiếu train và 0/2 phiếu validation được duyệt ở bản này, chưa có biên bản lô. Nhóm kiểm `data/review/d2/d2-official-main-b01/manual-review.csv` và bổ sung nguồn cho lô kế tiếp; không tải b01 lên Kaggle theo quyền của pilot.
 - **B02:** tiếp tục soạn, không mở lại hai đợt kiểm thủ công. [Lô mới](../data/README.md#tập-chính-d2--lô-ứng-viên-b02) thêm 54 QA train (59 mệnh đề, 4 chứng cứ); tổng 129 train và 6 validation. Kiểm tự động xác nhận 81 QA b01 không đổi ngoài phiên bản bộ dữ liệu và đối chiếu CSV khớp 54 câu mới. Không dùng test, không phát hành, không chạy huấn luyện.
 - **B03:** [400 QA tích lũy, có CSV riêng cho 265 câu mới](../data/README.md#tập-chính-d2--lô-ứng-viên-b03). Tổng 394 train, 6 validation; không thêm câu hỏi khảo sát hay trộn họ validation vào train. Mẫu phân tầng do công cụ chọn gồm 82 train và 2 validation; đây là số được chọn, không phải số đã duyệt. Hai lần kiểm cũ giữ nguyên; chưa phát hành b03 hay chạy lại trợ lý.
+- **B04:** [ứng viên 481 QA](../data/README.md#tập-chính-d2--lô-ứng-viên-b04) gồm 475 train + 6 validation; bổ sung 81 QA train từ nguồn D.1 đã chốt, loại năm đề xuất chồng ý b03 và thay hai QA `rework` bằng phiên bản 2. Đã gộp phiếu b03 theo `qa_id`: 80/82 train và 2/2 validation đạt cổng phiếu, không chuyển nhãn sang b04. Mẫu b04 có 99 train + 2 validation chưa gán nhãn; chưa phát hành tập chính hay thu `USER_TEST`.
+- **B05 — chốt biên soạn theo yêu cầu nhóm:** [798 ứng viên](../data/README.md#tập-chính-d2--bản-chốt-ứng-viên-b05), 792 train + 6 validation, thêm 317 QA train. Có phiếu mẫu mới nhưng chưa có duyệt hay biên bản b05. Không tính nháp chưa chốt; chưa có `USER_TEST` hoặc bản phát hành SFT tập chính.
 
 ### Bàn giao nội bộ trước hạn 01/12
 
@@ -205,3 +211,7 @@ Mốc đối chiếu: $QK^\top$ có ba hàng `(2, −4, 0)`, `(3, −4, −4)`, 
 - **Phân công đề xuất, chưa phải xác nhận tham gia:** Thế và Hưng có thể chia đôi việc rà QA. Ưu tiên dòng thuộc mẫu chính thức trước. Riêng hiệu chuẩn và DPO, **mỗi người chấm cùng toàn bộ các cặp** trên phiếu riêng, ghi thời lượng thật, khóa nhãn trước khi trao đổi; Hà quy về cùng ID đáp án rồi mới tính đồng thuận và phân xử. Mười cặp hiệu chuẩn không tính vào 500.
 - `USER_TEST`: Thế đề nghị mời lớp và người thân. Hà phụ trách xác nhận G-01–G-06 và quyền truy cập trước khi mời; Thế chỉ chuyển lời mời tới người từ đủ 18 tuổi, không nhận phiếu hoặc xem câu hỏi. Người thu/kiểm ẩn danh được chỉ định riêng; nếu chưa bố trí được vai trò tách khỏi soạn QA, tune và chấm DPO thì chưa thu. Dùng [phiếu consent và khảo sát tách riêng](../data/consent-and-survey.md); không phát Google Forms hay nhận câu trả lời qua chat.
 - **Quyết định lịch đề xuất:** ngay sau hiệu chuẩn, so thời gian còn trống của từng người với số cặp thực sự có thể hoàn thành, kể cả cặp hòa/loại và thời gian GPU cho DPO, D.5. Nếu không khả thi, Hà xin gia hạn ngay; nếu chưa được chấp thuận, giữ hạn 23h59 ngày 01/12 và nộp số liệu thực, nêu rõ phần thiếu. Không đợi đủ 394 phiếu mới tổ chức các việc độc lập này.
+
+## D.4 — thí điểm minh chứng trên release-01
+
+- Theo phạm vi minh chứng người dùng chốt, ưu tiên [một lượt DPO với nhãn mô hình](../data/d4-dpo.md#thí-điểm-dpo-tối-đa-24-cặp-trên-kaggle-private), không chờ đủ phiếu và không lấy b03/b05 lên Kaggle. Lượt này thử tối đa 18 cặp train + 6 cặp validation, bỏ cặp lỗi hoặc không có lựa chọn nhất quán. Giữ cổng D.4 chính nguyên trạng. Chưa có số cặp giữ lại hay số đo DPO trên GPU.

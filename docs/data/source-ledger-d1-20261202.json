@@ -1,0 +1,3479 @@
+{
+  "audit_version": "d1-hanoi-2026-12-02",
+  "parent_ledger_sha256": "37c94847a585b3a1e858e7f2112c6b4d3af0b00442391bcb21b0d97c500b54ed",
+  "scope_note": "Chốt nguồn nội bộ theo phiên bản cho D.2; các giới hạn theo mã nằm trong procedure_index và source-audit.md mục 6. Không phải release QA. Giữ split b03; không đưa yếu tố nước ngoài, tranh chấp, thủ tục đất đai vào train.",
+  "audited_by": "AI_assistant",
+  "training_release_status": "source_inventory_frozen_no_dataset_release",
+  "sources": [
+    {
+      "source_id": "NAT-EXTRACT",
+      "procedure_code": "2.000635",
+      "title": "Cấp bản sao trích lục hộ tịch, bản sao giấy khai sinh",
+      "canonical_url": "https://vpcp.dichvucong.gov.vn/p/home/dvc-tthc-thu-tuc-hanh-chinh-chi-tiet.html?ma_thu_tuc=1943",
+      "source_type": "national_procedure",
+      "retrieved_at_utc": "2026-11-16T08:54:41.844577+00:00",
+      "snapshot_path": ".cache/admin-source-audit/NAT-EXTRACT.txt",
+      "snapshot_sha256": "43c3b3f53c8a9b83aa9bdcc707a44351bc6ac8fa28509592b0827624cb6b08de",
+      "snapshot_representation": "reader_text",
+      "published_at": null,
+      "effective_from": null,
+      "effective_status": "not_fully_verified",
+      "training_allowed": false,
+      "redistribution_allowed": false,
+      "review_status": "research_only_pending_rights_and_version_review",
+      "notes": "Snapshot cổng ghi 163/QĐ-BTP. Thời hạn khớp phụ lục 2163/QĐ-BTP, khác mức dự kiến của phương án Hà Nội 1818. Không dùng địa chỉ cấp Bộ làm địa chỉ tiếp nhận của Hà Nội; chưa chốt triển khai theo kênh địa phương.",
+      "policy_refs": [
+        "ROBOTS-VPCP",
+        "TERMS-NAT"
+      ]
+    },
+    {
+      "source_id": "NAT-COPY",
+      "procedure_code": "2.000815",
+      "title": "Chứng thực bản sao từ bản chính",
+      "canonical_url": "https://vpcp.dichvucong.gov.vn/p/home/dvc-tthc-thu-tuc-hanh-chinh-chi-tiet.html?ma_thu_tuc=2630",
+      "source_type": "national_procedure",
+      "retrieved_at_utc": "2026-11-16T08:54:47.288606+00:00",
+      "snapshot_path": ".cache/admin-source-audit/NAT-COPY.txt",
+      "snapshot_sha256": "efbdf920dc4c71d665bad8c3bf55e85de2dcd080b9eb1898fccc8e2c095a3c5a",
+      "snapshot_representation": "reader_text",
+      "published_at": null,
+      "effective_from": null,
+      "effective_status": "not_fully_verified",
+      "training_allowed": false,
+      "redistribution_allowed": false,
+      "review_status": "research_only_pending_rights_and_version_review",
+      "notes": "Snapshot ghi 858/QĐ-BTP, nhưng danh mục phụ lục 858 đối chiếu không có mã 2.000815; Phụ lục I của 3152/QĐ-BTP có mã này. Dùng Điều 20 NĐ 23/2015 đã sửa đổi và kiểm từng kênh tại Hà Nội.",
+      "policy_refs": [
+        "ROBOTS-VPCP",
+        "TERMS-NAT"
+      ]
+    },
+    {
+      "source_id": "NAT-SIGN",
+      "procedure_code": "2.000884",
+      "title": "Chứng thực chữ ký trong các văn bản",
+      "canonical_url": "https://vpcp.dichvucong.gov.vn/p/home/dvc-tthc-thu-tuc-hanh-chinh-chi-tiet.html?ma_thu_tuc=2886",
+      "source_type": "national_procedure",
+      "retrieved_at_utc": "2026-11-16T08:54:52.559891+00:00",
+      "snapshot_path": ".cache/admin-source-audit/NAT-SIGN.txt",
+      "snapshot_sha256": "9df522eb5f98b376d80e48ea688cfdb0d6c4abcb68eb19ff6143f05deb7178c9",
+      "snapshot_representation": "reader_text",
+      "published_at": null,
+      "effective_from": null,
+      "effective_status": "not_fully_verified",
+      "training_allowed": false,
+      "redistribution_allowed": false,
+      "review_status": "research_only_pending_rights_and_version_review",
+      "notes": "Mã 2.000884 có trong phụ lục 858/QĐ-BTP, Phần I.A.2 và II.A.2. Căn cứ chung: NĐ 23/2015 đã sửa đổi, Điều 24 và TT 226/2016/TT-BTC; chưa chốt điểm tiếp nhận/kênh cụ thể của Hà Nội.",
+      "policy_refs": [
+        "ROBOTS-VPCP",
+        "TERMS-NAT"
+      ]
+    },
+    {
+      "source_id": "NAT-CORRECT",
+      "procedure_code": "1.004859",
+      "title": "Thay đổi, cải chính, bổ sung thông tin hộ tịch, xác định lại dân tộc",
+      "canonical_url": "https://vpcp.dichvucong.gov.vn/p/home/dvc-tthc-thu-tuc-hanh-chinh-chi-tiet.html?ma_thu_tuc=6790",
+      "source_type": "national_procedure",
+      "retrieved_at_utc": "2026-11-16T08:54:58.444705+00:00",
+      "snapshot_path": ".cache/admin-source-audit/NAT-CORRECT.txt",
+      "snapshot_sha256": "ef6d34e11c5ee081f3b000e314a16f1fb4948274c412d60c40a0d401e8cdcf57",
+      "snapshot_representation": "reader_text",
+      "published_at": null,
+      "effective_from": null,
+      "effective_status": "not_fully_verified",
+      "training_allowed": false,
+      "redistribution_allowed": false,
+      "review_status": "research_only_pending_rights_and_version_review",
+      "notes": "Mã 1.004859 khớp phụ lục 163/QĐ-BTP, mục A.25 cấp xã. Biểu lệ phí Hà Nội đã đối chiếu theo Nghị quyết 98/2026/NQ-HĐND; snapshot quốc gia này không xác lập số tiền phải nộp ở Hà Nội.",
+      "policy_refs": [
+        "ROBOTS-VPCP",
+        "TERMS-NAT"
+      ]
+    },
+    {
+      "source_id": "HN-EXTRACT",
+      "procedure_code": "2.000635",
+      "title": "Hà Nội tái cấu trúc thủ tục cấp bản sao trích lục hộ tịch",
+      "canonical_url": "https://ttpvhcc.hanoi.gov.vn/cai-cach-hanh-chinh-va-tin-khac/ha-noi-tai-cau-truc-thu-tuc-cap-ban-sao-trich-luc-ho-tich-ban-sao-giay-khai-sinh-tiet-kiem-hon-160-ty-dong-moi-nam-2850260102122029782.htm",
+      "source_type": "local_news",
+      "retrieved_at_utc": "2026-11-16T08:55:04.392731+00:00",
+      "snapshot_path": ".cache/admin-source-audit/HN-EXTRACT.txt",
+      "snapshot_sha256": "bc9e219a96c85a0931b75ece96191ae786706093ca993766a6b328004cb34a59",
+      "snapshot_representation": "rendered_detail_content_innerText",
+      "published_at": "2026-01-05",
+      "effective_from": null,
+      "effective_status": "not_fully_verified",
+      "training_allowed": false,
+      "redistribution_allowed": false,
+      "review_status": "research_only_pending_rights_and_version_review",
+      "notes": "Bài tin là nguồn dẫn đường. Đã tìm quyết định 1818 và phụ lục chính thức tại hồ sơ văn bản Hà Nội; căn cứ cho phần chính văn không mở quyền train/phân phối bài tin.",
+      "policy_refs": [
+        "ROBOTS-HN"
+      ]
+    },
+    {
+      "source_id": "HN-ANNEX",
+      "procedure_code": "2.000635",
+      "title": "Phương án tái cấu trúc cấp bản sao trích lục — phụ lục liên kết từ bài Hà Nội",
+      "canonical_url": "https://sqhx-hanoi.mediacdn.vn/91579363132710912/2026/1/2/qd-1818-pl-17673355608911154670020.pdf",
+      "source_type": "local_annex",
+      "retrieved_at_utc": "2026-11-16T08:55:09.676759+00:00",
+      "snapshot_path": ".cache/admin-source-audit/HN-ANNEX.txt",
+      "snapshot_sha256": "c0a323324ce6b5ff22ba411ec2d45d0cd6009eee9c0093ff5162695eed261073",
+      "snapshot_representation": "reader_text",
+      "published_at": null,
+      "effective_from": null,
+      "effective_status": "not_fully_verified",
+      "training_allowed": false,
+      "redistribution_allowed": false,
+      "review_status": "research_only_pending_rights_and_version_review",
+      "notes": "Bản CDN của pilot giữ nguyên. Phụ lục chính thức trong hồ sơ 1818 đã lấy riêng: B.4 nêu 3 ngày làm việc dự kiến, tối đa 10 khi xác minh; không dùng làm mặc định hiện hành cho toàn Hà Nội. Chi phí tuân thủ không phải phí/lệ phí.",
+      "policy_refs": [
+        "ROBOTS-CDN"
+      ]
+    },
+    {
+      "source_id": "HN-COPY",
+      "procedure_code": "2.000815",
+      "title": "Hướng dẫn chứng thực bản sao — phường Ô Chợ Dừa",
+      "canonical_url": "https://ochodua.hanoi.gov.vn/cai-cach-hanh-chinh/thu-tuc-chung-thuc-ban-sao-tu-ban-chinh-giay-to-van-ban-2832250922082409942.htm",
+      "source_type": "local_guidance",
+      "retrieved_at_utc": "2026-11-16T08:55:15.351859+00:00",
+      "snapshot_path": ".cache/admin-source-audit/HN-COPY.txt",
+      "snapshot_sha256": "9737e7e7a7210ab17db87eb725a50c991c6f38fb0875b9cd2a7b503311c9955a",
+      "snapshot_representation": "rendered_detail_content_innerText",
+      "published_at": "2025-09-18",
+      "effective_from": null,
+      "effective_status": "not_fully_verified",
+      "training_allowed": false,
+      "redistribution_allowed": false,
+      "review_status": "research_only_pending_rights_and_version_review",
+      "notes": "Bài hướng dẫn Ô Chợ Dừa ngày 18/09/2025 dùng để đối chiếu cách nộp. Không dùng làm văn bản công bố hoặc kết luận UI/cách đối chiếu bản chính hiện hành.",
+      "policy_refs": [
+        "ROBOTS-OCD"
+      ]
+    },
+    {
+      "source_id": "HN-CONFIRM",
+      "procedure_code": null,
+      "title": "Hướng dẫn xác nhận thông tin hộ tịch trực tuyến",
+      "canonical_url": "https://ttpvhcc.hanoi.gov.vn/video/huong-dan-cong-dan-thuc-hien-thu-tuc-xac-nhan-thong-tin-ho-tich-truc-tuyen-toan-trinh-tren-cong-dich-vu-cong-quoc-gia-2850250922112613773.htm",
+      "source_type": "local_guidance",
+      "retrieved_at_utc": "2026-11-16T08:55:21.051859+00:00",
+      "snapshot_path": ".cache/admin-source-audit/HN-CONFIRM.txt",
+      "snapshot_sha256": "3662f89041460951802448298ba02b45f8ff541d79c0820d36bd80c6431bf86b",
+      "snapshot_representation": "rendered_detail_content_innerText",
+      "published_at": "2025-09-25",
+      "effective_from": null,
+      "effective_status": "not_fully_verified",
+      "training_allowed": false,
+      "redistribution_allowed": false,
+      "review_status": "research_only_pending_rights_and_version_review",
+      "notes": "Bản hướng dẫn ngày 25/09/2025, không gán hiệu lực mới cho snapshot. Đã xác minh riêng mã 2.002516 từ phụ lục 1852 và hồ sơ quốc gia id 314163; không dùng video làm căn cứ huấn luyện.",
+      "policy_refs": [
+        "ROBOTS-HN"
+      ]
+    },
+    {
+      "source_id": "HN-CORRECT",
+      "procedure_code": "1.004859",
+      "title": "Hướng dẫn cải chính hộ tịch trực tuyến",
+      "canonical_url": "https://ttpvhcc.hanoi.gov.vn/video/huong-dan-cong-dan-thuc-hien-thu-tuc-thay-doi-cai-chinh-bo-sung-thong-tin-ho-tich-xac-dinh-lai-dan-toc-truc-tuyen-tren-cong-dich-vu-cong-quoc-gia-2850250807084550697.htm",
+      "source_type": "local_guidance",
+      "retrieved_at_utc": "2026-11-16T08:56:07.463919+00:00",
+      "snapshot_path": ".cache/admin-source-audit/HN-CORRECT.txt",
+      "snapshot_sha256": "7a95e32e419d1537d71c47aca82d7d15993ef3c3d1dc494f4465fd163f6da603",
+      "snapshot_representation": "rendered_article_before_comments_video_not_transcribed",
+      "published_at": "2025-08-08",
+      "effective_from": null,
+      "effective_status": "not_fully_verified",
+      "training_allowed": false,
+      "redistribution_allowed": false,
+      "review_status": "research_only_video_not_transcribed",
+      "notes": "Chỉ đọc tiêu đề/mô tả video, không phiên âm. Bài tin Hà Nội sau đó dẫn 1848/QĐ-TTPVHCC; dùng phụ lục 163/QĐ-BTP và Nghị quyết 98/2026/NQ-HĐND làm nguồn đối chiếu.",
+      "policy_refs": [
+        "ROBOTS-HN"
+      ]
+    }
+  ],
+  "access_policies": [
+    {
+      "policy_id": "ROBOTS-NAT",
+      "url": "https://dichvucong.gov.vn/robots.txt",
+      "retrieved_at_utc": "2026-11-16T08:58:20.125680+00:00",
+      "snapshot_path": ".cache/admin-source-audit/ROBOTS-NAT.txt",
+      "snapshot_sha256": "ddc75c8cacc7099343702138e33c965ee316d0b63aa48afaaaebc1f1f4e98db4",
+      "http_404_observed": false
+    },
+    {
+      "policy_id": "ROBOTS-VPCP",
+      "url": "https://vpcp.dichvucong.gov.vn/robots.txt",
+      "retrieved_at_utc": "2026-11-16T08:58:20.226215+00:00",
+      "snapshot_path": ".cache/admin-source-audit/ROBOTS-VPCP.txt",
+      "snapshot_sha256": "f54f447aa9e96510fe5b394b68621687673b12bf3ca63eada88c6fbae414d663",
+      "http_404_observed": true
+    },
+    {
+      "policy_id": "ROBOTS-HN",
+      "url": "https://ttpvhcc.hanoi.gov.vn/robots.txt",
+      "retrieved_at_utc": "2026-11-16T08:58:20.327107+00:00",
+      "snapshot_path": ".cache/admin-source-audit/ROBOTS-HN.txt",
+      "snapshot_sha256": "66b6620e0e31b9166af28742e052f184050c4667f4f1c18a8062f725d2b44ed9",
+      "http_404_observed": false
+    },
+    {
+      "policy_id": "ROBOTS-OCD",
+      "url": "https://ochodua.hanoi.gov.vn/robots.txt",
+      "retrieved_at_utc": "2026-11-16T08:58:20.465257+00:00",
+      "snapshot_path": ".cache/admin-source-audit/ROBOTS-OCD.txt",
+      "snapshot_sha256": "322876e8d703907ba1f21be9e1fcc23df7c3df1cf97a64e2ed7185f98673b1cc",
+      "http_404_observed": false
+    },
+    {
+      "policy_id": "ROBOTS-CDN",
+      "url": "https://sqhx-hanoi.mediacdn.vn/robots.txt",
+      "retrieved_at_utc": "2026-11-16T08:58:20.599392+00:00",
+      "snapshot_path": ".cache/admin-source-audit/ROBOTS-CDN.txt",
+      "snapshot_sha256": "de8dccf0e6d0bc766cd099eb5b373858a7c8d45e12d2fd841f05c06cf7f4629c",
+      "http_404_observed": true
+    },
+    {
+      "policy_id": "TERMS-NAT",
+      "url": "https://vpcp.dichvucong.gov.vn/p/home/dvc-dieu-khoan-su-dung.html",
+      "retrieved_at_utc": "2026-11-16T08:58:20.688615+00:00",
+      "snapshot_path": ".cache/admin-source-audit/TERMS-NAT.txt",
+      "snapshot_sha256": "59559b61b9e13b546be7bac997a651fa4d5b1a28402fdd597d88228b57c01414",
+      "http_404_observed": false
+    }
+  ],
+  "policy_interpretation": {
+    "robots_national": "User-agent* Allow/; disallow personal/application/login routes; policy applies only its origin",
+    "robots_vpcp": "404 observed, no robots file found; not inherited from national main host, not a copyright license",
+    "robots_hanoi": "User-agent* Allow/; Crawl-delay5; sequential research only",
+    "terms_national": "Reuse must comply with law; no explicit dataset redistribution/training license verified",
+    "hanoi_footer": "Attribution requested on republication; not unconditional dataset/training approval"
+  },
+  "d1_review": {
+    "as_of": "2026-12-02",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "notes_path": "docs/data/source-audit.md",
+    "rights_basis": [
+      {
+        "citation": "Luật Sở hữu trí tuệ, VBHN 160/2026/VBHN-LQ-VPQH, khoản 2 Điều 15 và khoản 5 Điều 7",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/160-vbhn-vpqh.signed.pdf"
+      },
+      {
+        "citation": "VBHN 6154/2026/VBHN-NĐ-BVHTTDL, khoản 2 Điều 8 và Điều 37a–37c",
+        "url": "https://itpc.hochiminhcity.gov.vn/documents/20182/39424/6154-vbhn-bvhttdl.signed.pdf/b86e1405-e8dc-4e47-9920-a307657f9279"
+      }
+    ],
+    "usage_decision": "Dùng chính văn được định vị trong procedure_index để soạn QA nghiên cứu theo phiên bản. Phương án 633 chỉ chứng minh thiết kế. Danh mục Sơn Đồng và trang cổng chỉ dùng đối chiếu. Kiểm trường phí theo NQ 98, NQ 77 và căn cứ phí quốc gia khi liên quan.",
+    "evidence": [
+      {
+        "evidence_id": "HN-QD-1818",
+        "document_number": "1818/QĐ-TTPVHCC",
+        "issued_on": "2025-12-24",
+        "effective_from": "2026-01-01",
+        "locator": "Điều 1 và Điều 3, tr. 2",
+        "url": "https://datafiles.hanoi.gov.vn/gov-hni/6847/VanBan/2025/12/28/Q%C4%90-TTPVHCC-1818-2025.pdf",
+        "retrieved_at_utc": "2026-11-25T16:09:31.843Z",
+        "snapshot_path": ".cache/admin-source-audit/d1/HN-QD-1818.pdf",
+        "snapshot_sha256": "feb6729b3234948c943d0a252a827f2f2bb0cdb54bf3c9490e2b15eee3f8d5aa"
+      },
+      {
+        "evidence_id": "HN-PL-1818",
+        "document_number": "1818/QĐ-TTPVHCC",
+        "locator": "Phụ lục B.2–B.5, tr. 2–3",
+        "url": "https://datafiles.hanoi.gov.vn/gov-hni/6847/VanBan/2025/12/28/Q%C4%90-TTPVHCC-1818-2025-PL.pdf",
+        "retrieved_at_utc": "2026-11-25T16:09:36.993Z",
+        "snapshot_path": ".cache/admin-source-audit/d1/HN-PL-1818.pdf",
+        "snapshot_sha256": "0fe822c02eccbd0a3c39256ec92960458ce0e1ec2b7b1d5084f7c7a051af0c82"
+      },
+      {
+        "evidence_id": "HN-QD-1852",
+        "document_number": "1852/QĐ-TTPVHCC",
+        "issued_on": "2025-12-25",
+        "effective_from": "2026-01-01",
+        "locator": "Điều 1 và Điều 3, tr. 2",
+        "url": "https://datafiles.hanoi.gov.vn/gov-hni/6847/VanBan/2026/1/2/qd%201852.pdf",
+        "retrieved_at_utc": "2026-11-25T16:09:42.157Z",
+        "snapshot_path": ".cache/admin-source-audit/d1/HN-QD-1852.pdf",
+        "snapshot_sha256": "0958fc67dfa35b62233d8b1a6af2e4f4d6a4edf41a6bdca2aedae542664c390d"
+      },
+      {
+        "evidence_id": "HN-PL-1852",
+        "document_number": "1852/QĐ-TTPVHCC",
+        "locator": "Phụ lục B.1–B.5, tr. 2–3",
+        "url": "https://datafiles.hanoi.gov.vn/gov-hni/6847/VanBan/2026/1/2/qd%201852PL.pdf",
+        "retrieved_at_utc": "2026-11-25T16:09:47.312Z",
+        "snapshot_path": ".cache/admin-source-audit/d1/HN-PL-1852.pdf",
+        "snapshot_sha256": "c67434f21f3e398e717dc9189d38a74ac877aebf280a1e41ee4ad81f0ba74235"
+      },
+      {
+        "evidence_id": "HN-NQ-98",
+        "document_number": "98/2026/NQ-HĐND",
+        "issued_on": "2026-10-28",
+        "effective_from": "2026-10-28",
+        "locator": "Bản sao y: Điều 2, 4, 6 và Phụ lục I.5–7, tr. 2–4",
+        "url": "https://datafiles.hanoi.gov.vn/gov-hni/6249/VanBan/2026/11/9/NQPQ-98-2026.pdf",
+        "retrieved_at_utc": "2026-11-25T16:14:19.361Z",
+        "snapshot_path": ".cache/admin-source-audit/d1/HN-NQ-98-1.pdf",
+        "snapshot_sha256": "23e73d0428f9a9da04da81cfe3fd472475563edcbe49895527f28fd51720c599"
+      },
+      {
+        "evidence_id": "BTP-163",
+        "document_number": "163/QĐ-BTP",
+        "issued_on": "2026-01-16",
+        "effective_from": "2026-01-15",
+        "locator": "Điều 1 và Điều 2",
+        "url": "https://cdn.haiphong.gov.vn/gov-hpg/6801/tintuc/2026/11/163_2026_qd_btp639216127990101471639304268812266630.pdf",
+        "retrieved_at_utc": "2026-11-25T16:11:52.747Z",
+        "snapshot_path": ".cache/admin-source-audit/d1/BTP-163.pdf",
+        "snapshot_sha256": "ad1d50887489f3462f3557378ce32f44fb0615c2e28929adfd7f46664f941abd"
+      },
+      {
+        "evidence_id": "BTP-PL-163",
+        "document_number": "163/QĐ-BTP",
+        "locator": "Danh mục A.25 (tr. 6), B.1–B.2 (tr. 9); ngày ở bìa phụ lục khác ngày trên quyết định",
+        "url": "https://cdn.haiphong.gov.vn/gov-hpg/6798/tintuc/2026/11/pl_163_2026_qd_btp639216128050027079639305904769826517.pdf",
+        "retrieved_at_utc": "2026-11-25T16:12:00.840Z",
+        "snapshot_path": ".cache/admin-source-audit/d1/BTP-PL-163.pdf",
+        "snapshot_sha256": "56972ff9d635f4e4f584448082a931eea9f97f65053e5a88886a0eee6efe1d03"
+      },
+      {
+        "evidence_id": "BTP-VBHN-753",
+        "document_number": "753/VBHN-BTP",
+        "locator": "NĐ 23/2015/NĐ-CP đã sửa đổi, Điều 20–25",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/753-vbhn-btp.pdf",
+        "retrieved_at_utc": "2026-11-25T16:51:30.126Z",
+        "snapshot_path": ".cache/admin-source-audit/d1/BTP-VBHN-753.pdf",
+        "snapshot_sha256": "f90527020016496908f56ac8d763757adcdc16aae0c7f352be1f21fca012c26d"
+      },
+      {
+        "evidence_id": "BTP-PL-858",
+        "document_number": "858/QĐ-BTP",
+        "issued_on": "2026-03-27",
+        "locator": "Phần I.A.2 và Phần II.A.2, chứng thực chữ ký",
+        "url": "https://cdn.haiphong.gov.vn/gov-hpg/6846/tintuc/2026/8/plkemtheo858-btp639216124471907347.pdf",
+        "retrieved_at_utc": "2026-11-25T16:12:06.127Z",
+        "snapshot_path": ".cache/admin-source-audit/d1/BTP-PL-858.pdf",
+        "snapshot_sha256": "86fad7241dd43e93682d1664d7d88b48297912f00fbc37169fecd464e9ae21c7"
+      },
+      {
+        "evidence_id": "BTP-2163",
+        "document_number": "2163/QĐ-BTP",
+        "issued_on": "2026-09-30",
+        "effective_from": "2026-09-30",
+        "locator": "Điều 2; phụ lục phương án mã 2.000635, B.3",
+        "url": "https://dongthap.gov.vn/documents/d/stpdt/quyet-inh-so-2163-q-btp-rar",
+        "retrieved_at_utc": "2026-11-25T16:16:07.495Z",
+        "snapshot_path": ".cache/admin-source-audit/d1/BTP-2163.rar",
+        "snapshot_sha256": "b8ac8c7ebcc5547509df56f8b130c040a80f5ec49a49992497736fb11134fe2e",
+        "decision": {
+          "member": "Quyết định số 2163 QĐ-BTP/QĐ 361 2026 NCN.pdf",
+          "snapshot_path": ".cache/admin-source-audit/d1/QĐ 361 2026 NCN.pdf",
+          "snapshot_sha256": "5c204bc774db916d315b4cb3f99881a983f39366c55f97bd76e60097070d79eb"
+        },
+        "appendix": {
+          "member": "Quyết định số 2163 QĐ-BTP/TT_Cap_ban_sao_trich_luc_ho_tich,_ban_sao GKS.docx",
+          "snapshot_path": ".cache/admin-source-audit/d1/TT_Cap_ban_sao_trich_luc_ho_tich,_ban_sao GKS.docx",
+          "snapshot_sha256": "2b775456febc3f8fd86f00c1a5822c9d69d0256ecda46f107b83315a3e9e48b5"
+        },
+        "hon_nhan": {
+          "member": "Quyết định số 2163 QĐ-BTP/TT_Cay_Giay_xac_nhan_tinh_trang_hon_nhan.docx",
+          "snapshot_path": ".cache/admin-source-audit/d1/TT_Cay_Giay_xac_nhan_tinh_trang_hon_nhan.docx",
+          "snapshot_sha256": "51ad29e03da15500db8e5dcba45237896de9950546d025d9b83602424859f155"
+        },
+        "khai_tu": {
+          "member": "Quyết định số 2163 QĐ-BTP/TT_Dang_ky_khai_tu.docx",
+          "snapshot_path": ".cache/admin-source-audit/d1/TT_Dang_ky_khai_tu.docx",
+          "snapshot_sha256": "b6dc892516cc37d0744d9d7d14b6ba790d6f4d506f54982b2e8ae110467f453d"
+        }
+      },
+      {
+        "evidence_id": "HN-QD-216",
+        "document_number": "216/QĐ-TTPVHCC",
+        "issued_on": "2026-02-13",
+        "effective_from": "2026-02-13",
+        "locator": "Điều 1–3",
+        "url": "https://datafiles.hanoi.gov.vn/gov-hni/6244/VanBan/2026/2/13/QDPVHCC-216-2026.pdf",
+        "retrieved_at_utc": "2026-12-01T18:37:39.484778+00:00",
+        "snapshot_path": ".cache/admin-source-audit/d1/HN-QD-216.pdf",
+        "snapshot_sha256": "a5e9bfc0d934b60a06f5a33ac605fc72544271c7e4dea6171230b9c65236d28b",
+        "pdf_pages": 3,
+        "publication_page": "https://vanban.hanoi.gov.vn/chi-tiet-van-ban/ve-viec-cong-bo-danh-muc-thu-tuc-hanh-chinh-sua-doi-bo-sung-linh-vuc-ho-tich-quoc-tich-chung-thuc-n-235236"
+      },
+      {
+        "evidence_id": "HN-PL-216",
+        "document_number": "216/QĐ-TTPVHCC",
+        "issued_on": "2026-02-13",
+        "effective_from": "2026-02-13",
+        "locator": "Phụ lục, tra theo mã TTHC; khoanh phần hộ tịch",
+        "url": "https://datafiles.hanoi.gov.vn/gov-hni/6244/VanBan/2026/2/13/PLQDPVHCC-216-2026.pdf",
+        "retrieved_at_utc": "2026-12-01T18:39:18.273739+00:00",
+        "snapshot_path": ".cache/admin-source-audit/d1/HN-PL-216.pdf",
+        "snapshot_sha256": "34b6f670d231b744614b8ca7969fd1f70e7ba06a840ea23e15fd5054923e87ff",
+        "pdf_pages": 134,
+        "publication_page": "https://vanban.hanoi.gov.vn/chi-tiet-van-ban/ve-viec-cong-bo-danh-muc-thu-tuc-hanh-chinh-sua-doi-bo-sung-linh-vuc-ho-tich-quoc-tich-chung-thuc-n-235236"
+      },
+      {
+        "evidence_id": "HN-QD-387",
+        "document_number": "387/QĐ-TTPVHCC",
+        "issued_on": "2026-03-30",
+        "effective_from": "2026-03-30",
+        "locator": "Điều 1–3",
+        "url": "https://datafiles.hanoi.gov.vn/gov-hni/8123/VanBan/2026/4/6_1/QD387.pdf",
+        "retrieved_at_utc": "2026-12-01T18:44:16.366583+00:00",
+        "snapshot_path": ".cache/admin-source-audit/d1/HN-QD-387.pdf",
+        "snapshot_sha256": "8d9c7afac16c4430f6622903f46e23a695b20e11c6d6ac4a4544188a12d836f0",
+        "pdf_pages": 3,
+        "publication_page": "https://ttpvhcc.hanoi.gov.vn/van-ban-chi-dao-dieu-hanh/ve-viec-phe-duyet-quy-trinh-noi-bo-quy-trinh-dien-tu-giai-quyet-thu-tuc-hanh-chinh-linh-vuc-ho-tich-238970"
+      },
+      {
+        "evidence_id": "HN-387-PL-V",
+        "document_number": "387/QĐ-TTPVHCC",
+        "issued_on": "2026-03-30",
+        "effective_from": "2026-03-30",
+        "locator": "Phụ lục V, hộ tịch cấp xã",
+        "url": "https://datafiles.hanoi.gov.vn/gov-hni/8123/VanBan/2026/4/6/387%20PL%2005.pdf",
+        "retrieved_at_utc": "2026-12-01T18:39:29.914969+00:00",
+        "snapshot_path": ".cache/admin-source-audit/d1/HN-387-PL-V.pdf",
+        "snapshot_sha256": "7041fafc0c70e9d9316d809aab9a25fe5465e451a6d933fc2f5b1c7538793894",
+        "pdf_pages": 651,
+        "publication_page": "https://ttpvhcc.hanoi.gov.vn/van-ban-chi-dao-dieu-hanh/ve-viec-phe-duyet-quy-trinh-noi-bo-quy-trinh-dien-tu-giai-quyet-thu-tuc-hanh-chinh-linh-vuc-ho-tich-238970"
+      },
+      {
+        "evidence_id": "HN-387-PL-VII",
+        "document_number": "387/QĐ-TTPVHCC",
+        "issued_on": "2026-03-30",
+        "effective_from": "2026-03-30",
+        "locator": "Phụ lục VII; chỉ dùng mục 2 và 4 sau khi đối chiếu Điều 3 QĐ 663",
+        "url": "https://datafiles.hanoi.gov.vn/gov-hni/8123/VanBan/2026/4/6/387%20PL%2007.pdf",
+        "retrieved_at_utc": "2026-12-01T18:44:21.965546+00:00",
+        "snapshot_path": ".cache/admin-source-audit/d1/HN-387-PL-VII.pdf",
+        "snapshot_sha256": "c8d392d2f57500367a4bd611b8a1824af825c5a2c8c6f12837cd38033b036f02",
+        "pdf_pages": 54,
+        "publication_page": "https://ttpvhcc.hanoi.gov.vn/van-ban-chi-dao-dieu-hanh/ve-viec-phe-duyet-quy-trinh-noi-bo-quy-trinh-dien-tu-giai-quyet-thu-tuc-hanh-chinh-linh-vuc-ho-tich-238970"
+      },
+      {
+        "evidence_id": "HN-QD-633",
+        "document_number": "633/QĐ-TTPVHCC",
+        "issued_on": "2026-05-06",
+        "effective_from": "2026-05-06",
+        "locator": "Điều 1–3; PL I và PL II phần B; phương án tái cấu trúc",
+        "url": "https://datafiles.hanoi.gov.vn/gov-hni/6244/VanBan/2026/5/7/QDPVHCC-633-2026.pdf",
+        "retrieved_at_utc": "2026-12-01T18:37:23.144931+00:00",
+        "snapshot_path": ".cache/admin-source-audit/d1/HN-QD-633.pdf",
+        "snapshot_sha256": "9fa320260234a9696a05fb6434d846dfdd2e2be75ca11dce4f1b48bd2747efb5",
+        "pdf_pages": 303,
+        "publication_page": "https://vanban.hanoi.gov.vn/chi-tiet-van-ban/phe-duyet-phuong-an-tai-cau-truc-thu-tuc-hanh-chinh-linh-vuc-ho-tich-thuoc-pham-vi-quan-ly-cua-uy-b-241224"
+      },
+      {
+        "evidence_id": "HN-QD-663",
+        "document_number": "663/QĐ-TTPVHCC",
+        "issued_on": "2026-05-13",
+        "effective_from": "2026-05-13",
+        "locator": "Điều 1 và Điều 3, tr. 2–3",
+        "url": "https://datafiles.hanoi.gov.vn/gov-hni/6244/VanBan/2026/5/13/QDPVHCC-663-2026.pdf",
+        "retrieved_at_utc": "2026-12-01T18:37:34.066866+00:00",
+        "snapshot_path": ".cache/admin-source-audit/d1/HN-QD-663.pdf",
+        "snapshot_sha256": "fa62ce1c3a26dabb0a162539814b515630adfd6f7ade2627afa32195998f436c",
+        "pdf_pages": 3,
+        "publication_page": "https://vanban.hanoi.gov.vn/chi-tiet-van-ban/ve-viec-phe-duyet-quy-trinh-noi-bo-quy-trinh-dien-tu-giai-quyet-thu-tuc-hanh-chinh-linh-vuc-cong-ch-246223"
+      },
+      {
+        "evidence_id": "HN-PL-663",
+        "document_number": "663/QĐ-TTPVHCC",
+        "issued_on": "2026-05-13",
+        "effective_from": "2026-05-13",
+        "locator": "PL I.B và phần quy trình chi tiết cấp xã tr. PDF 65–119",
+        "url": "https://datafiles.hanoi.gov.vn/gov-hni/6244/VanBan/2026/5/13/PLQDPVHCC-663-2026.pdf",
+        "retrieved_at_utc": "2026-12-01T18:37:28.489786+00:00",
+        "snapshot_path": ".cache/admin-source-audit/d1/HN-PL-663.pdf",
+        "snapshot_sha256": "ddb5b2d7c8eda50d8653882a64c05ca2cdde17e9d629cc598412b8b9dcaf8bff",
+        "pdf_pages": 119,
+        "publication_page": "https://vanban.hanoi.gov.vn/chi-tiet-van-ban/ve-viec-phe-duyet-quy-trinh-noi-bo-quy-trinh-dien-tu-giai-quyet-thu-tuc-hanh-chinh-linh-vuc-cong-ch-246223"
+      },
+      {
+        "evidence_id": "HN-NQ-77",
+        "document_number": "77/2025/NQ-HĐND",
+        "issued_on": "2025-11-27",
+        "effective_from": "2025-11-27",
+        "locator": "Điều 6 và Phụ lục I, PDF tr. 3–4. Chính sách áp dụng từ 01/01/2026.",
+        "url": "https://datafiles.hanoi.gov.vn/gov-hni/6249/VanBanCongBao/2026/1/10/NQPQ-77-2025_signed.pdf",
+        "retrieved_at_utc": "2026-12-01T18:47:09.354087+00:00",
+        "snapshot_path": ".cache/admin-source-audit/d1/HN-NQ-77.pdf",
+        "snapshot_sha256": "77e6417e80a19f854f1d9214ecf1b71bba13e104fb30cfd97f4a0dfe10a417f4",
+        "pdf_pages": 7,
+        "publication_page": "https://congbao.hanoi.gov.vn/Default.aspx?p_attribute=5028&pageid=45002",
+        "applies_from": "2026-01-01"
+      },
+      {
+        "evidence_id": "HN-T10-DM",
+        "document_number": "Phụ lục I danh mục TTHC UBND xã Sơn Đồng, bản công bố tháng 10/2026",
+        "issued_on": null,
+        "effective_from": null,
+        "locator": "PDF tr. 4–5, đối chiếu danh mục tại xã Sơn Đồng; số/ngày thông báo trống ở trang đầu",
+        "url": "https://sqhx-hanoi.mediacdn.vn/91579363132710912/2026/10/28/2810pl-i-kem-theo-tb-422-tthc-17931516184521002487519.pdf",
+        "retrieved_at_utc": "2026-12-01T18:39:35.885353+00:00",
+        "snapshot_path": ".cache/admin-source-audit/d1/HN-T10-DM.pdf",
+        "snapshot_sha256": "bf7aa3347939f89b21da3bd22a29fc017d5a835216cdc02e0610e476a918108e",
+        "pdf_pages": 74,
+        "use": "crosscheck_only"
+      },
+      {
+        "evidence_id": "BTP-VBHN-401",
+        "document_number": "401/VBHN-BTP",
+        "issued_on": "2026-01-22",
+        "effective_from": null,
+        "locator": "NĐ 123/2015 đã sửa đổi; tra điều theo nhóm, loại các mục biên giới và thủ tục có yếu tố nước ngoài",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/401-vbhn-btp.pdf",
+        "publication_page": "https://vanban.chinhphu.vn/?classid=2629&docid=216777&pageid=27160",
+        "retrieved_at_utc": "2026-12-01T18:50:07.131629+00:00",
+        "snapshot_path": ".cache/admin-source-audit/d1/BTP-VBHN-401.pdf",
+        "snapshot_sha256": "58bb8e86d56860d23366139980ed33ca1cfe540169d1c9af997c9f239711cd42",
+        "pdf_pages": 28,
+        "version_note": "Ngày xác thực VBHN; hiệu lực tùy quy định gốc/sửa đổi."
+      }
+    ]
+  },
+  "procedure_families": [
+    {
+      "id": "trich-luc",
+      "code": "2.000635",
+      "sources": [
+        "NAT-EXTRACT",
+        "HN-EXTRACT",
+        "HN-ANNEX"
+      ],
+      "d1_evidence_ids": [
+        "HN-QD-1818",
+        "HN-PL-1818",
+        "BTP-163",
+        "BTP-PL-163",
+        "BTP-2163",
+        "HN-387-PL-V",
+        "HN-QD-633",
+        "HN-PL-216",
+        "HN-NQ-77"
+      ],
+      "status": "indexed_hanoi_version_see_procedure_index"
+    },
+    {
+      "id": "chung-thuc-ban-sao",
+      "code": "2.000815",
+      "sources": [
+        "NAT-COPY",
+        "HN-COPY"
+      ],
+      "d1_evidence_ids": [
+        "BTP-VBHN-753",
+        "HN-387-PL-VII"
+      ],
+      "status": "indexed_hanoi_version_see_procedure_index"
+    },
+    {
+      "id": "chung-thuc-chu-ky",
+      "code": "2.000884",
+      "sources": [
+        "NAT-SIGN"
+      ],
+      "d1_evidence_ids": [
+        "BTP-VBHN-753",
+        "BTP-PL-858",
+        "HN-PL-663",
+        "HN-NQ-77"
+      ],
+      "status": "indexed_hanoi_version_see_procedure_index"
+    },
+    {
+      "id": "cai-chinh-ho-tich",
+      "code": "1.004859",
+      "sources": [
+        "NAT-CORRECT",
+        "HN-CORRECT"
+      ],
+      "d1_evidence_ids": [
+        "BTP-163",
+        "BTP-PL-163",
+        "HN-NQ-98",
+        "HN-387-PL-V",
+        "HN-QD-633",
+        "HN-PL-216",
+        "HN-NQ-77",
+        "BTP-VBHN-401"
+      ],
+      "status": "indexed_hanoi_version_see_procedure_index"
+    },
+    {
+      "id": "xac-nhan-thong-tin-ho-tich",
+      "code": "2.002516",
+      "sources": [
+        "HN-CONFIRM"
+      ],
+      "d1_evidence_ids": [
+        "HN-QD-1852",
+        "HN-PL-1852",
+        "BTP-163",
+        "BTP-PL-163",
+        "HN-387-PL-V",
+        "HN-QD-633",
+        "HN-PL-216",
+        "HN-NQ-77"
+      ],
+      "national_portal_url": "https://vpcp.dichvucong.gov.vn/p/home/dvc-tthc-thu-tuc-hanh-chinh-chi-tiet.html?ma_thu_tuc=314163",
+      "status": "indexed_hanoi_version_see_procedure_index"
+    },
+    {
+      "id": "dang-ky-khai-sinh",
+      "procedure_codes": [
+        "1.001193",
+        "1.004884",
+        "1.004772",
+        "1.003583"
+      ],
+      "d1_evidence_ids": [
+        "BTP-PL-163",
+        "HN-387-PL-V",
+        "HN-QD-633",
+        "HN-PL-216",
+        "HN-NQ-77",
+        "BTP-VBHN-401"
+      ],
+      "locator": "Phần I.A.1,3,9,30",
+      "status": "indexed_hanoi_version_see_procedure_index"
+    },
+    {
+      "id": "dang-ky-ket-hon",
+      "procedure_codes": [
+        "1.000894",
+        "1.004746",
+        "1.000593"
+      ],
+      "d1_evidence_ids": [
+        "BTP-PL-163",
+        "HN-387-PL-V",
+        "HN-QD-633",
+        "HN-PL-216",
+        "HN-NQ-77",
+        "BTP-VBHN-401"
+      ],
+      "locator": "Phần I.A.11,13,31",
+      "status": "indexed_hanoi_version_see_procedure_index"
+    },
+    {
+      "id": "tinh-trang-hon-nhan",
+      "procedure_codes": [
+        "1.004873"
+      ],
+      "d1_evidence_ids": [
+        "BTP-PL-163",
+        "HN-387-PL-V",
+        "HN-QD-633",
+        "HN-PL-216",
+        "HN-NQ-77",
+        "BTP-VBHN-401",
+        "BTP-2163"
+      ],
+      "locator": "Phần I.A.37",
+      "status": "indexed_hanoi_version_see_procedure_index"
+    },
+    {
+      "id": "dang-ky-khai-tu",
+      "procedure_codes": [
+        "1.000656",
+        "1.005461",
+        "1.000419"
+      ],
+      "d1_evidence_ids": [
+        "BTP-PL-163",
+        "HN-387-PL-V",
+        "HN-QD-633",
+        "HN-PL-216",
+        "HN-NQ-77",
+        "BTP-VBHN-401",
+        "BTP-2163"
+      ],
+      "locator": "Phần I.A.15,17,32",
+      "status": "indexed_hanoi_version_see_procedure_index"
+    },
+    {
+      "id": "giam-ho",
+      "procedure_codes": [
+        "1.004837",
+        "1.004845"
+      ],
+      "d1_evidence_ids": [
+        "BTP-PL-163",
+        "HN-387-PL-V",
+        "HN-QD-633",
+        "HN-PL-216",
+        "HN-NQ-77"
+      ],
+      "locator": "Phần I.A.19,21",
+      "status": "indexed_hanoi_version_see_procedure_index"
+    },
+    {
+      "id": "giam-sat-giam-ho",
+      "procedure_codes": [
+        "3.000323",
+        "3.000322"
+      ],
+      "d1_evidence_ids": [
+        "BTP-PL-163",
+        "HN-387-PL-V",
+        "HN-QD-633",
+        "HN-PL-216",
+        "HN-NQ-77",
+        "BTP-VBHN-401"
+      ],
+      "locator": "Phần I.A.23,24",
+      "status": "indexed_hanoi_version_see_procedure_index"
+    },
+    {
+      "id": "nhan-cha-me-con",
+      "procedure_codes": [
+        "1.001022",
+        "1.000689"
+      ],
+      "d1_evidence_ids": [
+        "BTP-PL-163",
+        "HN-387-PL-V",
+        "HN-QD-633",
+        "HN-PL-216",
+        "HN-NQ-77"
+      ],
+      "locator": "Phần I.A.5,7",
+      "status": "indexed_hanoi_version_see_procedure_index"
+    },
+    {
+      "id": "chung-thuc-di-chuc",
+      "procedure_codes": [
+        "2.001019"
+      ],
+      "d1_evidence_ids": [
+        "BTP-PL-858",
+        "BTP-VBHN-753",
+        "HN-PL-663",
+        "HN-NQ-77"
+      ],
+      "locator": "Phần I.B.2",
+      "status": "indexed_hanoi_version_see_procedure_index"
+    },
+    {
+      "id": "chung-thuc-tu-choi-di-san",
+      "procedure_codes": [
+        "2.001016"
+      ],
+      "d1_evidence_ids": [
+        "BTP-PL-858",
+        "BTP-VBHN-753",
+        "HN-PL-663",
+        "HN-NQ-77"
+      ],
+      "locator": "Phần I.B.3",
+      "status": "indexed_hanoi_version_see_procedure_index"
+    },
+    {
+      "id": "chung-thuc-giao-dich",
+      "procedure_codes": [
+        "2.001035",
+        "2.000913",
+        "2.000927"
+      ],
+      "d1_evidence_ids": [
+        "BTP-PL-858",
+        "BTP-VBHN-753",
+        "HN-PL-663",
+        "HN-NQ-77"
+      ],
+      "locator": "Phần I.B.1 (chỉ động sản), B.5–6",
+      "status": "indexed_hanoi_version_see_procedure_index"
+    },
+    {
+      "id": "chung-thuc-chu-ky-nguoi-dich",
+      "procedure_codes": [
+        "2.001008",
+        "2.000992"
+      ],
+      "d1_evidence_ids": [
+        "BTP-VBHN-753",
+        "HN-PL-663",
+        "BTP-PL-858",
+        "HN-NQ-77",
+        "HN-387-PL-VII"
+      ],
+      "status": "indexed_hanoi_version_see_procedure_index"
+    },
+    {
+      "id": "chung-thuc-phan-chia-di-san",
+      "procedure_codes": [
+        "2.001406"
+      ],
+      "d1_evidence_ids": [
+        "BTP-VBHN-753",
+        "HN-PL-663",
+        "BTP-PL-858",
+        "HN-NQ-77"
+      ],
+      "status": "indexed_hanoi_version_see_procedure_index"
+    },
+    {
+      "id": "cap-ban-sao-tu-so-goc",
+      "procedure_codes": [
+        "2.000908"
+      ],
+      "d1_evidence_ids": [
+        "BTP-VBHN-753",
+        "HN-PL-663",
+        "BTP-PL-858",
+        "HN-NQ-77"
+      ],
+      "status": "indexed_hanoi_version_see_procedure_index"
+    },
+    {
+      "id": "ban-sao-giao-dich-da-chung-thuc",
+      "procedure_codes": [
+        "2.000942"
+      ],
+      "d1_evidence_ids": [
+        "BTP-VBHN-753",
+        "HN-PL-663",
+        "BTP-PL-858",
+        "HN-NQ-77"
+      ],
+      "status": "indexed_hanoi_version_see_procedure_index"
+    }
+  ],
+  "procedure_index": [
+    {
+      "code": "1.001193",
+      "family": "dang-ky-khai-sinh",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        1,
+        20
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 1,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 3,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 5,
+          "section": "3.4"
+        },
+        "ket_qua": {
+          "page": 5,
+          "section": "3.5"
+        },
+        "noi_tiep_nhan": {
+          "page": 5,
+          "section": "3.6"
+        },
+        "phi_le_phi": {
+          "page": 5,
+          "section": "3.7"
+        },
+        "trinh_tu": {
+          "page": 6,
+          "section": "3.8"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        1
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        27
+      ],
+      "plan_633_pdf_pages": [
+        9,
+        15
+      ],
+      "national_article": {
+        "evidence_id": "BTP-VBHN-401",
+        "locator": "Điều 4–6, 14–16 (tr. 5–6, 9–11)"
+      },
+      "national_procedure": {
+        "evidence_id": "BTP-PL-163",
+        "pdf_pages": [
+          10,
+          21
+        ]
+      }
+    },
+    {
+      "code": "2.000528",
+      "family": null,
+      "split_use": "outside_domestic_scope",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        21,
+        43
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 21,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 23,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 26,
+          "section": "3.4"
+        },
+        "ket_qua": {
+          "page": 26,
+          "section": "3.5"
+        },
+        "noi_tiep_nhan": {
+          "page": 26,
+          "section": "3.6"
+        },
+        "phi_le_phi": {
+          "page": 26,
+          "section": "3.7"
+        },
+        "trinh_tu": {
+          "page": 27,
+          "section": "3.8"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        1
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        30
+      ],
+      "plan_633_pdf_pages": [
+        16,
+        22
+      ]
+    },
+    {
+      "code": "1.004884",
+      "family": "dang-ky-khai-sinh",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        44,
+        65
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 44,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 45,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 49,
+          "section": "3.4"
+        },
+        "ket_qua": {
+          "page": 49,
+          "section": "3.5"
+        },
+        "noi_tiep_nhan": {
+          "page": 49,
+          "section": "3.6"
+        },
+        "phi_le_phi": {
+          "page": 49,
+          "section": "3.7"
+        },
+        "trinh_tu": {
+          "page": 49,
+          "section": "3.8"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        1
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        33
+      ],
+      "plan_633_pdf_pages": [
+        23,
+        29
+      ],
+      "national_portal_check": {
+        "url": "https://vpcp.dichvucong.gov.vn/p/home/dvc-tthc-thu-tuc-hanh-chinh-chi-tiet.html?ma_thu_tuc=6823",
+        "decision_seen": "163/QĐ-BTP",
+        "checked_on": "2026-12-02",
+        "use": "crosscheck_only"
+      },
+      "national_article": {
+        "evidence_id": "BTP-VBHN-401",
+        "locator": "Điều 24–26 (tr. 15–16)"
+      },
+      "national_procedure": {
+        "evidence_id": "BTP-PL-163",
+        "pdf_pages": [
+          34,
+          45
+        ]
+      }
+    },
+    {
+      "code": "2.000522",
+      "family": null,
+      "split_use": "outside_domestic_scope",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        66,
+        87
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 66,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 67,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 70,
+          "section": "3.4"
+        },
+        "ket_qua": {
+          "page": 70,
+          "section": "3.5"
+        },
+        "noi_tiep_nhan": {
+          "page": 70,
+          "section": "3.6"
+        },
+        "phi_le_phi": {
+          "page": 71,
+          "section": "3.7"
+        },
+        "trinh_tu": {
+          "page": 71,
+          "section": "3.8"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        2
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        36
+      ],
+      "plan_633_pdf_pages": [
+        30,
+        36
+      ],
+      "plan_code_warning": "Mã in trong phần chi tiết 633 khác cách ghi ở PL I. Dùng mã ở PL I và đối chiếu 387 PL V; không trích mã hoặc mệnh đề tranh chấp từ đoạn này."
+    },
+    {
+      "code": "1.001022",
+      "family": "nhan-cha-me-con",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        88,
+        104
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 88,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 89,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 92,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 92,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 92,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 92,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 92,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        2
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        39
+      ],
+      "plan_633_pdf_pages": [
+        37,
+        42
+      ],
+      "national_procedure": {
+        "evidence_id": "BTP-PL-163",
+        "pdf_pages": [
+          58,
+          68
+        ]
+      }
+    },
+    {
+      "code": "2.000779",
+      "family": null,
+      "split_use": "outside_domestic_scope",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        105,
+        121
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 105,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 106,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 109,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 109,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 109,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 109,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 109,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        2
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        41
+      ],
+      "plan_633_pdf_pages": [
+        43,
+        48
+      ]
+    },
+    {
+      "code": "1.000689",
+      "family": "nhan-cha-me-con",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        122,
+        151
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 122,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 124,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 126,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 127,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 127,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 127,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 127,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        2
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        44
+      ],
+      "plan_633_pdf_pages": [
+        49,
+        54
+      ],
+      "national_procedure": {
+        "evidence_id": "BTP-PL-163",
+        "pdf_pages": [
+          80,
+          94
+        ]
+      }
+    },
+    {
+      "code": "1.001695",
+      "family": null,
+      "split_use": "outside_domestic_scope",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        152,
+        182
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 152,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 154,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 157,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 157,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 157,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 157,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 158,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        2
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        47
+      ],
+      "plan_633_pdf_pages": [
+        55,
+        62
+      ]
+    },
+    {
+      "code": "1.004772",
+      "family": "dang-ky-khai-sinh",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        183,
+        204
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 183,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 184,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 187,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 188,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 188,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 188,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 188,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        3
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        49
+      ],
+      "plan_633_pdf_pages": [
+        63,
+        69
+      ],
+      "national_procedure": {
+        "evidence_id": "BTP-PL-163",
+        "pdf_pages": [
+          110,
+          120
+        ]
+      }
+    },
+    {
+      "code": "1.000893",
+      "family": null,
+      "split_use": "outside_domestic_scope",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        205,
+        236
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 205,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 207,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 210,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 210,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 210,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 210,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 210,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        3
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        52
+      ],
+      "plan_633_pdf_pages": [
+        70,
+        76
+      ]
+    },
+    {
+      "code": "1.000894",
+      "family": "dang-ky-ket-hon",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        237,
+        256
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 237,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 238,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 241,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 241,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 242,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 242,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 242,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        3
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        55
+      ],
+      "plan_633_pdf_pages": [
+        77,
+        81
+      ],
+      "national_procedure": {
+        "evidence_id": "BTP-PL-163",
+        "pdf_pages": [
+          132,
+          142
+        ]
+      }
+    },
+    {
+      "code": "2.000806",
+      "family": null,
+      "split_use": "outside_domestic_scope",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        257,
+        272
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 257,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 259,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 262,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 263,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 263,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 263,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 263,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        3
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        58
+      ],
+      "plan_633_pdf_pages": [
+        82,
+        88
+      ]
+    },
+    {
+      "code": "1.004746",
+      "family": "dang-ky-ket-hon",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        273,
+        287
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 273,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 275,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 277,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 278,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 278,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 278,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 278,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        3
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        60
+      ],
+      "plan_633_pdf_pages": [
+        89,
+        94
+      ],
+      "national_article": {
+        "evidence_id": "BTP-VBHN-401",
+        "locator": "Điều 24, 25, 27 (tr. 15–17)"
+      },
+      "national_procedure": {
+        "evidence_id": "BTP-PL-163",
+        "pdf_pages": [
+          155,
+          165
+        ]
+      }
+    },
+    {
+      "code": "2.000513",
+      "family": null,
+      "split_use": "outside_domestic_scope",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        288,
+        302
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 288,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 290,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 293,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 293,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 293,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 293,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 293,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        4
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        63
+      ],
+      "plan_633_pdf_pages": [
+        95,
+        100
+      ]
+    },
+    {
+      "code": "1.000656",
+      "family": "dang-ky-khai-tu",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        303,
+        316
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 303,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 305,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 307,
+          "section": "3.4"
+        },
+        "ket_qua": {
+          "page": 307,
+          "section": "3.5"
+        },
+        "noi_tiep_nhan": {
+          "page": 308,
+          "section": "3.6"
+        },
+        "phi_le_phi": {
+          "page": 308,
+          "section": "3.7"
+        },
+        "trinh_tu": {
+          "page": 308,
+          "section": "3.8"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        4
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        66
+      ],
+      "plan_633_pdf_pages": [
+        101,
+        107
+      ],
+      "national_article": {
+        "evidence_id": "BTP-VBHN-401",
+        "locator": "Điều 4–5 (tr. 5–6)"
+      },
+      "national_redesign": {
+        "evidence_id": "BTP-2163",
+        "document_part": "khai_tu",
+        "locator": "B.1–3, đoạn 20 trở đi; phương án theo QĐ 2163"
+      },
+      "national_procedure": {
+        "evidence_id": "BTP-PL-163",
+        "pdf_pages": [
+          177,
+          187
+        ]
+      }
+    },
+    {
+      "code": "1.001766",
+      "family": null,
+      "split_use": "outside_domestic_scope",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        317,
+        331
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 317,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 319,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 321,
+          "section": "3.4"
+        },
+        "ket_qua": {
+          "page": 321,
+          "section": "3.5"
+        },
+        "noi_tiep_nhan": {
+          "page": 321,
+          "section": "3.6"
+        },
+        "phi_le_phi": {
+          "page": 321,
+          "section": "3.7"
+        },
+        "trinh_tu": {
+          "page": 322,
+          "section": "3.8"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        4
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        69
+      ],
+      "plan_633_pdf_pages": [
+        108,
+        114
+      ]
+    },
+    {
+      "code": "1.005461",
+      "family": "dang-ky-khai-tu",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        332,
+        349
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 332,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 334,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 336,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 336,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 337,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 337,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 337,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        4
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        72
+      ],
+      "plan_633_pdf_pages": [
+        115,
+        121
+      ],
+      "plan_code_warning": "Mã in trong phần chi tiết 633 khác cách ghi ở PL I. Dùng mã ở PL I và đối chiếu 387 PL V; không trích mã hoặc mệnh đề tranh chấp từ đoạn này.",
+      "national_article": {
+        "evidence_id": "BTP-VBHN-401",
+        "locator": "Điều 24, 25, 28 (tr. 15–18)"
+      },
+      "national_procedure": {
+        "evidence_id": "BTP-PL-163",
+        "pdf_pages": [
+          199,
+          209
+        ]
+      }
+    },
+    {
+      "code": "2.000497",
+      "family": null,
+      "split_use": "outside_domestic_scope",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        350,
+        361
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 350,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 352,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 354,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 355,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 355,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 355,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 355,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        4
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        74
+      ],
+      "plan_633_pdf_pages": [
+        122,
+        127
+      ]
+    },
+    {
+      "code": "1.004837",
+      "family": "giam-ho",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        362,
+        378
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 362,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 364,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 366,
+          "section": "3.4"
+        },
+        "noi_tiep_nhan": {
+          "page": 366,
+          "section": "3.5"
+        },
+        "phi_le_phi": {
+          "page": 366,
+          "section": "3.6"
+        },
+        "ket_qua": {
+          "page": 366,
+          "section": "3.7"
+        },
+        "trinh_tu": {
+          "page": 367,
+          "section": "3.8"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        5
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        77
+      ],
+      "plan_633_pdf_pages": [
+        128,
+        134
+      ],
+      "national_procedure": {
+        "evidence_id": "BTP-PL-163",
+        "pdf_pages": [
+          221,
+          230
+        ]
+      }
+    },
+    {
+      "code": "1.001669",
+      "family": null,
+      "split_use": "outside_domestic_scope",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        379,
+        395
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 379,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 381,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 383,
+          "section": "3.5"
+        },
+        "noi_tiep_nhan": {
+          "page": 384,
+          "section": "3.6"
+        },
+        "phi_le_phi": {
+          "page": 384,
+          "section": "3.7"
+        },
+        "trinh_tu": {
+          "page": 384,
+          "section": "3.8"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        5
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        80
+      ],
+      "plan_633_pdf_pages": [
+        135,
+        140
+      ]
+    },
+    {
+      "code": "1.004845",
+      "family": "giam-ho",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        396,
+        411
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 396,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 398,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 400,
+          "section": "3.4"
+        },
+        "ket_qua": {
+          "page": 400,
+          "section": "3.5"
+        },
+        "noi_tiep_nhan": {
+          "page": 400,
+          "section": "3.6"
+        },
+        "phi_le_phi": {
+          "page": 400,
+          "section": "3.7"
+        },
+        "trinh_tu": {
+          "page": 400,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        5
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        83
+      ],
+      "plan_633_pdf_pages": [
+        141,
+        146
+      ],
+      "national_procedure": {
+        "evidence_id": "BTP-PL-163",
+        "pdf_pages": [
+          242,
+          251
+        ]
+      }
+    },
+    {
+      "code": "2.000756",
+      "family": null,
+      "split_use": "outside_domestic_scope",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        412,
+        428
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 412,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 414,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 416,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 416,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 416,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 417,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 417,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        5
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        86
+      ],
+      "plan_633_pdf_pages": [
+        147,
+        153
+      ]
+    },
+    {
+      "code": "3.000323",
+      "family": "giam-sat-giam-ho",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        429,
+        442
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 429,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 431,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 433,
+          "section": "3.4"
+        },
+        "noi_tiep_nhan": {
+          "page": 433,
+          "section": "3.5"
+        },
+        "phi_le_phi": {
+          "page": 433,
+          "section": "3.6"
+        },
+        "ket_qua": {
+          "page": 433,
+          "section": "3.7"
+        },
+        "trinh_tu": {
+          "page": 434,
+          "section": "3.8"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        5
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        89
+      ],
+      "plan_633_pdf_pages": [
+        154,
+        159
+      ],
+      "national_article": {
+        "evidence_id": "BTP-VBHN-401",
+        "locator": "Điều 28a–28b (tr. 18)"
+      },
+      "national_procedure": {
+        "evidence_id": "BTP-PL-163",
+        "pdf_pages": [
+          263,
+          273
+        ]
+      }
+    },
+    {
+      "code": "3.000322",
+      "family": "giam-sat-giam-ho",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        443,
+        456
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 443,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 445,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 447,
+          "section": "3.5"
+        },
+        "noi_tiep_nhan": {
+          "page": 447,
+          "section": "3.6"
+        },
+        "phi_le_phi": {
+          "page": 447,
+          "section": "3.7"
+        },
+        "ket_qua": {
+          "page": 448,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 448,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        6
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        92
+      ],
+      "plan_633_pdf_pages": [
+        160,
+        165
+      ],
+      "national_article": {
+        "evidence_id": "BTP-VBHN-401",
+        "locator": "Điều 28a, 28c (tr. 18–19)"
+      },
+      "national_procedure": {
+        "evidence_id": "BTP-PL-163",
+        "pdf_pages": [
+          274,
+          284
+        ]
+      }
+    },
+    {
+      "code": "1.004859",
+      "family": "cai-chinh-ho-tich",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        457,
+        474
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 457,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 459,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 461,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 461,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 461,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 462,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 462,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        6
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        94
+      ],
+      "plan_633_pdf_pages": [
+        166,
+        171
+      ],
+      "national_article": {
+        "evidence_id": "BTP-VBHN-401",
+        "locator": "Điều 7, 13 (tr. 6–7, 9)"
+      },
+      "national_procedure": {
+        "evidence_id": "BTP-PL-163",
+        "pdf_pages": [
+          285,
+          296
+        ]
+      }
+    },
+    {
+      "code": "2.000748",
+      "family": null,
+      "split_use": "outside_domestic_scope",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        475,
+        492
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 475,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 477,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 479,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 479,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 480,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 480,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 480,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        6
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        97
+      ],
+      "plan_633_pdf_pages": [
+        172,
+        177
+      ],
+      "plan_code_warning": "Mã in trong phần chi tiết 633 khác cách ghi ở PL I. Dùng mã ở PL I và đối chiếu 387 PL V; không trích mã hoặc mệnh đề tranh chấp từ đoạn này."
+    },
+    {
+      "code": "2.002189",
+      "family": null,
+      "split_use": "outside_domestic_scope",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        493,
+        510
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 493,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 495,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 497,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 497,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 497,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 498,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 498,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        6
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        100
+      ],
+      "plan_633_pdf_pages": [
+        178,
+        183
+      ]
+    },
+    {
+      "code": "2.000554",
+      "family": null,
+      "split_use": "outside_domestic_scope",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        511,
+        528
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 511,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 513,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 515,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 515,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 515,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 516,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 516,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        7
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        103
+      ],
+      "plan_633_pdf_pages": [
+        184,
+        189
+      ]
+    },
+    {
+      "code": "2.000547",
+      "family": null,
+      "split_use": "outside_domestic_scope",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        529,
+        562
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 529,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 531,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 533,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 533,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 533,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 533,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 534,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        7
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        106
+      ],
+      "plan_633_pdf_pages": [
+        190,
+        195
+      ]
+    },
+    {
+      "code": "1.003583",
+      "family": "dang-ky-khai-sinh",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        563,
+        581
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 563,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 565,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 566,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 566,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 567,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 567,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 567,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        7
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        109
+      ],
+      "plan_633_pdf_pages": [
+        196,
+        201
+      ],
+      "national_procedure": {
+        "evidence_id": "BTP-PL-163",
+        "pdf_pages": [
+          359,
+          364
+        ]
+      }
+    },
+    {
+      "code": "1.000593",
+      "family": "dang-ky-ket-hon",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        582,
+        595
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 582,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 584,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 585,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 585,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 585,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 585,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 585,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        7
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        111
+      ],
+      "plan_633_pdf_pages": [
+        202,
+        207
+      ],
+      "national_procedure": {
+        "evidence_id": "BTP-PL-163",
+        "pdf_pages": [
+          365,
+          370
+        ]
+      }
+    },
+    {
+      "code": "1.000419",
+      "family": "dang-ky-khai-tu",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        596,
+        608
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 596,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 598,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 599,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 599,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 599,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 599,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 599,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        7
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        113
+      ],
+      "plan_633_pdf_pages": [
+        208,
+        213
+      ],
+      "national_procedure": {
+        "evidence_id": "BTP-PL-163",
+        "pdf_pages": [
+          371,
+          376
+        ]
+      }
+    },
+    {
+      "code": "1.004873",
+      "family": "tinh-trang-hon-nhan",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        609,
+        625
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 609,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 611,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 615,
+          "section": "3.5"
+        },
+        "ket_qua": {
+          "page": 615,
+          "section": "3.6"
+        },
+        "noi_tiep_nhan": {
+          "page": 615,
+          "section": "3.7"
+        },
+        "phi_le_phi": {
+          "page": 615,
+          "section": "3.8"
+        },
+        "trinh_tu": {
+          "page": 616,
+          "section": "3.9"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        9
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        115
+      ],
+      "plan_633_pdf_pages": [
+        214,
+        220
+      ],
+      "national_article": {
+        "evidence_id": "BTP-VBHN-401",
+        "locator": "Điều 21–23 (tr. 13–15)"
+      },
+      "national_redesign": {
+        "evidence_id": "BTP-2163",
+        "document_part": "hon_nhan",
+        "locator": "B.1–3, đoạn 20 trở đi; phương án theo QĐ 2163"
+      },
+      "national_procedure": {
+        "evidence_id": "BTP-PL-163",
+        "pdf_pages": [
+          421,
+          432
+        ]
+      }
+    },
+    {
+      "code": "2.000635",
+      "family": "trich-luc",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        626,
+        638
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 626,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 627,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 630,
+          "section": "3.4"
+        },
+        "ket_qua": {
+          "page": 630,
+          "section": "3.5"
+        },
+        "noi_tiep_nhan": {
+          "page": 630,
+          "section": "3.6"
+        },
+        "phi_le_phi": {
+          "page": 630,
+          "section": "3.7"
+        },
+        "trinh_tu": {
+          "page": 630,
+          "section": "3.8"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        9
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        128
+      ],
+      "plan_633_pdf_pages": [
+        221,
+        225
+      ],
+      "national_procedure": {
+        "evidence_id": "BTP-PL-163",
+        "pdf_pages": [
+          433,
+          441
+        ]
+      }
+    },
+    {
+      "code": "2.002516",
+      "family": "xac-nhan-thong-tin-ho-tich",
+      "split_use": "validation",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-V",
+      "pdf_pages": [
+        639,
+        651
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 639,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 640,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 643,
+          "section": "3.4"
+        },
+        "ket_qua": {
+          "page": 643,
+          "section": "3.5"
+        },
+        "noi_tiep_nhan": {
+          "page": 643,
+          "section": "3.6"
+        },
+        "phi_le_phi": {
+          "page": 643,
+          "section": "3.7"
+        },
+        "trinh_tu": {
+          "page": 643,
+          "section": "3.8"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-163",
+        9
+      ],
+      "hanoi_catalog": [
+        "HN-PL-216",
+        130
+      ],
+      "plan_633_pdf_pages": [
+        226,
+        231
+      ]
+    },
+    {
+      "code": "2.000908",
+      "family": "cap-ban-sao-tu-so-goc",
+      "split_use": "reserve_near_holdout",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-PL-663",
+      "pdf_pages": [
+        65,
+        69
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 65,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 66,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 66,
+          "section": "3.4"
+        },
+        "noi_tiep_nhan": {
+          "page": 67,
+          "section": "3.5"
+        },
+        "phi_le_phi": {
+          "page": 67,
+          "section": "3.6"
+        },
+        "trinh_tu": {
+          "page": 67,
+          "section": "3.7"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-858",
+        1
+      ]
+    },
+    {
+      "code": "2.000884",
+      "family": "chung-thuc-chu-ky",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-PL-663",
+      "pdf_pages": [
+        70,
+        76
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 70,
+          "section": "3.1"
+        },
+        "dieu_kien": {
+          "page": 71,
+          "section": "3.2"
+        },
+        "ho_so": {
+          "page": 71,
+          "section": "3.3"
+        },
+        "thoi_han": {
+          "page": 72,
+          "section": "3.5"
+        },
+        "noi_tiep_nhan": {
+          "page": 72,
+          "section": "3.6"
+        },
+        "phi_le_phi": {
+          "page": 73,
+          "section": "3.7"
+        },
+        "trinh_tu": {
+          "page": 73,
+          "section": "3.8"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-858",
+        1
+      ],
+      "national_procedure": {
+        "evidence_id": "BTP-PL-858",
+        "pdf_pages": [
+          5,
+          8
+        ]
+      }
+    },
+    {
+      "code": "2.001008",
+      "family": "chung-thuc-chu-ky-nguoi-dich",
+      "split_use": "train_proposed",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-PL-663",
+      "pdf_pages": [
+        77,
+        82
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 77,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 78,
+          "section": "3.2"
+        },
+        "dieu_kien": {
+          "page": 79,
+          "section": "3.3"
+        },
+        "thoi_han": {
+          "page": 80,
+          "section": "3.4"
+        },
+        "noi_tiep_nhan": {
+          "page": 80,
+          "section": "3.5"
+        },
+        "phi_le_phi": {
+          "page": 80,
+          "section": "3.6"
+        },
+        "trinh_tu": {
+          "page": 80,
+          "section": "3.7"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-858",
+        1
+      ],
+      "national_portal_check": {
+        "url": "https://vpcp.dichvucong.gov.vn/p/home/dvc-tthc-thu-tuc-hanh-chinh-chi-tiet.html?ma_thu_tuc=3359",
+        "decision_seen": "858/QĐ-BTP",
+        "checked_on": "2026-12-02",
+        "use": "crosscheck_only"
+      },
+      "national_procedure": {
+        "evidence_id": "BTP-PL-858",
+        "pdf_pages": [
+          8,
+          11
+        ]
+      }
+    },
+    {
+      "code": "2.001035",
+      "family": "chung-thuc-giao-dich",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-PL-663",
+      "pdf_pages": [
+        83,
+        88
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 83,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 84,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 84,
+          "section": "3.4"
+        },
+        "noi_tiep_nhan": {
+          "page": 85,
+          "section": "3.5"
+        },
+        "phi_le_phi": {
+          "page": 85,
+          "section": "3.6"
+        },
+        "trinh_tu": {
+          "page": 85,
+          "section": "3.7"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-858",
+        2
+      ],
+      "national_procedure": {
+        "evidence_id": "BTP-PL-858",
+        "pdf_pages": [
+          11,
+          14
+        ]
+      }
+    },
+    {
+      "code": "2.001019",
+      "family": "chung-thuc-di-chuc",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-PL-663",
+      "pdf_pages": [
+        89,
+        93
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 89,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 89,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 90,
+          "section": "3.4"
+        },
+        "noi_tiep_nhan": {
+          "page": 90,
+          "section": "3.5"
+        },
+        "phi_le_phi": {
+          "page": 91,
+          "section": "3.6"
+        },
+        "trinh_tu": {
+          "page": 91,
+          "section": "3.7"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-858",
+        2
+      ],
+      "national_procedure": {
+        "evidence_id": "BTP-PL-858",
+        "pdf_pages": [
+          14,
+          16
+        ]
+      }
+    },
+    {
+      "code": "2.001016",
+      "family": "chung-thuc-tu-choi-di-san",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-PL-663",
+      "pdf_pages": [
+        94,
+        98
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 94,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 95,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 95,
+          "section": "3.4"
+        },
+        "noi_tiep_nhan": {
+          "page": 96,
+          "section": "3.5"
+        },
+        "phi_le_phi": {
+          "page": 96,
+          "section": "3.6"
+        },
+        "trinh_tu": {
+          "page": 96,
+          "section": "3.7"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-858",
+        2
+      ],
+      "national_procedure": {
+        "evidence_id": "BTP-PL-858",
+        "pdf_pages": [
+          16,
+          18
+        ]
+      }
+    },
+    {
+      "code": "2.001406",
+      "family": "chung-thuc-phan-chia-di-san",
+      "split_use": "train_proposed",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-PL-663",
+      "pdf_pages": [
+        99,
+        103
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 99,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 100,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 100,
+          "section": "3.4"
+        },
+        "noi_tiep_nhan": {
+          "page": 101,
+          "section": "3.5"
+        },
+        "phi_le_phi": {
+          "page": 101,
+          "section": "3.6"
+        },
+        "trinh_tu": {
+          "page": 101,
+          "section": "3.7"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-858",
+        2
+      ],
+      "national_portal_check": {
+        "url": "https://vpcp.dichvucong.gov.vn/p/home/dvc-tthc-thu-tuc-hanh-chinh-chi-tiet.html?ma_thu_tuc=4780",
+        "decision_seen": "858/QĐ-BTP",
+        "checked_on": "2026-12-02",
+        "use": "crosscheck_only"
+      },
+      "national_procedure": {
+        "evidence_id": "BTP-PL-858",
+        "pdf_pages": [
+          18,
+          21
+        ]
+      }
+    },
+    {
+      "code": "2.000913",
+      "family": "chung-thuc-giao-dich",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-PL-663",
+      "pdf_pages": [
+        104,
+        109
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 104,
+          "section": "3.1"
+        },
+        "dieu_kien": {
+          "page": 105,
+          "section": "3.2"
+        },
+        "ho_so": {
+          "page": 105,
+          "section": "3.3"
+        },
+        "thoi_han": {
+          "page": 106,
+          "section": "3.5"
+        },
+        "noi_tiep_nhan": {
+          "page": 106,
+          "section": "3.6"
+        },
+        "phi_le_phi": {
+          "page": 106,
+          "section": "3.7"
+        },
+        "trinh_tu": {
+          "page": 106,
+          "section": "3.8"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-858",
+        3
+      ],
+      "national_procedure": {
+        "evidence_id": "BTP-PL-858",
+        "pdf_pages": [
+          21,
+          24
+        ]
+      }
+    },
+    {
+      "code": "2.000927",
+      "family": "chung-thuc-giao-dich",
+      "split_use": "train",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-PL-663",
+      "pdf_pages": [
+        110,
+        114
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 110,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 111,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 111,
+          "section": "3.4"
+        },
+        "noi_tiep_nhan": {
+          "page": 111,
+          "section": "3.5"
+        },
+        "phi_le_phi": {
+          "page": 111,
+          "section": "3.6"
+        },
+        "trinh_tu": {
+          "page": 112,
+          "section": "3.7"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-858",
+        3
+      ],
+      "national_procedure": {
+        "evidence_id": "BTP-PL-858",
+        "pdf_pages": [
+          24,
+          26
+        ]
+      }
+    },
+    {
+      "code": "2.000942",
+      "family": "ban-sao-giao-dich-da-chung-thuc",
+      "split_use": "reserve_near_holdout",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-PL-663",
+      "pdf_pages": [
+        115,
+        119
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 115,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 116,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 116,
+          "section": "3.4"
+        },
+        "noi_tiep_nhan": {
+          "page": 116,
+          "section": "3.5"
+        },
+        "phi_le_phi": {
+          "page": 117,
+          "section": "3.6"
+        },
+        "trinh_tu": {
+          "page": 117,
+          "section": "3.7"
+        }
+      },
+      "national_catalog": [
+        "BTP-PL-858",
+        3
+      ],
+      "national_portal_check": {
+        "url": "https://vpcp.dichvucong.gov.vn/p/home/dvc-tthc-thu-tuc-hanh-chinh-chi-tiet.html?ma_thu_tuc=3113",
+        "decision_seen": "858/QĐ-BTP",
+        "checked_on": "2026-12-02",
+        "use": "crosscheck_only"
+      }
+    },
+    {
+      "code": "2.000815",
+      "family": "chung-thuc-ban-sao",
+      "split_use": "holdout",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-VII",
+      "pdf_pages": [
+        6,
+        10
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 6,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 7,
+          "section": "3.2"
+        },
+        "thoi_han": {
+          "page": 7,
+          "section": "3.4"
+        },
+        "noi_tiep_nhan": {
+          "page": 8,
+          "section": "3.5"
+        },
+        "phi_le_phi": {
+          "page": 8,
+          "section": "3.6"
+        },
+        "trinh_tu": {
+          "page": 8,
+          "section": "3.7"
+        }
+      }
+    },
+    {
+      "code": "2.000992",
+      "family": "chung-thuc-chu-ky-nguoi-dich",
+      "split_use": "train_proposed",
+      "authority": "UBND cấp xã",
+      "evidence_id": "HN-387-PL-VII",
+      "pdf_pages": [
+        16,
+        19
+      ],
+      "headings": {
+        "can_cu": {
+          "page": 16,
+          "section": "3.1"
+        },
+        "ho_so": {
+          "page": 17,
+          "section": "3.2"
+        },
+        "dieu_kien": {
+          "page": 17,
+          "section": "3.3"
+        },
+        "thoi_han": {
+          "page": 17,
+          "section": "3.5"
+        },
+        "noi_tiep_nhan": {
+          "page": 17,
+          "section": "3.6"
+        },
+        "phi_le_phi": {
+          "page": 17,
+          "section": "3.7"
+        },
+        "trinh_tu": {
+          "page": 18,
+          "section": "3.7"
+        }
+      },
+      "national_portal_check": {
+        "url": "https://vpcp.dichvucong.gov.vn/p/home/dvc-tthc-thu-tuc-hanh-chinh-chi-tiet.html?ma_thu_tuc=3304",
+        "decision_seen": "858/QĐ-BTP",
+        "checked_on": "2026-12-02",
+        "checked_at_utc": "2026-12-01T18:56:43+00:00",
+        "use": "crosscheck_only"
+      }
+    }
+  ],
+  "additional_scope_limits": {
+    "reference_only_840": "QĐ 840 ngày 12/06/2026 thay riêng hai mục cấp Sở của QĐ 387 PL II. Chờ đối chiếu chính văn trước khi soạn nội dung cấp Sở.",
+    "source_840": "https://hanoi.gov.vn/tin-so-nganh/phe-duyet-quy-trinh-noi-bo-quy-trinh-dien-tu-giai-quyet-thu-tuc-hanh-chinh-linh-vuc-ho-tich-4260615165319414.htm",
+    "fees": "Dùng biểu tại ngày hỏi, xét đối tượng, kênh và ngoại lệ. Mức phí tháng 2 trong PL 216 chỉ là dữ liệu theo phiên bản.",
+    "sensitive_variants": "Chỉ dùng thủ tục hành chính trong nước. Tách thủ tục chứng thực khỏi tư vấn quyền đất đai, xác định quyền thừa kế hoặc tranh chấp. Hai mã sao lục gần họ holdout được giữ ngoài train mới."
+  }
+}
