@@ -303,3 +303,4 @@ Khi lập báo cáo cuối, chuyển nhật ký này thành phụ lục khai bá
 - AI biên tập Markdown và chuẩn hóa tên tệp của bộ notebook trong `notebooks/`, giữ các số thứ tự hiện có, cập nhật liên kết trong tài liệu. Không đổi mã Python, đầu vào, checkpoint hay kết quả thí nghiệm; không chạy lại huấn luyện hoặc suy luận trên GPU.
 - AI chỉnh tham số giải mã greedy trong notebook hỏi thử để không kế thừa cấu hình lấy mẫu của Qwen. Không thay nhánh lấy mẫu cặp hiệu chuẩn, thư viện, checkpoint hoặc kết quả đã lưu.
 - AI đồng bộ mã và Markdown của notebook hỏi thử từ bản Kaggle do nhóm cung cấp, gồm hai cách hỏi về chứng thực chữ ký: chỉ nêu số quyết định và đưa đoạn nguồn vào câu hỏi. Không sao chép log, đầu ra hoặc metadata phiên Kaggle vào Git; không chạy inference hay đánh giá lại.
+- AI cập nhật ví dụ mức phí trong báo cáo theo ảnh đầu ra Kaggle do nhóm cung cấp: SFT trả lời 10.000 đồng/bản ở lượt demo riêng. Giữ bảng và số liệu của lượt so sánh tám câu, không gộp hai lượt.
