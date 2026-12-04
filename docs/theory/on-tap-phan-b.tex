@@ -1,0 +1,512 @@
+% Biên dịch hai lượt: xelatex -interaction=nonstopmode -halt-on-error on-tap-phan-b.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=24mm,bottom=22mm,left=21mm,right=21mm,headheight=15pt]{geometry}
+\usepackage{fontspec}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\IfFontExistsTF{Arial}{\setsansfont{Arial}}{\setsansfont{TeX Gyre Heros}}
+\usepackage{amsmath,amssymb,array,booktabs,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{17273B}
+\definecolor{accent}{HTML}{12605F}
+\definecolor{muted}{HTML}{4B5C6C}
+\usepackage[unicode,colorlinks,linkcolor=ink,urlcolor=accent]{hyperref}
+\hypersetup{pdftitle={Ôn tập Phần B - Đề tài 9},pdflang={vi-VN}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.18}
+\linespread{1.08}
+\raggedbottom
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted} ĐỀ TÀI 9 \quad / \quad ÔN TẬP PHẦN B}
+\fancyhead[R]{\small\sffamily\color{muted} 03.12.2026}
+\fancyfoot[R]{\small\sffamily\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PE}{\mathrm{PE}}
+\newcommand{\refpi}{\pi_{\mathrm{ref}}}
+\newcommand{\pd}{p_{\mathrm{data}}}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\Cov}{Cov}
+\DeclareMathOperator{\KL}{KL}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\img}{im}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\Attn}{Attn}
+\DeclareMathOperator{\softmax}{softmax}
+\DeclareMathOperator{\PPL}{PPL}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newenvironment{symbols}{\small\par\begin{tabular}{@{}L{.26\linewidth}@{\hspace{3mm}}L{\dimexpr .74\linewidth-3mm\relax}@{}}\toprule\textbf{Ký hiệu}&\textbf{Cách đọc và ý nghĩa}\\\midrule}{\\\bottomrule\end{tabular}\par\normalsize}
+\newcommand{\topic}[3]{\clearpage\phantomsection\label{#1}\pdfbookmark[1]{#2. #3}{#1}\noindent{\sffamily\large\bfseries\color{accent}#2\par}\vspace{1mm}{\sffamily\LARGE\bfseries\color{ink}#3\par}\vspace{2mm}}
+\newcommand{\cont}[2]{\clearpage{\sffamily\Large\bfseries\color{ink}#1 \quad #2\par}\vspace{2mm}}
+\newcommand{\step}[1]{\par\medskip{\sffamily\bfseries\color{accent}#1}\par\nobreak}
+\newcommand{\takeaway}[1]{\par\smallskip{\color{accent}\rule{\linewidth}{0.45pt}}\par\nobreak\textbf{Câu chốt khi trình bày.} #1\par}
+\newcommand{\entry}[3]{\hyperref[#1]{\textbf{#2}} & #3 & \pageref{#1}\\}
+\begin{document}
+
+\vspace*{10mm}
+{\sffamily\color{accent}\bfseries TÀI LIỆU ÔN VẤN ĐÁP \quad / \quad ĐỀ TÀI 9\par}
+\vspace{5mm}
+{\sffamily\bfseries\color{ink}\fontsize{35}{40}\selectfont Sáu chứng minh\\Phần B\par}
+\vspace{3mm}
+{\sffamily\Large Kiến trúc Transformer và tinh chỉnh\\mô hình ngôn ngữ\par}
+\vspace{5mm}
+Bản ôn cho ngày 03/12/2026. Nội dung bám đề gốc ngày 12/11/2026, 46 trang. Sáu câu nằm ở trang 18, phần sản phẩm D ở trang 19. Các bộ số trong bản ôn là \textbf{ví dụ minh họa}. Liên hệ phần D theo phạm vi trợ lý hỏi đáp thủ tục hành chính công của nhóm.
+
+\step{Tra nhanh}
+\begin{tabular}{@{}L{.095\linewidth}L{.77\linewidth}r@{}}
+\toprule
+Câu & Nội dung & Trang\\\midrule
+\entry{b1}{B.1}{Vì sao tích vô hướng cần chia cho \(\sqrt{d_k}\)?}
+\entry{b2}{B.2}{Tự chú ý đổi đầu ra thế nào khi đảo thứ tự token?}
+\entry{b3}{B.3}{Vì sao dịch vị trí tương đương quay từng cặp sin--cos?}
+\entry{b4}{B.4}{LoRA học bao nhiêu tham số và hợp nhất bằng cách nào?}
+\entry{b5}{B.5}{Từ reward và KL đến nghiệm tối ưu rồi đến loss DPO}
+\entry{b6}{B.6}{Cross-entropy, KL và perplexity theo token}
+\midrule
+\entry{oral}{Ôn}{Câu hỏi tự kiểm và tài liệu đối chiếu}
+\bottomrule
+\end{tabular}
+
+\step{Cách học trong hai lượt}
+Lượt đầu, đọc bảng ký hiệu và làm lại ví dụ số. Lượt sau, che phần chứng minh và tự nói theo ba ý \emph{giả thiết, bước biến đổi quyết định, kết luận}. Sau mỗi câu, tự giải thích nhóm dùng ý đó ở đâu trong D. Đọc kỹ B.5 và B.6 để phân biệt mục tiêu DPO với chỉ số dùng cho SFT.
+
+\step{Ký hiệu dùng chung}
+\(\R^d\) là không gian vector thực có \(d\) tọa độ, \(\R^{a\times b}\) là tập ma trận thực có \(a\) hàng và \(b\) cột. Ký hiệu \({}^\top\) là chuyển vị, \(I_n\) là ma trận đơn vị \(n\times n\), \(\sum\) là phép cộng theo chỉ số, \(\E\) là kỳ vọng và \(\Pr\) là xác suất. \(\log\) là logarit tự nhiên, \(\exp(u)=e^u\). Chỉ số dưới có nghĩa theo từng câu. Ví dụ, \(r\) là hạng ở B.4, reward ở B.5 được viết là \(R(x,y)\).
+
+\topic{b1}{B.1}{Tích vô hướng và hệ số chia tỷ lệ}
+\textbf{Cần chứng minh.} Khi toàn bộ \(2d_k\) tọa độ của \(q,k\) độc lập, mỗi tọa độ có kỳ vọng \(0\) và phương sai \(1\), tích vô hướng \(q^\top k\) có phương sai \(d_k\). Từ đó giải thích vì sao attention dùng \(1/\sqrt{d_k}\).
+
+\begin{symbols}
+\(q,k\in\R^{d_k}\) & Query và key của một đầu chú ý. Query biểu diễn thông tin vị trí đang tìm, key biểu diễn thông tin dùng để so khớp.\\
+\(d_k\ge 1,\ q_i,k_i\) & Số tọa độ mỗi vector và tọa độ thứ \(i\) của từng vector.\\
+\(q^\top k\) & Một điểm số vô hướng, bằng \(\sum_{i=1}^{d_k}q_i k_i\).\\
+\(\E[U],\ \Var(U)\) & Trung bình của biến ngẫu nhiên \(U\) và mức dao động bình phương quanh trung bình. \(\Var(U)=\E[U^2]-(\E[U])^2\).\\
+\(\Cov(U,V)\) & Hiệp phương sai \(\E[UV]-\E[U]\E[V]\). Độc lập và moment phù hợp cho \(\Cov=0\).\\
+\(Q,K,V\) & Các ma trận ghép query, key và value theo hàng. Value là nội dung được lấy trung bình có trọng số.
+\end{symbols}
+
+\step{Bước 1. Tính từng tích tọa độ}
+Đặt \(Z_i=q_i k_i\). Vì \(\Var(q_i)=1\) và \(\E[q_i]=0\), ta có \(\E[q_i^2]=1\). Tương tự \(\E[k_i^2]=1\). Độc lập cho phép tách kỳ vọng của tích.
+\[
+\E[Z_i]=\E[q_i]\E[k_i]=0,\qquad
+\E[Z_i^2]=\E[q_i^2]\E[k_i^2]=1.
+\]
+Do đó \(\Var(Z_i)=1-0^2=1\). Ta chỉ dùng các moment đã cho, nên có thể áp dụng với cả tọa độ rời rạc, chẳng hạn nhận \(\pm1\) với xác suất bằng nhau.
+
+\step{Bước 2. Cộng phương sai}
+Với \(i\ne j\), \(Z_i\) và \(Z_j\) phụ thuộc vào hai nhóm tọa độ rời nhau và độc lập. Các hiệp phương sai bằng \(0\), nên
+\[
+\Var(q^\top k)
+=\Var\!\left(\sum_{i=1}^{d_k}Z_i\right)
+=\sum_{i=1}^{d_k}\Var(Z_i)+2\sum_{i<j}\Cov(Z_i,Z_j)
+=\boxed{d_k}.
+\]
+
+\step{Bước 3. Chia theo độ lệch chuẩn}
+Độ lệch chuẩn là căn bậc hai của phương sai. Do \(\Var(cU)=c^2\Var(U)\) với \(c\) cố định,
+\[
+\Var\!\left(\frac{q^\top k}{\sqrt{d_k}}\right)=\frac{1}{d_k}\Var(q^\top k)=1.
+\]
+Chẳng hạn \(d_k=64\) thì độ lệch chuẩn của điểm thô trong mô hình giả thiết là \(8\). Chia cho \(8\) đưa độ lệch chuẩn về \(1\). Nếu chia cho \(64\), phương sai còn \(1/64\).
+
+\cont{B.1}{Softmax bão hòa như thế nào?}
+\step{Từ điểm số đến trọng số chú ý}
+Gọi \(z_j\) là điểm của key thứ \(j\) đối với một query, \(m\) là số key được phép nhìn, và \(s_j\) là trọng số sau softmax của key đó.
+\[
+s_j=\frac{e^{z_j}}{\sum_{a=1}^{m}e^{z_a}},\qquad s_j/s_i=e^{z_j-z_i}.
+\]
+Ghép mọi điểm thành \(QK^\top/\sqrt{d_k}\), lấy softmax theo từng hàng rồi nhân \(V\) để tạo đầu ra của attention.
+Nếu \(z_b\) vượt tất cả điểm còn lại ít nhất \(g\), thì \(s_b=1/(1+\sum_{j\ne b} e^{-(z_b-z_j)})\ge 1/(1+(m-1)e^{-g})\). Khi giữ \(m\) cố định và tăng \(g\), hàng trọng số dồn vào key \(b\). Cộng một hằng số chung vào mọi \(z_j\) giữ nguyên mọi hiệu điểm và trọng số.
+
+\step{Vì sao bão hòa làm tín hiệu gradient yếu?}
+Gọi \(\delta_{ij}\) là \(1\) nếu \(i=j\) và \(0\) nếu \(i\ne j\). Đạo hàm tử số \(e^{z_i}\) theo \(z_j\) là \(\delta_{ij}e^{z_i}\), còn đạo hàm mẫu số là \(e^{z_j}\). Quy tắc đạo hàm thương cho
+\[
+\frac{\partial s_i}{\partial z_j}=s_i(\delta_{ij}-s_j).
+\]
+Đạo hàm này đo mức thay đổi của trọng số \(s_i\) khi nhiễu nhẹ một điểm \(z_j\). Nếu \(s_b\) gần \(1\) và các trọng số khác gần \(0\), cả đạo hàm đường chéo \(s_i(1-s_i)\) và đạo hàm ngoài đường chéo \(-s_i s_j\) gần \(0\). Đây là nhận xét về softmax trên hàng điểm chú ý. Mức bão hòa thực tế phụ thuộc vào chênh lệch điểm của từng hàng và giả thiết độc lập là mô hình lý giải cho thang điểm.
+
+\step{Ví dụ minh họa}
+Với \(d_k=64\), giả sử một hàng có hai điểm thô \((8,0)\). Trọng số của key đầu là \(1/(1+e^{-8})\approx0{,}9997\). Sau khi chia cả hàng cho \(8\), điểm là \((1,0)\) và trọng số đầu là \(1/(1+e^{-1})\approx0{,}7311\).
+
+\step{Liên hệ sản phẩm D}
+Trong D.3, mô hình nền của pilot dùng attention để trộn biểu diễn giữa các vị trí. B.1 giải thích thang điểm theo \(d_k\) của \emph{mỗi đầu}. QLoRA cập nhật các phép chiếu được chọn. Hệ số chia tỷ lệ thuộc kiến trúc mô hình. Độ đúng của thông tin về hồ sơ và trích dẫn được đánh giá bằng đối chiếu nguồn trong D.5.
+
+\takeaway{Mỗi tích \(q_i k_i\) có phương sai \(1\), các hiệp phương sai bằng \(0\), nên tổng có phương sai \(d_k\). Chia cho \(\sqrt{d_k}\) đưa phương sai về \(1\) dưới giả thiết và thu nhỏ chênh lệch điểm trước softmax.}
+
+\topic{b2}{B.2}{Đẳng biến hoán vị của tự chú ý}
+\textbf{Cần chứng minh.} Với self-attention không mã hóa vị trí, không mặt nạ, cùng trọng số chiếu cho mọi token, \(\Attn(PX)=P\Attn(X)\) với mọi hoán vị \(P\). Từ \emph{đẳng biến} nghĩa là đầu ra đổi thứ tự theo đúng phép đổi của đầu vào.
+
+\begin{symbols}
+\(n,\ d_{\mathrm{model}}\) & Số token và số đặc trưng mỗi token. Mỗi hàng của \(X\in\R^{n\times d_{\mathrm{model}}}\) ứng với một vị trí.\\
+\(P,\ \tau\) & \(P\in\R^{n\times n}\) có đúng một số \(1\) ở mỗi hàng và cột. Hàng mới \(i\) lấy hàng cũ \(\tau(i)\). \(P^\top P=I_n\).\\
+\(W_Q,W_K,W_V\) & Hai ma trận đầu có kích thước \(d_{\mathrm{model}}\times d_k\), ma trận cuối có kích thước \(d_{\mathrm{model}}\times d_v\). \(d_v\) là chiều value.\\
+\(Q,K,V\) & \(XW_Q,XW_K,XW_V\). \(Q,K\) có shape \(n\times d_k\), \(V\) có shape \(n\times d_v\).\\
+\(S,\ T,\ O\) & \(S=QK^\top/\sqrt{d_k}\) là điểm \(n\times n\). \(T=\softmax_{\rm row}(S)\) là trọng số \(n\times n\). \(O=TV\) là đầu ra \(n\times d_v\).
+\end{symbols}
+
+\step{Bước 1. Theo dấu hoán vị qua các phép chiếu}
+Với đầu vào \(PX\), ta có \(Q'=(PX)W_Q=P(XW_Q)=PQ\). Tương tự \(K'=PK\), \(V'=PV\). Dấu phẩy đánh dấu đại lượng sau khi đổi thứ tự. Dùng \((PK)^\top=K^\top P^\top\), ta có
+\[
+S'=\frac{(PQ)(PK)^\top}{\sqrt{d_k}}=PSP^\top .
+\]
+Hàng của \(S\) là query và cột là key. Khi đảo token phải đổi cả hàng lẫn cột.
+
+\step{Bước 2. Kiểm tra softmax theo hàng}
+Tại ô \((i,j)\), điểm mới bằng \(S_{\tau(i),\tau(j)}\). Softmax hàng mới cho
+\[
+T'_{ij}=\frac{\exp S_{\tau(i),\tau(j)}}{\sum_{a=1}^{n}\exp S_{\tau(i),\tau(a)}}
+=\frac{\exp S_{\tau(i),\tau(j)}}{\sum_{b=1}^{n}\exp S_{\tau(i),b}}
+=T_{\tau(i),\tau(j)}.
+\]
+Mẫu số bằng nhau vì \(a\mapsto\tau(a)\) đi qua đủ \(n\) cột đúng một lần. Vậy \(T'=PTP^\top\).
+
+\step{Bước 3. Nhân value đã được đổi thứ tự}
+\[
+\Attn(PX)=T'V'=(PTP^\top)(PV)=PT(P^\top P)V=PTV=P\Attn(X).
+\]
+Với nhiều đầu, mỗi đầu đổi hàng theo cùng \(P\). Ghép theo cột và chiếu đầu ra bằng cùng một ma trận trên mọi hàng vẫn bảo toàn phép đổi hàng này.
+
+\cont{B.2}{Mặt nạ nhân quả và vị trí}
+\step{Ví dụ minh họa và phản ví dụ}
+Cho hai token vô hướng \(X=(0,2)^\top\). Với \(W_Q=W_K=W_V=1\) và không mask, ma trận điểm có ba số \(0\) và \(S_{22}=4\). Hai đầu ra theo hàng là \(1\) và \(2e^4/(1+e^4)\). Nếu \(P\) đổi hai vị trí, số \(4\) chuyển sang ô \((1,1)\) và hai đầu ra đổi chỗ.
+
+Để tính tay phản ví dụ, giữ \(X\) nhưng lấy \(W_Q=W_K=0\) và \(W_V=1\) để mọi điểm thô đều bằng \(0\). Với causal mask (mặt nạ nhân quả), vị trí \(i\) nhìn các vị trí \(j\le i\). Ta cộng \(M_{ij}=-\infty\) nếu \(j>i\) và \(0\) nếu \(j\le i\). Vì \(e^{-\infty}=0\), ta có
+\[
+M=\begin{pmatrix}0&-\infty\\0&0\end{pmatrix},
+\qquad T_M=\begin{pmatrix}1&0\\1/2&1/2\end{pmatrix}.
+\]
+Tại vị trí đầu chỉ còn một key có trọng số \(1\), hàng hai lấy trung bình hai value. Giữ nguyên mặt nạ khi đổi token,
+\[
+\Attn_M(X)=\binom{0}{1},\qquad
+\Attn_M(PX)=\binom{2}{1},\qquad
+P\Attn_M(X)=\binom{1}{0}.
+\]
+Hai cột cuối khác nhau. Quan hệ khi \emph{cùng đổi chỉ số của mặt nạ} là \(\Attn_{PMP^\top}(PX)=P\Attn_M(X)\) nếu mọi hàng có ít nhất một key hợp lệ. Với phần tử \(-\infty\), \(PMP^\top\) là ký hiệu cho phép đổi chỉ số hàng và cột.
+
+\step{Nếu dùng bảng mã hóa vị trí cộng vào token}
+Gọi \(E\in\R^{n\times d_{\mathrm{model}}}\) là bảng vị trí, còn \(\E\) là ký hiệu kỳ vọng. Đổi nội dung token rồi gắn lại theo vị trí cho \(PX+E\). Hoán vị toàn bộ biểu diễn cũ cho \(P(X+E)=PX+PE\). Hai đầu vào này nhìn chung khác nhau vì bảng vị trí gắn với các ô của chuỗi.
+
+\step{Liên hệ sản phẩm D}
+Trong SFT ở D.3 và khi tính log-xác suất ở D.4, mô hình dự đoán token đích dựa trên phần ngữ cảnh đứng trước nó. Ví dụ minh họa, đổi chỗ cụm \emph{trước khi nộp} và \emph{sau khi nộp} có thể đổi nghĩa câu hỏi. Thứ tự token và mẫu định dạng hội thoại (chat template) cần được giữ nhất quán khi tính log-xác suất. Causal mask quyết định \emph{vị trí nào được nhìn}. Mặt nạ nhãn quyết định \emph{vị trí nào được tính loss}.
+
+\takeaway{Phải hoán vị cả hàng query lẫn cột key. Softmax theo hàng đi qua hai phép đổi chỉ số, rồi \(P^\top P=I_n\) khi nhân với value. Mặt nạ nhân quả cố định tạo phản ví dụ.}
+
+
+\topic{b3}{B.3}{Dịch vị trí bằng ma trận khối quay}
+\textbf{Cần chứng minh.} Với từng cặp \(\PE(p)_{2i}=\sin(p\omega_i)\) và \(\PE(p)_{2i+1}=\cos(p\omega_i)\), tìm một ma trận \(M_\Delta\) sao cho \(\PE(p+\Delta)=M_\Delta\PE(p)\) với mọi \(p\). Khi đã cố định hệ tần số, ma trận chỉ phụ thuộc độ dịch \(\Delta\).
+
+\begin{symbols}
+\(p,\ \Delta,\ p+\Delta\) & Vị trí ban đầu, số vị trí dịch đi, vị trí mới. \(\Delta<0\) là dịch ngược chiều đánh số.\\
+\(m,\ i,\ \omega_i\) & Số cặp, chỉ số cặp \(i=0,\ldots,m-1\), và tần số góc cố định của cặp \(i\). \(\omega_i\) dùng đơn vị radian trên mỗi vị trí.\\
+\(\sin,\ \cos,\ u_i(p)\) & Hai hàm lượng giác và vector cột \(u_i(p)=(\sin(p\omega_i),\cos(p\omega_i))^\top\).\\
+\(\PE(p)\in\R^{2m}\) & Vector cột ghép \(m\) cặp. Tọa độ \(2i,2i+1\) thuộc cùng một tần số.\\
+\(M_{\Delta,i},\ M_\Delta\) & Khối \(2\times2\) cho cặp \(i\) và ma trận \(2m\times2m\) cho toàn bộ vector. \(\diag(\cdots)\) đặt các khối lên đường chéo, các khối còn lại bằng \(0\).
+\end{symbols}
+
+\step{Bước 1. Một độ dịch vị trí là một độ dịch góc}
+Đặt \(a=p\omega_i\), \(b=\Delta\omega_i\), khi đó \((p+\Delta)\omega_i=a+b\). Công thức cộng góc cho
+\[
+\begin{aligned}
+\sin(a+b)&=(\cos b)\sin a+(\sin b)\cos a,\\
+\cos(a+b)&=(-\sin b)\sin a+(\cos b)\cos a.
+\end{aligned}
+\]
+Mỗi dòng là tổ hợp tuyến tính của \(\sin a,\cos a\). Đọc hệ số theo đúng thứ tự \((\sin,\cos)\) cho
+\[
+u_i(p+\Delta)
+=\underbrace{\begin{pmatrix}\cos b&\sin b\\-\sin b&\cos b\end{pmatrix}}_{M_{\Delta,i}}
+\,u_i(p).
+\]
+Hai cột có chuẩn \(1\), vuông góc và định thức bằng \(\cos^2 b+\sin^2 b=1\). Đây là phép quay góc \(-b\) trong hệ tọa độ chuẩn khi viết \(\sin\) trước, \(\cos\) sau.
+
+\step{Bước 2. Ghép các cặp}
+Lấy \(M_\Delta=\diag(M_{\Delta,0},\ldots,M_{\Delta,m-1})\). Mỗi khối tác động đúng lên cặp của nó. Ghép \(m\) kết quả vừa chứng minh ta được \(\boxed{\PE(p+\Delta)=M_\Delta\PE(p)}\). Mọi hệ số của mỗi khối chỉ chứa \(\Delta\omega_i\). Trong Transformer gốc, \(\omega_i=10000^{-2i/d_{\mathrm{model}}}\), với \(d_{\mathrm{model}}=2m\) trong thiết lập này.
+
+\cont{B.3}{Ví dụ quay và liên hệ RoPE}
+\step{Ví dụ minh họa có thể kiểm bằng tay}
+Chọn một cặp với \(\omega_0=\pi/2\) (ở đây \(\pi\) là hằng số góc), \(p=1\) và \(\Delta=1\). Khi đó
+\[
+u_0(1)=\binom{1}{0},\qquad
+M_{1,0}=\begin{pmatrix}0&1\\-1&0\end{pmatrix},\qquad
+M_{1,0}u_0(1)=\binom{0}{-1}=u_0(2).
+\]
+Cách kiểm dấu nhanh là lấy \(p=0\) để \(u_i(0)=(0,1)^\top\). Nhân ma trận ra đúng cột hai \((\sin b,\cos b)^\top\).
+
+\step{Nếu số chiều lẻ thì điều gì xảy ra?}
+Chứng minh chính cần đủ cặp. Ví dụ một chiều chỉ giữ \(\sin(p)\). Tại \(p=0,\Delta=1\), bất kỳ ma trận \(1\times1\) nào nhân với \(\sin(0)=0\) cũng cho \(0\), trong khi \(\sin(1)\ne0\). Ở số chiều lẻ lớn hơn, tọa độ cuối thiếu hàm cos cùng tần số. Với các tần số Transformer phân biệt và đủ vị trí, cos bị thiếu độc lập tuyến tính với các hàm còn lại. Vì thế tọa độ cuối chỉ dịch được bằng ma trận cố định nếu hệ số \(\sin(\Delta\omega_{\rm cuối})=0\). Bản chứng minh độc lập của nhóm có lập luận Vandermonde cho điều kiện này.
+
+\step{Liên hệ sản phẩm D}
+Phép quay cho thấy cùng một độ lệch vị trí có thể được mô tả bằng cùng một phép biến đổi. A.1 dùng PE sin--cos cộng vào embedding. Qwen2.5 trong pilot D.3 dùng mã hóa vị trí quay (RoPE), áp dụng phép quay vào query và key trong attention.
+
+Để thấy mối liên hệ về mặt toán, viết \(U_p\) là ma trận quay RoPE ở vị trí \(p\). Với hệ tần số cố định, \(U_p^\top=U_{-p}\) và \(U_a U_b=U_{a+b}\). Nếu \(q,k\) chưa quay ở vị trí \(p,s\) thì tích điểm sau quay là
+\[
+(U_pq)^\top(U_sk)=q^\top U_p^\top U_s k=q^\top U_{s-p}k .
+\]
+Phần vị trí trong tích điểm xuất hiện qua độ lệch \(s-p\). Các vector nội dung \(q,k\) vẫn do mô hình tạo. Trong D, ý nghĩa của B.3 là giải thích cơ chế biểu diễn vị trí có sẵn trong kiến trúc nền. Khả năng hiểu thứ tự nội dung và trả lời đúng vẫn cần đánh giá trên câu hỏi thực.
+
+\takeaway{Đặt \(a=p\omega_i,\ b=\Delta\omega_i\). Công thức cộng góc cho hai hàng của khối, rồi ghép các khối trên đường chéo. \(p\) chỉ nằm trong vector đầu vào.}
+
+\topic{b4}{B.4}{LoRA: khởi tạo, hạng và số tham số}
+\textbf{Cần chứng minh.} Với \(W'=W+(\alpha/r)BA\), cần chỉ ra bốn ý: khởi tạo \(B=0\) giữ nguyên lớp gốc, hạng của \(BA\) tối đa \(r\), chỉ học \(r(d+k)\) tham số, và sau hợp nhất dùng một phép chiếu như lớp gốc.
+
+\begin{symbols}
+\(h\in\R^k,\ W\in\R^{d\times k}\) & Đầu vào cột \(h\) có \(k\) chiều, lớp gốc \(Wh\) có \(d\) chiều. \(W\) được đóng băng.\\
+\(r,\ A\in\R^{r\times k},\ B\in\R^{d\times r}\) & \(r\) là số chiều trung gian của nhánh LoRA. \(A\) đưa \(k\) chiều xuống \(r\), \(B\) đưa \(r\) chiều lên \(d\).\\
+\(\alpha,\ \Delta W,\ W'\) & \(\alpha\) là hệ số cố định. \(\Delta W=(\alpha/r)BA\) là phần cập nhật cùng kích thước với \(W\). \(W'\) là trọng số sau hợp nhất.\\
+\(\img(T),\ \rank(T)\) & \(\img(T)\) là tập đầu ra có thể có qua ma trận \(T\). Hạng là số chiều của tập đó, tương đương số cột độc lập tối đa.
+\end{symbols}
+
+\step{Ý 1. Khởi tạo giữ đầu ra gốc}
+Phần tử hàng \(i\), cột \(j\) của \(BA\) là \((BA)_{ij}=\sum_{a=1}^r B_{ia}A_{aj}\). Mỗi số hạng bằng \(0\) khi \(B=0\), bất kể các giá trị của \(A\). Suy ra \(BA=0\), \(W'=W\). LoRA thường khởi tạo \(A\) ngẫu nhiên và \(B\) bằng \(0\), nhờ đó nhánh LoRA ban đầu cho đầu ra \(0\) nhưng vẫn có thể học qua \(B\) vì \(Ah\) nói chung khác \(0\).
+
+\step{Ý 2. Phần cập nhật qua một không gian \(r\) chiều}
+Với mọi \(h\), \(BAh=B(Ah)\) thuộc \(\img(B)\). Tập \(\img(B)\) do \(r\) cột của \(B\) sinh nên có số chiều tối đa \(r\). Vì vậy
+\[
+\rank(BA)=\dim\img(BA)\le\dim\img(B)\le r.
+\]
+Ở đây \(\dim\) là số chiều. \(W'\) còn chứa \(W\), nên \(W'\) có thể vẫn có hạng đầy đủ.
+
+\step{Ý 3. Đếm số ô được học}
+\(A\) có \(rk\) ô và \(B\) có \(dr\) ô. Số tham số LoRA là \(rk+dr=r(d+k)\), so với \(dk\) khi học toàn bộ \(W\). Ta giả sử bias (số hạng cộng) nếu có thì giữ cố định. Với \(r<dk/(d+k)\), số tham số học thực sự giảm. Trọng số gốc vẫn cần để tính \(Wh\).
+
+\cont{B.4}{Hợp nhất và QLoRA cho D.3}
+\step{Ý 4. Tính một lần trước khi suy luận}
+Với adapter đã cố định và chế độ đánh giá xác định, tính \(\Delta W\) một lần. Tính kết hợp và phân phối của phép nhân ma trận cho
+\[
+Wh+\frac{\alpha}{r}B(Ah)=
+\left(W+\frac{\alpha}{r}BA\right)h=W'h.
+\]
+Nếu có bias cố định, cộng cùng một vector bias ở hai vế. Sau hợp nhất, \(W'\) có đúng kích thước \(d\times k\) của \(W\), nên phép chiếu đặc cho mỗi đầu vào vẫn dùng \(dk\) phép nhân và \(d(k-1)\) phép cộng, chưa tính bias. Trước hợp nhất cần thêm hai phép chiếu \(Ah\) và \(B(Ah)\). Kết luận là về số phép tính sau hợp nhất trong cùng cách thực thi. Với lượng tử hóa, độ chính xác số và độ trễ còn phụ thuộc cách lưu, tái lượng tử hóa và kernel, tức chương trình thực hiện phép tính.
+
+\step{Ví dụ minh họa LoRA hạng \(1\)}
+Chọn \(d=2,k=3,r=1,\alpha=2\), \(A=(1,0,2)\), \(B=(1,-1)^\top\), \(h=(1,2,3)^\top\). Tổng số tham số học là \(5\). Ta có
+\[
+BA=\begin{pmatrix}1&0&2\\-1&0&-2\end{pmatrix},\qquad
+Ah=7,\qquad
+2B(Ah)=\binom{14}{-14}=(2BA)h.
+\]
+Hai hàng của \(BA\) đối nhau, nên ma trận có hạng \(1\). Với \(B=0\) ở lúc khởi tạo, cả hai cách tính phần cập nhật đều cho vector \(0\).
+
+\step{Liên hệ sản phẩm D}
+D.3 dùng QLoRA trong pilot Qwen2.5-1.5B-Instruct. Trọng số nền được lượng tử hóa 4 bit trong cấu hình pilot, còn adapter LoRA ở các phép chiếu query và value được học. Theo kích thước đã đối chiếu trong C.3, mỗi khối có \(W_Q\) kích thước \(1536\times1536\), \(W_V\) kích thước \(256\times1536\). Với 28 khối, số tham số adapter là
+\[
+28r\big[(1536+1536)+(256+1536)\big]=136\,192r.
+\]
+Ví dụ với \(r=16\), có \(2\,179\,072\) tham số học ở các ma trận LoRA Q/V. Tăng \(r\) tăng số tham số đó tuyến tính. \(\alpha/r\) điều chỉnh thang của phần cập nhật. Rank, \(\alpha\), tốc độ học và epoch chọn theo validation. Bộ nhớ GPU còn gồm trọng số nền, trạng thái tối ưu, gradient và activation, tức các giá trị trung gian cần cho tính toán. Cần đo hiệu năng thực tế nếu nhóm đổi cách phục vụ hay hợp nhất.
+
+\takeaway{\(B=0\) thì cập nhật bằng \(0\). Mọi đầu ra của \(BA\) nằm trong không gian do \(r\) cột của \(B\) sinh. Đếm ô \(A,B\) được \(r(d+k)\). Tính \(W'\) một lần cho một phép chiếu khi suy luận.}
+
+
+\topic{b5}{B.5}{Từ reward và KL đến nghiệm tối ưu}
+\textbf{Cần chứng minh.} Giải bài toán cực đại kỳ vọng reward có phạt KL. Sau đó dùng mô hình ưu tiên Bradley--Terry để suy ra hàm mất mát DPO.
+
+\begin{symbols}
+\(x,\ y,\ \mathcal Y_x\) & Câu hỏi cố định, một câu trả lời hoàn chỉnh và tập câu trả lời có thể xét cho \(x\).\\
+\(\pi(y\mid x),\ \pi(\cdot\mid x)\) & Xác suất của riêng \(y\) khi biết \(x\) và cả phân phối khi cho \(y\) chạy. \(\pi\) là chính sách, tức phân phối mà mô hình dùng để sinh đáp án.\\
+\(\refpi(y\mid x),\ q_y\) & Xác suất theo chính sách tham chiếu cố định. \(q_y\) là ký hiệu viết tắt của nó khi đã cố định \(x\).\\
+\(R(x,y),\ R_y\) & Reward (điểm chất lượng) của cặp \(x,y\). Đề gốc ký hiệu \(r(x,y)\). \(R_y=R(x,y)\).\\
+\(\beta>0,\ \KL(\pi\|\refpi)\) & Hệ số phạt và độ phân kỳ Kullback--Leibler theo chiều từ \(\pi\) đến \(\refpi\). Khi viết \(\|\), phân phối trước là phân phối dùng để lấy kỳ vọng.\\
+\(S_x,\ Z(x),\ \pi^*\) & Hỗ trợ \(S_x=\{y:q_y>0\}\), hằng số chuẩn hóa \(Z(x)\) và phân phối tối ưu \(\pi^*\).
+\end{symbols}
+
+\step{Bước 1. Viết thành tổng để thấy ta tối ưu cái gì}
+Với \(x\) cố định, đặt \(\pi_y=\pi(y\mid x)\). Ký hiệu \(y\sim\pi(\cdot\mid x)\) nghĩa là lấy mẫu câu trả lời theo \(\pi\). Tối đa hóa theo \(\pi\) nghĩa là tìm các trọng số \(\pi_y\ge0\), tổng bằng \(1\), sao cho
+\[
+J_x(\pi)=
+\underbrace{\sum_{y\in S_x}\pi_yR_y}_{\text{kỳ vọng reward}}
+-\beta\underbrace{\sum_{y\in S_x:\,\pi_y>0}\pi_y\log\frac{\pi_y}{q_y}}_{\KL(\pi\|\refpi)}
+\]
+lớn nhất. Giả sử \(\mathcal Y_x\) hữu hạn, không rỗng, và reward hữu hạn. Nếu \(\pi_y>0\) ở nơi \(q_y=0\), KL là \(+\infty\), nên \(J_x=-\infty\). Khi \(\pi_y=0\), dùng quy ước đóng góp của ô đó trong KL bằng \(0\). Vì vậy chỉ cần tối ưu trên phân phối có hỗ trợ nằm trong \(S_x\).
+
+\step{Bước 2. Tạo ứng viên bằng nhân trọng số rồi chuẩn hóa}
+Trong \(J_x\), gộp \(R_y-\beta\log(\pi_y/q_y)\) thành \(-\beta\log[\pi_y/(q_y e^{R_y/\beta})]\). Mẫu số trong log gợi ý ứng viên: lấy xác suất nền \(q_y\), nhân với \(e^{R_y/\beta}\) để ưu tiên reward cao, rồi chia cho tổng \(Z(x)\) để thu được phân phối.
+\[
+Z(x)=\sum_{y\in S_x}q_y e^{R_y/\beta},
+\qquad
+\boxed{\pi_y^*=\frac{q_y e^{R_y/\beta}}{Z(x)}}\quad(y\in S_x).
+\]
+Từng tử số dương và hữu hạn trên \(S_x\), nên \(0<Z(x)<\infty\). Các xác suất cộng thành \(1\), còn ngoài \(S_x\) ta đặt \(\pi_y^*=0\).
+
+\cont{B.5}{Vì sao nghiệm tối ưu là duy nhất?}
+\step{Bước 3. Dùng ứng viên để viết lại mục tiêu}
+Lấy log của công thức ứng viên cho \(\log\pi_y^*=\log q_y+R_y/\beta-\log Z(x)\). Thay trực tiếp vào \(\KL(\pi\|\pi^*)\), với tổng chứa log chỉ chạy trên \(\pi_y>0\):
+\begin{align*}
+\beta\KL(\pi\|\pi^*)
+&=\beta\sum_{\pi_y>0}\pi_y\big(\log\pi_y-\log\pi_y^*\big)\\
+&=\beta\sum_{\pi_y>0}\pi_y\log(\pi_y/q_y)
+  -\sum_y\pi_yR_y+\beta\log Z(x)\\
+&=\beta\log Z(x)-J_x(\pi).
+\end{align*}
+Ở dòng giữa, \(\beta\log Z(x)\) tách ra do \(\sum_y\pi_y=1\). Vậy \(J_x(\pi)=\beta\log Z(x)-\beta\KL(\pi\|\pi^*)\).
+
+\step{Bước 4. Xét dấu bằng của KL}
+Với \(t>0\), \(-\log t\ge 1-t\), dấu bằng chỉ khi \(t=1\). Có thể kiểm bằng cách lấy đạo hàm hai vế sau khi chuyển về hàm \(-\log t-1+t\), đạt cực tiểu \(0\) tại \(t=1\). Dùng \(t=\pi_y^*/\pi_y\) trên \(T=\{y:\pi_y>0\}\) cho
+\[
+\KL(\pi\|\pi^*)\ge\sum_{y\in T}(\pi_y-\pi_y^*)
+=1-\sum_{y\in T}\pi_y^*\ge0.
+\]
+Dấu bằng yêu cầu vừa \(\pi_y=\pi_y^*\) trên \(T\), vừa \(\pi^*\) gán tổng xác suất \(0\) ngoài \(T\). Do đó KL bằng \(0\) đúng khi \(\pi=\pi^*\), kể cả khi kiểm tra phân phối nằm trên biên có xác suất \(0\). Vì \(\beta>0\), cực đại là \(\beta\log Z(x)\) và chỉ đạt ở \(\pi^*\).
+
+\step{Ví dụ minh họa và miền áp dụng}
+Với hai đáp án, \(q_1=q_2=1/2\), \(R_1=\log 3\), \(R_2=0\), \(\beta=1\), các tử số là \(3/2\) và \(1/2\). Chia cho \(Z=2\) được \(\pi^*=(3/4,1/4)\). Với \(\beta=2\), tử số tỉ lệ \(\sqrt{3}:1\), gần tỉ lệ tham chiếu \(1:1\) hơn. Nếu reward hằng trên \(S_x\), cùng một thừa số mũ triệt tiêu, nên \(\pi^*=\refpi\) với mọi \(\beta>0\).
+
+Khi tập câu trả lời đếm được, reward bị chặn trên và dưới trên \(S_x\) là một điều kiện đủ cho \(0<Z(x)<\infty\) và kỳ vọng reward hữu hạn. Nếu reward không bị chặn, phải kiểm tính hữu hạn của tổng chuẩn hóa và tính xác định của mục tiêu trước khi dùng phép biến đổi.
+
+\cont{B.5}{Từ nhãn so sánh đến DPO loss}
+\begin{symbols}
+\(y_w,\ y_l,\ \succ\) & Hai đáp án \emph{cùng câu hỏi} \(x\). \(w\) là đáp án được ưu tiên (winner), \(l\) là đáp án còn lại. \(\succ\) nghĩa là được ưu tiên hơn.\\
+\(\sigma(z)=1/(1+e^{-z})\) & Sigmoid biến một điểm \(z\) trên trục số thực thành số trong khoảng \((0,1)\).\\
+\(\pi_\theta,\ \theta,\ z_\theta\) & Chính sách đang huấn luyện, các tham số học và điểm đưa vào sigmoid (logit ưu tiên).\\
+\(\mathcal D,\ \mathcal L_{\rm DPO}\) & Tập các bộ ba đã gán thứ tự \((x,y_w,y_l)\) và mất mát trung bình trên các cặp.
+\end{symbols}
+
+\step{Bước 5. Viết xác suất ưu tiên theo chênh lệch reward}
+Bradley--Terry là một mô hình cho nhãn ưu tiên. Với \(R_w=R(x,y_w)\), \(R_l=R(x,y_l)\), xác suất quan sát \(y_w\succ y_l\), có điều kiện trên \(x\) và hai đáp án, là
+\[
+\frac{e^{R_w}}{e^{R_w}+e^{R_l}}
+=\frac{1}{1+e^{-(R_w-R_l)}}=\sigma(R_w-R_l).
+\]
+Phép đổi chỉ là chia tử và mẫu cho \(e^{R_w}\). Chênh lệch càng cao thì xác suất nhãn ưu tiên càng lớn. Nếu reward bằng nhau thì xác suất là \(1/2\).
+
+\step{Bước 6. Giải ngược theo reward, rồi lấy hiệu}
+Từ nghiệm B.5, \(R(x,y)=\beta\log[\pi^*(y\mid x)/\refpi(y\mid x)]+\beta\log Z(x)\). Khi lấy \(R_w-R_l\), cả hai vế cùng câu hỏi \(x\) nên \(\beta\log Z(x)\) triệt tiêu. Dùng \(\pi_\theta\) thay cho phân phối tối ưu chưa biết \(\pi^*\) để xây mô hình học từ nhãn:
+\[
+z_\theta=\beta\left[
+\log\frac{\pi_\theta(y_w\mid x)}{\refpi(y_w\mid x)}
+-\log\frac{\pi_\theta(y_l\mid x)}{\refpi(y_l\mid x)}
+\right].
+\]
+Bốn xác suất trong công thức cần dương để các log hữu hạn. Log-tỷ số đầu đo mức thay đổi của đáp án ưu tiên so với tham chiếu. Hiệu hai log-tỷ số đo sự thay đổi \emph{tương đối} của ưu tiên.
+
+\step{Bước 7. Đổi hợp lý của nhãn thành mất mát}
+Dưới mô hình nhãn độc lập có điều kiện, hợp lý của cả tập là tích các \(\sigma(z_\theta)\). Lấy log biến tích thành tổng. Đổi dấu để bài toán tìm hợp lý lớn nhất thành tìm loss nhỏ nhất. Chia theo số cặp, tương đương kỳ vọng trên tập \(\mathcal D\):
+\[
+\boxed{\mathcal L_{\rm DPO}(\theta)
+=-\E_{(x,y_w,y_l)\sim\mathcal D}\log\sigma(z_\theta)}.
+\]
+Công thức tính trực tiếp từ bốn log-xác suất chuỗi và \(\beta\). Tính duy nhất đã chứng minh ở trang trước áp dụng cho phân phối \(\pi^*\) của bài toán reward--KL với reward cho trước. Bài toán học tham số \(\theta\) từ dữ liệu hữu hạn là bước tiếp theo.
+
+\cont{B.5}{Tính tay và áp dụng vào D.4}
+\step{Ví dụ minh họa từ bốn log-xác suất}
+Gọi \(\ell_w,\ell_l\) là các log-xác suất chuỗi của policy và \(a_w,a_l\) là của reference. Đặt biên \(b=(\ell_w-\ell_l)-(a_w-a_l)\), vậy \(z_\theta=\beta b\). Chọn \(\ell_w=\ell_l=\log(1/8)\), \(a_w=\log(1/4)\), \(a_l=\log(1/8)\), \(\beta=1\). Ta tính được
+\[
+b=0-\log 2=-\log 2,\qquad
+\sigma(z_\theta)=\tfrac13,\qquad
+L_{\rm cặp}=-\log(1/3)=\log 3.
+\]
+Policy đang cho hai đáp án ngang nhau, trong khi reference nghiêng về \(y_w\), nên mức ưu tiên tương đối của policy thấp hơn reference. Nếu policy bằng reference, \(b=0\) và \(L_{\rm cặp}=\log 2\).
+
+\step{Gradient để kiểm dấu}
+Vì \(L_{\rm cặp}=\log(1+e^{-z_\theta})\), đạo hàm theo \(z_\theta\) là \(\sigma(z_\theta)-1\). Giữ reference cố định, quy tắc dây chuyền cho
+\[
+\frac{\partial L_{\rm cặp}}{\partial \ell_w}
+=\beta(\sigma(z_\theta)-1),\qquad
+\frac{\partial L_{\rm cặp}}{\partial \ell_l}
+=\beta(1-\sigma(z_\theta)).
+\]
+Trong ví dụ hai đạo hàm lần lượt là \(-2/3,+2/3\). Đây là đạo hàm theo hai đại lượng trung gian. Khi học trọng số, chúng đi qua mạng và nhiều cặp có thể tác động đồng thời. \(\beta\) vừa nhân gradient vừa thay đổi sigmoid bên trong, nên độ lớn gradient phụ thuộc cả dấu và giá trị của \(b\).
+
+\step{Liên hệ sản phẩm D và cầu nối A--D}
+D.3 học từ QA có đáp án tham chiếu (SFT). D.4 lấy hai đáp án sinh từ SFT cho mỗi câu hỏi. Kế hoạch dự án dùng chính sách SFT cố định làm reference và cập nhật policy bằng DPO. Ví dụ minh họa về nhãn: nếu hai câu đều trôi chảy nhưng chỉ một câu nêu đúng thành phần hồ sơ và dẫn đúng đoạn nguồn, nhãn so sánh có thể ưu tiên câu đó theo rubric. Đề đòi tối thiểu \(500\) cặp, hai người chấm độc lập mỗi cặp và báo cáo đồng thuận trước phân xử.
+
+Cầu nối dự kiến là so loss tự viết A.4 với cross-entropy hai lớp. Hai logits trong mã D.4 là \(\beta(\ell_w-a_w)\) và \(\beta(\ell_l-a_l)\), với lớp đầu là nhãn. Trừ logit thứ hai khỏi cả hai đưa chúng về \((z_\theta,0)\) và xác suất lớp đầu là \(\sigma(z_\theta)\). Mã đối chiếu cả loss và gradient của adapter. Hồ sơ dự án ghi phần kiểm trên minibatch thật còn thiếu.
+
+\takeaway{Viết lại mục tiêu thành hằng số trừ KL tới ứng viên. Bradley--Terry dùng hiệu reward, làm hằng số chuẩn hóa của cùng câu hỏi triệt tiêu. Đổi dấu log hợp lý cho mất mát DPO.}
+
+
+\topic{b6}{B.6}{Cross-entropy, KL và mục tiêu SFT}
+\textbf{Cần chứng minh.} Cực tiểu hóa cross-entropy kỳ vọng của dữ liệu dưới mô hình tương đương với cực tiểu hóa \(\KL(\pd\|p_\theta)\). Sau đó liên hệ \(\PPL=\exp(\bar H)\), với \(\bar H\) là mất mát trung bình theo token.
+
+\begin{symbols}
+\(\pd,\ p_\theta,\ \theta\) & Phân phối dữ liệu cố định, phân phối do mô hình dự đoán và tham số mô hình.\\
+\(\mathcal Y,\ y\) & Miền kết quả rời rạc hữu hạn và một kết quả. Trong bài dự đoán token thì \(\mathcal Y\) là từ vựng.\\
+\(H(\pd)\) & Entropy của dữ liệu dưới chính nó, bằng \(-\sum_y\pd(y)\log\pd(y)\).\\
+\(H(\pd,p_\theta)\) & Cross-entropy của dữ liệu dưới mô hình, bằng \(-\sum_y\pd(y)\log p_\theta(y)\).\\
+\(\KL(\pd\|p_\theta)\) & Kỳ vọng log-tỷ số \(\log(\pd(y)/p_\theta(y))\) khi lấy mẫu theo dữ liệu. Chiều của KL là một phần của phát biểu.\\
+\(\arg\min_\theta\) & Tập các \(\theta\) đạt giá trị nhỏ nhất nếu có. Hai mục tiêu có thể có giá trị khác nhau nhưng cùng tập nghiệm.
+\end{symbols}
+
+\step{Bước 1. Dùng đúng phân phối để lấy kỳ vọng}
+Chỉ xét \(y\) có \(\pd(y)>0\). Cần \(p_\theta(y)>0\) trên hỗ trợ này để mọi giá trị hữu hạn. Nếu \(p_\theta(y)=0\) ở một điểm có \(\pd(y)>0\), cả cross-entropy và KL đều là \(+\infty\). Khai triển \(\log(a/b)=\log a-\log b\):
+\[
+\begin{aligned}
+\KL(\pd\|p_\theta)
+&=\sum_{y:\,\pd(y)>0}\pd(y)\log\frac{\pd(y)}{p_\theta(y)}\\
+&=\sum_y\pd(y)\log\pd(y)-\sum_y\pd(y)\log p_\theta(y)\\
+&=\boxed{H(\pd,p_\theta)-H(\pd)}.
+\end{aligned}
+\]
+Các tổng ở dòng giữa dùng cùng miền của dòng đầu. \(H(\pd)\) hữu hạn vì \(\mathcal Y\) hữu hạn. Nó chỉ phụ thuộc dữ liệu. Do đó hai mục tiêu xếp hạng các \(\theta\) giống nhau và có cùng tập cực tiểu. Trên miền đếm được, điều kiện \(H(\pd)<\infty\) giữ cho phép trừ hằng số có nghĩa.
+
+\step{Bước 2. Thêm ngữ cảnh dự đoán token}
+Gọi \(C\) là ngữ cảnh và \(Y\) là token đích. Khi cố định \(C=c\), áp dụng đẳng thức cho \(\pd(\cdot\mid c)\) và \(p_\theta(\cdot\mid c)\) trên từ vựng. Lấy kỳ vọng tiếp theo ngữ cảnh dữ liệu, được
+\[
+\E_{C,Y}[-\log p_\theta(Y\mid C)]
+=\underbrace{H_{\pd}(Y\mid C)}_{\text{cố định theo dữ liệu}}
++\E_C\big[\KL(\pd(\cdot\mid C)\|p_\theta(\cdot\mid C))\big].
+\]
+\(H_{\pd}(Y\mid C)\) là trung bình entropy token đích theo các ngữ cảnh \(C\). Hai kỳ vọng ở đây đều lấy theo \(\pd\). Trong SFT, ngữ cảnh huấn luyện gồm những token trước đó từ dữ liệu, còn nhãn xác định vị trí token cần chấm.
+
+\cont{B.6}{Perplexity và cách cộng theo token}
+\step{Bước 3. Lấy trung bình mất mát rồi lấy mũ}
+Gọi \((c_t,y_t)\) là ngữ cảnh và token đúng tại vị trí được chấm thứ \(t\) trên tập đánh giá. \(N>0\) là tổng số token được chấm. NLL (negative log-likelihood) của một token là \(-\log p_\theta(y_t\mid c_t)\). Khi xác suất các token đích đều dương,
+\[
+\bar H=-\frac1N\sum_{t=1}^{N}\log p_\theta(y_t\mid c_t),\qquad
+\boxed{\PPL=e^{\bar H}
+=\left(\prod_{t=1}^N p_\theta(y_t\mid c_t)\right)^{-1/N}} .
+\]
+Dấu \(\prod\) nghĩa là nhân. Dùng \(e^{\sum_t\log a_t}=\prod_t a_t\) để có vế cuối. PPL là nghịch đảo trung bình nhân các xác suất token đúng. Ví dụ, hai token có xác suất \(1/2,1/8\) cho \(\bar H=-\tfrac12\log(1/16)=\log4\) và \(\PPL=4\). Xác suất đều \(1/M\) trên \(M\) token cho PPL bằng \(M\), giúp giải thích trực giác về độ bối rối.
+
+\step{Tổng hợp nhiều batch có số token khác nhau}
+Cộng NLL của mọi token hợp lệ, chia cho tổng số token hợp lệ rồi lấy mũ một lần. Ví dụ minh họa, câu A có một token xác suất \(1/2\), câu B có ba token đều xác suất \(1/8\). PPL riêng là \(2\) và \(8\). Gộp đúng được
+\[
+\bar H=\frac{\log2+3\log8}{1+3}=\tfrac52\log2,\qquad
+\PPL=2^{5/2}\approx5{,}657.
+\]
+Trung bình số học của hai PPL riêng cho \(5\), khác kết quả tính theo token.
+
+\step{Phân biệt trực tiếp D.3 với D.4}
+Gọi \(y=(y_1,\ldots,y_T)\) là đáp án đã token hóa, \(y_{<t}\) là các token đáp án đứng trước \(y_t\), và \(x\) là prompt. Trong D.4, quy tắc xác suất dây chuyền cho log-xác suất cả đáp án:
+\[
+\log\pi_\theta(y\mid x)=\sum_{t=1}^{T}\log\pi_\theta(y_t\mid x,y_{<t}).
+\]
+DPO chuẩn dùng \textbf{tổng} này cho từng đáp án, rồi lấy trung bình loss theo \emph{cặp}. PPL D.3 dùng \textbf{trung bình} NLL theo \emph{token} của cả tập. Trong pilot, tính trên token đáp án theo mặt nạ nhãn, bỏ prompt và padding khỏi phép chấm. Prompt vẫn là ngữ cảnh. Khi đối chiếu policy với reference, dùng chung tokenizer, định dạng prompt, mặt nạ và quy ước token kết thúc đáp án.
+
+\step{Ý nghĩa với sản phẩm D}
+D.3 dùng NLL validation để chọn cấu hình pilot. Vì hàm mũ tăng chặt, NLL và PPL cho cùng thứ hạng trên cùng tập token. Một đáp án dễ được dự đoán vẫn có thể viện dẫn nhầm văn bản. D.5 yêu cầu so base, SFT, SFT+DPO trên test khảo sát tách biệt về độ đúng đối chiếu nguồn, tỷ lệ ảo giác và khả năng từ chối ngoài phạm vi. Đánh giá mù theo cặp báo cáo tỷ lệ thắng kèm khoảng tin cậy.
+
+\takeaway{Tách cross-entropy thành entropy dữ liệu cố định cộng KL. PPL lấy mũ NLL trung bình token. DPO dùng tổng log-xác suất của đáp án và tính loss trên cặp.}
+
+\topic{oral}{Tự kiểm}{Sáu câu có thể gặp khi vấn đáp}
+Tự trả lời từng câu trước khi xem gợi ý. Sau đó chọn một ví dụ ở phần D và nói rõ điều gì là tính chất toán học, điều gì là kết quả của pilot hoặc yêu cầu cần đánh giá.
+
+\step{B.1 \quad Vì sao lấy căn của \(d_k\)?}
+Vì phương sai thô là \(d_k\) và phép chia cho \(a\) chia phương sai cho \(a^2\). Softmax phản ứng với hiệu điểm. Cộng một hằng số chung không làm mềm hàng trọng số.
+
+\step{B.2 \quad Vì sao có \(P^\top\) ở bên phải \(S\)?}
+Hàng của \(S\) chỉ query, cột chỉ key. Cả hai cùng bị đổi chỉ số. Khi nhân với \(PV\), \(P^\top P\) triệt tiêu. Muốn phản ví dụ, giữ causal mask cố định và đảo hai value khác nhau.
+
+\step{B.3 \quad Dấu âm nằm ở đâu và có phụ thuộc \(p\) không?}
+Theo thứ tự \((\sin,\cos)\), dấu âm nằm ở hàng hai cột một, lấy từ công thức cộng cos. Khối chỉ chứa góc \(\Delta\omega_i\), còn vector đầu vào chứa \(p\omega_i\).
+
+\step{B.4 \quad Tại sao adapter nhỏ dù lớp gốc vẫn lớn?}
+Cập nhật đi qua \(r\) chiều và chỉ học hai ma trận có \(r(d+k)\) phần tử. \(W\) vẫn được giữ để tính kết quả. QLoRA giảm phần bộ nhớ của trọng số nền nhờ lượng tử hóa.
+
+\step{B.5 \quad Hai đáp án có cần cùng câu hỏi không?}
+Có. Chỉ cùng \(x\) mới dùng chung một \(Z(x)\) để triệt tiêu khi lấy hiệu reward. Khi \(\pi_\theta=\refpi\), logit bằng \(0\) và loss một cặp bằng \(\log2\).
+
+\step{B.6 \quad PPL giảm có nói được rằng câu trả lời đúng nguồn?}
+PPL giảm nghĩa là xác suất token đích tăng về trung bình nhân trên tập và cách chấm đã cố định. Độ đúng nguồn cần đo bằng đối chiếu nội dung với văn bản và quy trình đánh giá D.5.
+
+\step{Tài liệu đối chiếu}
+{\small
+Phạm Văn Khánh, \emph{Danh mục 20 bài tập lớn: Học máy cơ bản, mô hình ngôn ngữ lớn, học tăng cường và tích hợp}. Bản 12/11/2026, 46 trang. Quy định chung tr.~1--2, Đề tài 9 tr.~18--19.
+
+Vaswani và cộng sự, \emph{Attention Is All You Need}, mục 3.2.1 và 3.5. \href{https://arxiv.org/abs/1706.03762v7}{arXiv:1706.03762v7}. Su và cộng sự, \emph{RoFormer}, mục 3.2. \href{https://arxiv.org/abs/2104.09864v5}{arXiv:2104.09864v5}. \href{https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct}{Model card Qwen2.5-1.5B-Instruct}.
+
+Hu và cộng sự, \emph{LoRA}, mục 4.1--4.2. \href{https://arxiv.org/abs/2106.09685v2}{arXiv:2106.09685v2}. Dettmers và cộng sự, \emph{QLoRA}, mục 3. \href{https://arxiv.org/abs/2305.14314}{arXiv:2305.14314}. Rafailov và cộng sự, \emph{Direct Preference Optimization}, mục 3--4 và Phụ lục A.1--A.2. \href{https://arxiv.org/abs/2305.18290v3}{arXiv:2305.18290v3}.
+
+Hồ sơ nhóm đối chiếu ngày 02/12/2026: bản độc lập Phần B, phần C.3--C.4 và D.3--D.5 trong báo cáo, ma trận yêu cầu, mã A.4 trong \texttt{src/dpo.py} và mã đối chiếu ở \texttt{src/d4\_dpo.py}.}
+\end{document}

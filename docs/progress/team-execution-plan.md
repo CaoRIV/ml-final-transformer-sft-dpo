@@ -125,7 +125,7 @@ flowchart TD
 
 | Đã có bằng chứng | Chưa được coi là xong |
 |---|---|
-| Hai PDF tuần 1; sáu chứng minh B bản nháp; A.1–A.4 có mã và kiểm số học; [C.1](../../notebooks/08_causal_attention_example.ipynb), [C.2](../../notebooks/05_transformer_block_cost.ipynb), [C.3](../../notebooks/06_lora_qlora_cost.ipynb) và [C.4](../../notebooks/07_dpo_loss_gradient.ipynb) có lời giải đã kiểm trên CPU. | Chưa có xác nhận đã duyệt/nộp hồ sơ hoặc phản biện phần B. C.1 và C.4 dùng số minh họa, không phải đầu vào do giảng viên cấp. |
+| Hai PDF tuần 1; sáu chứng minh B bản nháp; A.1–A.4 có mã và kiểm số học; [C.1](../../notebooks/08_c1_causal_attention_calculation.ipynb), [C.2](../../notebooks/05_c2_transformer_block_complexity.ipynb), [C.3](../../notebooks/06_c3_lora_qlora_memory_estimate.ipynb) và [C.4](../../notebooks/07_c4_dpo_loss_and_gradients.ipynb) có lời giải đã kiểm trên CPU. | Chưa có xác nhận đã duyệt/nộp hồ sơ hoặc phản biện phần B. C.1 và C.4 dùng số minh họa, không phải đầu vào do giảng viên cấp. |
 | [Pilot](../data/admin-pilot.md): 20/20 có kết luận nội dung vòng đầu; 001/004 v2 đều được Hà chấp nhận; 21 đoạn dẫn đã qua kiểm cấu trúc. | 0 bản ghi `approved`, 0 QA sẵn sàng train; còn vướng nguồn/quyền và chưa có tập SFT chính. |
 | [A.2 trên Kaggle](../data/char-corpus.md): Truyện Kiều 1911, 5 seed, PPL validation 10,1948 ± 0,0628 (SD mẫu); có protocol khảo sát/chấm. | Chưa đối chiếu log/checkpoint Kaggle. Chưa có khảo sát thật, cặp DPO, kết quả SFT/DPO hay đánh giá ba mô hình. |
 

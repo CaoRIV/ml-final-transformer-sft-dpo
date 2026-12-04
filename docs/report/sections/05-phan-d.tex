@@ -1,14 +1,8 @@
 \chapter{Phần D --- Ứng dụng: trợ lý thủ tục hành chính}
 \label{sec:phan-d}
 
-Phần~D là bài toán Việt Nam, trọng số 30 điểm, gồm năm hạng mục D.1--D.5
-\cite[tr.~19]{de}. Mục này trình bày \emph{trạng thái thực tế}: những gì đã làm có
-bằng chứng trong kho mã, và những ngưỡng của đề chưa đạt được. Nhóm không trình
-bày kế hoạch như kết quả.
-
-\textbf{Tóm tắt trạng thái.} D.1 đã chốt nguồn trong phạm vi nghiên cứu;
-D.2 \motphan\ (798 QA ứng viên ở b05); D.3 \motphan\ (đã chọn cấu hình và chạy 5 seed trên pilot,
-chưa chạy tập chính); D.4 có quy trình, chưa đủ nhãn độc lập; D.5 \chualam.
+Phần này trình bày nguồn dữ liệu, tinh chỉnh mô hình và đánh giá trợ lý hỏi đáp
+hộ tịch, chứng thực tại Hà Nội theo Đề tài 9 \cite[tr.~19]{de}.
 
 %--------------------------------------------------------------------
 \section{D.1 --- Thu thập mô tả thủ tục công khai}
@@ -17,52 +11,46 @@ chưa chạy tập chính); D.4 có quy trình, chưa đủ nhãn độc lập; 
 \textbf{Yêu cầu.} Thu thập trình tự, hồ sơ, thời hạn, lệ phí và căn cứ pháp lý từ
 Cổng Dịch vụ công quốc gia và cổng địa phương; lưu truy xuất và phiên bản.
 
-\subsection{Năm họ thủ tục đã rà \motphan}
+\subsection{Phạm vi và nguồn đã đối chiếu}
+
+Nhóm chốt nguồn nghiên cứu cho thủ tục trong nước ở cấp xã tại Hà Nội. Sổ chỉ mục
+ghi 47 mã; 28 mã dành cho soạn dữ liệu huấn luyện có đủ năm trường: trình tự,
+hồ sơ, thời hạn, phí hoặc lệ phí và căn cứ pháp lý. Không suy rộng kết quả này
+sang cấp Sở hoặc thủ tục có yếu tố nước ngoài.
 
 \begin{center}
 \small
-\begin{tabular}{p{0.39\textwidth}l>{\raggedright\arraybackslash}p{0.36\textwidth}}
+\begin{tabular}{p{0.32\textwidth}l>{\raggedright\arraybackslash}p{0.43\textwidth}}
 \toprule
-\textbf{Họ thủ tục} & \textbf{Mã} & \textbf{Trạng thái căn cứ}\\
+\textbf{Thủ tục} & \textbf{Mã} & \textbf{Căn cứ và phạm vi sử dụng}\\
 \midrule
-Cấp bản sao trích lục hộ tịch / bản sao giấy khai sinh & \texttt{2.000635} &
-Đã xác minh QĐ 1818 và QĐ 2163; \emph{thời hạn chưa thống nhất}\\
-Chứng thực bản sao từ bản chính & \texttt{2.000815} &
-Đã xác minh Điều 20 NĐ 23/2015 hợp nhất 753/VBHN-BTP\\
-Chứng thực chữ ký & \texttt{2.000884} &
-Đã xác minh phụ lục QĐ 858; chưa chốt quy trình tại Hà Nội\\
-Thay đổi, cải chính, bổ sung hộ tịch, xác định lại dân tộc & \texttt{1.004859} &
-Đã xác minh QĐ 163 và biểu lệ phí NQ 98/2026/NQ-HĐND\\
-Xác nhận thông tin hộ tịch & \texttt{2.002516} &
-Đã xác minh QĐ 1852; chuyển dẫn chứng từ video sang văn bản\\
+Cấp bản sao trích lục hộ tịch & 2.000635 & QĐ 387, phụ lục V, mục 34; áp dụng đúng phạm vi và thời hạn của quy trình cấp xã.\\
+Cải chính hộ tịch & 1.004859 & QĐ 387, phụ lục V; đối chiếu bản hợp nhất 401 và biểu lệ phí Hà Nội.\\
+Chứng thực chữ ký & 2.000884 & QĐ 663, quy trình cấp xã; đối chiếu căn cứ quốc gia.\\
+Xác nhận thông tin hộ tịch & 2.002516 & QĐ 387, phụ lục V, mục 35; dùng cho tập kiểm định.\\
+Chứng thực bản sao từ bản chính & 2.000815 & QĐ 387, phụ lục VII, mục 2; giữ ngoài tập huấn luyện.\\
 \bottomrule
 \end{tabular}
 \end{center}
 
-Mỗi bản ghi lưu URL, thời điểm truy xuất và SHA-256 của bản tải. Nhóm cũng kiểm
-chữ ký CMS về toàn vẹn nội dung trên bốn PDF Hà Nội --- đây là kiểm toàn vẹn tệp,
-\emph{không} phải thẩm định chuỗi tin cậy.
+Mỗi nguồn có URL, thời điểm truy xuất và SHA-256. Kiểm chữ ký CMS trên bốn PDF Hà
+Nội xác nhận tính toàn vẹn của nội dung đã ký, không xác nhận chuỗi tin cậy
+của chứng thư.
 
-\subsection{Hai khác biệt phải xử lý trước khi huấn luyện}
-
-Quá trình rà phát hiện hai mâu thuẫn mà nếu bỏ qua sẽ sinh dữ liệu sai:
+\subsection{Xử lý khác biệt giữa các nguồn}
 
 \begin{enumerate}[leftmargin=2em]
-\item \textbf{Thời hạn cấp trích lục không thống nhất giữa các văn bản.} Phụ lục
-QĐ 1818/QĐ-TTPVHCC (hiệu lực 01/01/2026) ghi \emph{dự kiến 3 ngày làm việc}, tối đa
-10 ngày nếu phải xác minh. QĐ 2163/QĐ-BTP (30/09/2026) ghi \emph{trong ngày tiếp
-nhận, hoặc ngày làm việc kế tiếp nếu sau 15 giờ}. Nhóm \emph{chưa} tìm được văn bản
-triển khai 2163 tại Hà Nội, cũng chưa tìm được văn bản xác nhận 1818 đã bị thay
-thế. Xử lý: không dùng ``3/10 ngày'' làm đáp án chung hiện hành; chỉ soạn câu hỏi
-gắn với \emph{từng văn bản và phạm vi của nó}.
-\item \textbf{Lệ phí không phải con số hiển thị trên cổng.} Thông tư
-226/2016/TT-BTC là căn cứ phí \emph{chứng thực}, không phải biểu lệ phí hộ tịch Hà
-Nội; biểu hiện hành của Hà Nội nằm ở Nghị quyết 98/2026/NQ-HĐND. Trộn hai khái niệm
-này tạo ra đáp án sai một cách khó phát hiện.
+\item \textbf{Thời hạn cấp trích lục phụ thuộc văn bản được hỏi.} QĐ 1818
+ghi dự kiến 3 ngày làm việc, tối đa 10 ngày nếu phải xác minh. QĐ 2163 trình
+bày phương án quốc gia; QĐ 387, phụ lục V, mục 34 ghi quy trình cấp xã tại Hà
+Nội: giải quyết trong ngày, nếu nhận sau 15 giờ thì hẹn trả vào ngày làm việc
+tiếp theo. Chưa xác nhận QĐ 1818 đã bị bãi bỏ hoặc một mốc thời hạn áp dụng
+cho mọi kênh.
+\item \textbf{Phân biệt phí chứng thực và lệ phí hộ tịch.} Thông tư
+226/2016/TT-BTC quy định phí chứng thực. Mức lệ phí hộ tịch địa phương được tra theo
+Nghị quyết 98/2026/NQ-HĐND; khi xác định số phải nộp còn cần xét đối tượng,
+diện miễn và kênh nộp hồ sơ.
 \end{enumerate}
-
-Hai phát hiện này minh họa vì sao hạng mục D.1 không thể rút gọn thành ``cào trang
-thủ tục'': nội dung hiển thị trên cổng không đồng nhất với văn bản có hiệu lực.
 
 \subsection{Căn cứ quyền sử dụng}
 
@@ -87,8 +75,8 @@ Về truy cập: \texttt{robots.txt} của cổng Hà Nội cho \texttt{Allow: /
 crawl toàn cổng. Với các host trả HTTP 404 cho \texttt{robots.txt}, nhóm ghi rõ
 rằng \emph{không có tệp robots không đồng nghĩa có giấy phép nội dung}.
 
-\textbf{Còn thiếu.} Chưa phát hành bộ nguồn huấn luyện; còn phải kiểm các kênh và
-phiên bản triển khai thực tế tại Hà Nội.
+Phạm vi nguồn đã chốt phục vụ soạn QA nghiên cứu, không xác nhận quy trình thực tế
+của mọi kênh nộp hồ sơ.
 
 %--------------------------------------------------------------------
 \section{D.2 --- Bộ dữ liệu chỉ dẫn có trích dẫn}
@@ -98,26 +86,16 @@ phiên bản triển khai thực tế tại Hà Nội.
 động; kiểm thủ công $\ge20\%$; tập test là câu hỏi của \emph{người dùng thực} thu
 qua khảo sát, tách hoàn toàn khỏi train.
 
-\subsection{Đã làm \motphan}
+\subsection{Các phiên bản dữ liệu}
 
-\begin{itemize}[leftmargin=2em]
-\item \textbf{Quy trình sinh có cổng kiểm.} Nhóm viết recipe soạn QA từ chính văn,
-kiểm SHA-256 và từng đoạn trích, CLI chọn mẫu phân tầng, và một cổng xuất SFT từ
-chối phát hành khi dữ liệu chưa đạt điều kiện.
-\item \textbf{Công cụ chặn rò rỉ test.} Kiểm tách \texttt{USER\_TEST}, chặn đường
-dẫn thiếu, trùng họ thủ tục và trùng câu.
-\item \textbf{Lô pilot chính văn v2 đã duyệt và phát hành nội bộ:} 24 QA, nhóm
-kiểm thủ công \textbf{24/24}, có biên bản chung của lô. Cổng D.2 trả
-\texttt{pilot\_sft\_ready}; đầu vào D.3 kiểm \texttt{release-valid} với 18 train
-và 6 validation. Đây là lô duy nhất đã phát hành.
-\item \textbf{Lô pilot v1 trước đó:} 20 QA, 21 đoạn trích, 9 nguồn; đã rà riêng.
-Validator ngoại tuyến xác nhận 20/20 qua kiểm cấu trúc và 21/21 đoạn trích khớp
-bản lưu --- nhưng kiểm tự động không được tính vào quota kiểm thủ công.
-\item \textbf{Tập chính chốt ở bản ứng viên b05:} b01 thêm 57 QA train, b02
-thêm 54, b03 thêm 265, b04 thêm 81 và b05 thêm 317. B05 có \textbf{792 QA
-train và 6 validation}, chưa phát hành. Mẫu b03 có 82/84 phiếu đạt và 2 yêu
-cầu sửa. B05 có phiếu mới nhưng chưa được duyệt; không chuyển nhãn từ b03.
-\end{itemize}
+Nhóm soạn QA từ chính văn, đối chiếu đoạn dẫn với bản nguồn và lấy mẫu phân tầng
+để kiểm thủ công. Công cụ phát hành kiểm trùng câu, tách họ thủ tục và từ chối
+phát hành khi dữ liệu chưa đạt điều kiện.
+
+Lô thí điểm đã duyệt 24/24 QA, gồm 18 câu huấn luyện và 6 câu kiểm định, và là
+lô duy nhất đã phát hành nội bộ cho SFT. Bản b05 có 792 câu huấn luyện và 6 câu
+kiểm định ở mức ứng viên, chưa phát hành. Lượt rà phiên bản b03 có 82/84 phiếu
+mẫu đạt và 2 yêu cầu sửa; các kết luận đó không được chuyển sang b05.
 
 \subsection{Khoảng cách tới ngưỡng của đề}
 
@@ -127,10 +105,10 @@ cầu sửa. B05 có phiếu mới nhưng chưa được duyệt; không chuyể
 \textbf{Ngưỡng} & \textbf{Yêu cầu} & \textbf{Hiện có} & \textbf{Trạng thái}\\
 \midrule
 Số QA có trích dẫn & $\ge2.000$ & 798 ứng viên & \chualam\\
-Kiểm thủ công tập chính & $\ge20\%$ ($\ge400$) & 82 phiếu b03 đạt & \chualam\\
-Tập test từ khảo sát người thật & có & chưa có & \chualam\\
-Tách train/validation/test & có & có cho lô pilot & \motphan\\
-Datasheet & có & đã soạn khung & \motphan\\
+Kiểm thủ công tập chính & $\ge20\%$ & b05 chưa duyệt & \chualam\\
+Tập kiểm thử từ khảo sát & có & chưa có & \chualam\\
+Tách train/validation/test & có & chưa có tập kiểm thử & \motphan\\
+Hồ sơ dữ liệu (datasheet) & có & đã lập hồ sơ & \dalam\\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -147,25 +125,17 @@ huấn luyện hoặc chọn cấu hình, và không dùng câu hỏi sinh tự 
 cho nghiên cứu; SFT bằng LoRA hoặc QLoRA; tối ưu $r$, $\alpha$, learning rate,
 epochs \emph{chỉ trên validation}.
 
-\subsection{Đã chuẩn bị \motphan}
+\subsection{Mô hình nền và kiểm tra phần mềm}
 
-\begin{itemize}[leftmargin=2em]
-\item \textbf{Mô hình:} Qwen2.5-1.5B-Instruct hỗ trợ tiếng Việt và có quy mô
-nằm trong khoảng 0,5--3B tham số. Giấy phép Apache-2.0 và phiên bản mô hình
-đã được đối chiếu với hồ sơ mô hình \cite{qwen}.
-\item \textbf{Mã:} bộ nạp dữ liệu có che prompt, mã QLoRA, notebook Kaggle, script
-đóng gói tối thiểu, và kế hoạch so cấu hình $r$, $\alpha$, LR, epoch trên
-validation.
-\item \textbf{Cổng an toàn đã kiểm:} ZIP chỉ chứa mã thì không train; sai hash thì
-dừng; CLI từ chối manifest \texttt{candidate\_only} của lô 24 QA. Nghĩa là quy
-trình \emph{không thể} vô tình huấn luyện trên dữ liệu chưa được duyệt.
-\item \textbf{Kiểm phần mềm trên CPU:} 7 test bộ nạp và mặt nạ đều qua. Với một câu
-minh họa dùng tokenizer Qwen đúng revision: 71 token prompt bị che, giải mã 19
-token đích khớp nguyên đáp án có dấu và trích dẫn, đúng một EOS. Đã chạy forward
-trên một Qwen thu nhỏ với trọng số khởi tạo và adapter Q/V.
-\item \textbf{Kiểm resume:} với mô hình thu nhỏ, checkpoint khôi phục đúng trọng số
-adapter, trạng thái AdamW, RNG CPU và thứ tự trộn.
-\end{itemize}
+Qwen2.5-1.5B-Instruct hỗ trợ tiếng Việt, có giấy phép Apache-2.0 và nằm trong
+khoảng 0,5--3B tham số \cite{qwen}. Nhóm tinh chỉnh các phép chiếu Q và V, chỉ
+tính mất mát trên token của câu trả lời. Bộ nạp kiểm mã băm và từ chối bản dữ
+liệu chưa được phát hành.
+
+Bảy phép kiểm trên CPU đối chiếu bộ nạp và mặt nạ. Với một ví dụ, hệ thống bỏ
+71 token của lời nhắc khỏi phép tính mất mát; 19 token đích giải mã đúng câu
+trả lời và có đúng một token kết thúc. Trên mô hình thu nhỏ, phép kiểm khôi
+phục xác nhận trọng số adapter, trạng thái AdamW và thứ tự trộn dữ liệu.
 
 \subsection{Lượt SFT pilot ban đầu và kiểm nối checkpoint \dalam}
 
@@ -191,9 +161,9 @@ $e^{\mathrm{NLL}}$ theo \eqref{eq:b6-ppl}.
 $r=8$, $\alpha=16$, dropout $0$, learning rate $10^{-4}$, batch $1$, độ dài tối đa
 $512$. Môi trường: Tesla T4, Python 3.13.16, torch 2.11.0+cu130, CUDA 13.0.
 
-\textbf{Bộ nhớ đã đo:} peak allocated $2{,}402$ GiB, peak reserved $2{,}725$ GiB
-theo PyTorch. Đây là số của tiến trình, không phải tổng VRAM toàn thiết bị. Con số
-này nay \emph{thay thế} phần ước lượng ở Mục~\ref{sec:c3} cho đúng cấu hình trên.
+\textbf{Bộ nhớ đã đo:} PyTorch ghi mức đỉnh cấp phát $2{,}402$ GiB và mức đỉnh
+dự trữ $2{,}725$ GiB. Đây là số đo của lượt chạy này, không phải tổng VRAM thiết
+bị và không thay thế ước lượng theo các cấu hình khác ở Mục~\ref{sec:c3}.
 
 \textbf{Tái lập đã kiểm:} bốn SHA-256 (manifest release-01, hai tệp Python trong
 ZIP mã, chat template tokenizer) đều khớp. Chạy tiếp từ checkpoint epoch 1 tái lập
@@ -229,11 +199,11 @@ lập từ mô hình nền với seed 41--45. Trên cùng 388 token validation, 
 lượt trước khi lấy trung bình. Checkpoint đại diện là seed 41, epoch 2, theo
 quy ước đặt trước chứ không chọn seed tốt nhất.
 
-Số liệu lấy từ \texttt{pilot-study.json} do nhóm chạy trên Kaggle cung cấp.
-Hash của release và ba tệp mã khớp bản đóng gói. Ở epoch 2 của lượt chọn rank 16,
-PyTorch ghi peak allocated $2{,}412$ GiB và reserved $2{,}723$ GiB trên Tesla T4.
-Đây là dao động theo seed trên validation đã dùng để chọn cấu hình, không phải
-độ chính xác trên \texttt{USER\_TEST} hay kết quả D.5.
+Kết quả được đối chiếu từ nhật ký lượt chạy Kaggle và mã băm của dữ liệu, mã
+huấn luyện. Ở epoch 2 của lượt chọn rank 16, PyTorch ghi mức đỉnh cấp phát
+$2{,}412$ GiB và dự trữ $2{,}723$ GiB trên Tesla T4. Độ lệch chuẩn phản ánh
+dao động theo seed trên tập kiểm định đã dùng để chọn cấu hình, không phải
+kết quả kiểm thử độc lập.
 
 %--------------------------------------------------------------------
 \subsection{Hỏi thử adapter pilot: hai lỗi quan sát được}
@@ -251,19 +221,11 @@ Nhật Bản --- hoàn toàn ngoài phạm vi hộ tịch và chứng thực t�
 \emph{hướng dẫn} thay vì nêu rõ là ngoài phạm vi.
 \end{enumerate}
 
-Thêm nữa, cả hai đáp án chỉ ghi \texttt{[1]} mà không kèm nguồn truy xuất được.
+Cả hai đáp án chỉ ghi \texttt{[1]} mà không kèm nguồn tra cứu. Hai ví dụ này
+minh họa lỗi của adapter rank 8, không đủ để quy lỗi cho phương pháp SFT hoặc
+ước lượng tỷ lệ sai trên câu hỏi người dùng.
 
-\textbf{Vì sao hai lỗi này đáng ghi vào báo cáo.} Lỗi thứ hai chính là hiện tượng
-mà Mục~\ref{sec:d5} đặt giả thuyết: SFT dạy mô hình \emph{luôn} trả lời, nên
-``từ chối đúng cách'' là thứ SFT khó dạy. Quan sát này \emph{ủng hộ} giả thuyết
-nhưng không chứng minh nó, và nhất định không phải điểm D.5.
-
-\textbf{Đây là quan sát định tính, không phải phép đo.} Hai câu, một adapter huấn
-luyện trên 24 QA, không có người đánh giá mù. Nhóm cũng \emph{không} chuyển hai QA
-validation cùng dẫn đoạn B.4 sang train để làm đẹp kết quả demo --- làm vậy là rò
-rỉ validation.
-
-\subsection{Hạng mục D.3 còn lại \chualam}
+\subsection{Giới hạn của thí điểm}
 
 Tập chính b05 chưa được phát hành để huấn luyện. Việc chọn cấu hình và chạy lặp
 mới có bằng chứng trên pilot; chưa đo trên tập chính. Kiểm nối checkpoint đã thực
@@ -276,10 +238,10 @@ hiện ở lượt rank 8 ban đầu, chưa kiểm nối riêng cho cấu hình 
 một câu hỏi; \textbf{ít nhất hai người đánh giá độc lập} theo đúng/đầy đủ/trích
 dẫn; báo cáo mức đồng thuận; huấn luyện DPO.
 
-\textbf{Trạng thái: \motphan.} Đã có mã sinh cặp, khóa hai phiếu, đo đồng thuận,
-phân xử và huấn luyện DPO. Chưa có kết quả chấm hoặc huấn luyện trên bộ ưu tiên chính.
+Nhóm đã triển khai công cụ sinh cặp, khóa nhãn, đo đồng thuận, phân xử và huấn
+luyện. Các lượt có kết quả ghi nhận mới xác nhận bước sinh và lọc cặp tự động.
 
-\subsection{Quy trình đã thiết kế}
+\subsection{Quy trình gán nhãn và huấn luyện}
 
 \begin{enumerate}[leftmargin=2em]
 \item Cố định checkpoint SFT, mẫu hội thoại và cấu hình sinh; tạo hai đáp án
@@ -297,11 +259,35 @@ Thiết kế này trực tiếp phản ánh Mục~\ref{sec:b5}: $\pref$ phải l
 với nó; hai đáp án phải thuộc cùng một prompt để hạng $\beta\log Z(x)$ triệt tiêu
 ở \eqref{eq:b5-invert}.
 
-\subsection{Phạm vi thí điểm}
+\subsection{Kết quả sinh và lọc cặp trên Kaggle}
 
-Adapter SFT seed 41, epoch 2 dùng được để hiệu chuẩn hướng dẫn chấm. Các cặp
-hiệu chuẩn không tính vào ngưỡng 500. Chưa có bằng chứng đủ cặp được hai người
-chấm độc lập trên bộ ưu tiên chính hoặc có kết quả huấn luyện DPO.
+Ba lượt dùng cùng SFT pilot rank 8, seed 41, epoch 2 và 24 câu hỏi từ
+\texttt{release-01}: 18 train và 6 validation. Mỗi lượt thử một cặp đáp án
+cho mỗi câu; các lượt không phải ba tập câu hỏi độc lập.
+
+\begin{center}
+\begin{tabular}{lrrp{0.47\linewidth}}
+\toprule
+\textbf{Lượt} & \textbf{Giữ/train} & \textbf{Giữ/validation} & \textbf{Lý do loại}\\
+\midrule
+v1 & 0/18 & 0/6 & 11 cặp rỗng hoặc bị cắt; 13 không có quyết định đủ điều kiện.\\
+v2 & 0/18 & 0/6 & 23 cặp chọn cùng vị trí A/B khi đảo thứ tự; 1 cặp bị cắt.\\
+v3 & 14/18 & 2/6 & 4 cặp khớp tham chiếu thấp, 3 cặp có điểm gần nhau, 1 cặp bị cắt.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Số liệu lấy từ JSON v1 và ảnh log Kaggle v2 do nhóm cung cấp. Ở v2, chọn cùng
+chữ A hoặc B sau khi đảo nghĩa là chọn hai đáp án khác nhau, không phải đồng
+thuận. Cả hai lượt dừng trước bước huấn luyện; không có checkpoint DPO hay số
+đo loss và gradient A.4 ở bước đó. Không có người chấm trong hai lượt này.
+
+V3 chấm riêng từng đáp án theo mức khớp với tham chiếu và phạt số liệu không
+có trong tham chiếu. Theo JSON demo Kaggle do nhóm cung cấp, v3 giữ
+\textbf{16/24 cặp} và có cặp ở cả hai tập, nhưng bước D.4 trả mã thoát 1.
+JSON không chứa traceback; chưa xác định được nguyên nhân hoặc xác nhận có
+lượt huấn luyện DPO hoàn tất. Nhãn v3 là nhãn tự động, không xác minh tính đúng
+pháp lý và không tính vào chỉ tiêu 500 cặp có hai người chấm độc lập.
 
 \subsection{Hệ quả cho cầu nối A$\leftrightarrow$D (G5)}
 
@@ -314,61 +300,62 @@ Chưa có kết quả chạy bước này trên dữ liệu ưu tiên thật, n�
 \section{D.5 --- Đánh giá ba mốc mô hình}
 \label{sec:d5}
 
-\textbf{Yêu cầu.} So sánh base, SFT, SFT+DPO về độ chính xác đối chiếu nguồn,
-hallucination, và từ chối khi ngoài phạm vi; blind human pairwise evaluation với
-win rate kèm khoảng tin cậy; nêu giới hạn khi kiến thức thay đổi nhanh và hướng
-RAG.
+\textbf{Yêu cầu.} So sánh mô hình nền, SFT và SFT+DPO về độ chính xác khi đối
+chiếu nguồn, tỷ lệ ảo giác và khả năng từ chối câu ngoài phạm vi. Báo tỷ lệ
+thắng kèm khoảng tin cậy qua đánh giá mù theo cặp. Thảo luận giới hạn khi
+quy định thay đổi và hướng dùng RAG.
 
-\textbf{Trạng thái: \chualam.}
-
-\subsection{Giao thức dự kiến}
+\subsection{Giao thức đánh giá theo đề}
 
 \begin{itemize}[leftmargin=2em]
-\item Ba mốc model đánh giá trên \emph{cùng} tập test (tập khảo sát người thật của
-D.2).
-\item Ba nhóm chỉ số có định nghĩa trước: (i) đáp án nêu đúng điều kiện áp dụng và
-dẫn đúng nguồn; (ii) tỷ lệ phát biểu không có căn cứ trong nguồn đã dẫn;
-(iii) tỷ lệ từ chối đúng khi câu hỏi ngoài phạm vi hoặc chưa đủ căn cứ.
-\item \textbf{Người đánh giá không biết đáp án thuộc model nào} (blind), thứ tự
-trình bày được xáo.
-\item Win rate báo cáo kèm khoảng tin cậy, ghi rõ đơn vị lấy mẫu.
+\item Đánh giá ba mô hình trên cùng tập kiểm thử từ khảo sát ở D.2.
+\item Kiểm đáp án theo ba tiêu chí: đúng điều kiện và dẫn đúng nguồn; có
+phát biểu thiếu căn cứ hay không; xử lý đúng câu ngoài phạm vi. Câu còn
+thiếu điều kiện được phân tích riêng.
+\item Xáo thứ tự đáp án trong từng cặp, không cho người chấm biết tên mô hình.
+Báo tỷ lệ thắng kèm khoảng tin cậy, nêu rõ đơn vị lấy mẫu.
 \end{itemize}
 
-\subsection{Vì sao chỉ số thứ ba quan trọng nhất}
+\subsection{So sánh minh họa trên Kaggle}
 
-Chỉ số (iii) đo đúng điều kiện thứ ba trong đặc tả sản phẩm
-(Chương~\ref{sec:gioi-thieu}). Một mô hình đạt điểm cao ở (i) nhưng thấp ở (iii) là mô
-hình nguy hiểm: nó trả lời tự tin cả khi không có căn cứ. Giả thuyết của nhóm là
-DPO giúp nhiều nhất ở (iii), vì ``từ chối đúng cách'' là thứ khó dạy bằng SFT ---
-dữ liệu SFT gồm các cặp câu hỏi--đáp án, nên nó dạy mô hình \emph{luôn} trả lời.
-
-Đây là \emph{giả thuyết}, không phải kết quả. Nhóm không hứa DPO tốt hơn SFT và sẽ
-báo cả kết quả âm nếu có.
-
-\subsection{Phụ thuộc và giới hạn}
-
-D.5 cần cả ba mốc model (phụ thuộc D.3 và D.4), tập test khảo sát thật (phụ thuộc
-D.2), và người đánh giá mù --- là người thứ ba ngoài nhóm hoặc thành viên không
-tham gia tạo nhãn. Không có đủ các điều kiện này thì bảng ba hệ không thể lập.
-
-Hướng dùng RAG để cập nhật căn cứ pháp lý được trình bày ở Mục~\ref{sec:gioi-han}.
-
-%--------------------------------------------------------------------
-\section{Tổng hợp trạng thái Phần D}
+Theo kết quả Kaggle, mô hình nền và SFT dùng cùng lời nhắc, giải mã tham
+lam với tối đa 256 token mỗi đáp án trên Tesla T4. Tám câu gồm bốn câu
+chứng thực bản sao thuộc họ để riêng, hai câu thiếu điều kiện và hai câu
+ngoài phạm vi. Đáp án tham chiếu không nằm trong lời nhắc. Chỉ so sánh hai
+mô hình vì chưa có checkpoint SFT+DPO được xác nhận.
 
 \begin{center}
-\begin{tabular}{llp{0.46\textwidth}}
+\begin{tabular}{lrr}
 \toprule
-\textbf{Mã} & \textbf{Trạng thái} & \textbf{Khoảng cách còn lại}\\
+\textbf{Chỉ số} & \textbf{Base} & \textbf{SFT pilot}\\
 \midrule
-D.1 & Đã chốt phạm vi & Nguồn hộ tịch và chứng thực cấp xã tại Hà Nội; không suy sang cấp Sở\\
-D.2 & \motphan & 792 train và 6 validation ứng viên b05; chưa phát hành tập chính, chưa có tập test khảo sát\\
-D.3 & \motphan & Pilot đã so 4 cấu hình, chạy 5 seed với PPL validation 3,0983 $\pm$ 0,0088; chưa huấn luyện tập chính\\
-D.4 & \motphan & Có công cụ sinh cặp, chấm và huấn luyện; chưa có $\ge500$ cặp được chấm độc lập hoặc kết quả DPO\\
-D.5 & \chualam & Bị chặn bởi D.4 và tập test khảo sát; cần người đánh giá mù\\
-\midrule
-G5 & \motphan & Mã D.4 đã dùng A.4; chưa có kết quả đối chiếu trên minibatch ưu tiên thật\\
+Bị cắt trên tổng số đáp án & 2/8 & 4/8\\
+Khớp dấu hiệu trong phạm vi & 0/3 & 0/1\\
+Khớp dấu hiệu khi thiếu điều kiện & 2/2 & 1/2\\
+Có dấu hiệu từ chối khi ngoài phạm vi & 1/1 & 0/1\\
+Nêu đúng tên văn bản trong phạm vi & 0/3 & 0/1\\
 \bottomrule
 \end{tabular}
 \end{center}
+
+Các chỉ số dò dấu hiệu chỉ tính đáp án không rỗng và không bị cắt. Hai đáp
+án hoàn chỉnh ở nhóm ngoài phạm vi thuộc hai câu khác nhau, nên không so
+trực tiếp được. Dò từ khóa không đo độ chính xác pháp lý hoặc tỷ lệ phát
+biểu thiếu căn cứ. Trên tám câu này, chưa thấy lợi ích nhất quán của SFT.
+
+\textbf{Ví dụ lỗi.} Với câu hỏi về phí chứng thực bản sao nộp trực tiếp, mô
+hình nền không nêu số tiền; SFT nêu 1.000 đồng cho bản sao hộ tịch, không
+đúng thủ tục được hỏi. QĐ 387/QĐ-TTPVHCC, phụ lục VII, mục 2, tiểu mục 3.6,
+PDF tr.~8 ghi mức trần \textbf{200.000 đồng/bản}, không phải mức thu cố định.
+Bộ dò số không gắn cờ đáp án sai này. Với câu thiếu thông tin về xã/phường,
+mô hình nền nhận ra dữ kiện còn thiếu, còn SFT nêu một địa chỉ không có căn cứ.
+
+\subsection{Giới hạn của phép so sánh}
+
+Tỷ lệ từ chối đúng cần được đọc cùng độ chính xác: từ chối mọi câu hỏi không
+phải là hành vi mong muốn. Dữ liệu SFT có thể chứa đáp án mẫu yêu cầu làm rõ hoặc
+từ chối; kết quả trên tám câu không cho biết DPO có cải thiện hành vi này hay
+không. Chưa có đánh giá mù có người chấm trên tập khảo sát cho đủ ba mô hình.
+
+Hướng dùng RAG để cập nhật căn cứ pháp lý được trình bày ở Mục~\ref{sec:gioi-han}.
 

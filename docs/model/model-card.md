@@ -144,7 +144,7 @@ rõ đơn vị lấy mẫu.
 | Từ chối đúng khi ngoài phạm vi | — chưa đo | — chưa đo | — chưa đo |
 | Win rate (blind pairwise) + CI | — chưa đo | — chưa đo | — chưa đo |
 
-**Chưa có kết quả D.5 nào.** Tập test khảo sát chưa có, mốc SFT+DPO chưa tồn tại,
+**Chưa có kết quả D.5 theo đề.** Tập test khảo sát chưa có, chưa xác nhận có SFT+DPO,
 người đánh giá mù chưa được bố trí.
 
 ### 4.2b. Số đo đã có từ pilot SFT (không phải chỉ số D.5)
@@ -182,6 +182,25 @@ Cả hai đáp án chỉ ghi `[1]` không kèm nguồn truy xuất được.
 Lỗi #2 đúng là hiện tượng giả thuyết ở §4.3 dự đoán. ⚠️ Hai câu, một adapter huấn
 luyện trên 24 QA, không có người đánh giá mù → **quan sát định tính, không phải
 phép đo**.
+
+### 4.2d. Thí điểm tạo dữ liệu ưu tiên D.4
+
+Hai lượt trên cùng 24 câu hỏi pilot đều giữ **0/18 cặp train và 0/6 cặp validation**. Lượt v1 loại 11 cặp rỗng/bị cắt và 13 cặp không có quyết định đủ điều kiện. Lượt v2 loại 23 cặp vì lựa chọn đổi theo vị trí A/B và 1 cặp vì bị cắt. Nguồn: JSON v1 và ảnh log v2 do nhóm gửi.
+
+V3 trên Kaggle giữ **14/18 train và 2/6 validation**; đây là nhãn tự động, không có phiếu người thật. Tác vụ D.4 thoát với mã 1; chưa có traceback hay checkpoint DPO hoàn tất để xác minh. Không tính các cặp này vào 500 cặp chấm độc lập.
+
+### 4.2e. So sánh Base/SFT trên 8 câu minh họa
+
+| Dấu hiệu tự động | Base | SFT pilot |
+|---|---:|---:|
+| Trong phạm vi | 0/3 | 0/1 |
+| Thiếu điều kiện | 2/2 | 1/2 |
+| Ngoài phạm vi | 1/1 | 0/1 |
+| Bị cắt tại giới hạn token | 2/8 | 4/8 |
+
+Chỉ tính các đáp án hoàn chỉnh vào mẫu số của ba dòng đầu; hai đáp án ngoài phạm vi hoàn chỉnh thuộc hai câu khác nhau. Không mô hình nào nêu đúng tên QĐ 387 trong các đáp án trong phạm vi đã tính. SFT báo trần phí 1.000 đồng thay vì 200.000 đồng/bản theo PL VII, mục 2 §3.6, tr. 8; bộ dò số bỏ sót lỗi này. Chưa thấy lợi ích nhất quán của SFT trên 8 câu, không suy ra hiệu quả tổng quát.
+
+[Chi tiết trong báo cáo](../report/sections/05-phan-d.tex).
 
 ### 4.3. Giả thuyết của nhóm (chưa kiểm chứng)
 

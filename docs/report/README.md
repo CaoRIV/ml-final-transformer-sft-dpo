@@ -47,6 +47,7 @@ tài liệu tham khảo. Bốn phần A–D tương ứng Chương 2–5; chươ
 | Tệp | Nội dung | Yêu cầu của đề |
 |---|---|---|
 | `report.tex` | Preamble, trang bìa, mục lục, thư mục tham khảo | G7 |
+| `sections/00-loi-cam-on.tex` | Lời cảm ơn | |
 | `sections/00-tom-tat.tex` | Tóm tắt | |
 | `sections/00-thuat-ngu.tex` | Thuật ngữ và cách dùng trong đề tài | |
 | `sections/01-gioi-thieu.tex` | Bài toán, phạm vi, đầu vào/đầu ra, phân công | G1, G12 |

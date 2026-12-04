@@ -2,25 +2,25 @@
 \phantomsection
 \addcontentsline{toc}{chapter}{Tóm tắt}
 
-Báo cáo nghiên cứu kiến trúc Transformer và phương pháp tinh chỉnh mô hình ngôn
-ngữ cho bài toán hỏi đáp thủ tục hộ tịch, chứng thực tại Hà Nội \cite{de}.
-Nhóm cài đặt decoder nhân quả, LoRA và hàm mất mát DPO bằng PyTorch
-rồi đối chiếu kết quả với các phép tính tham chiếu. Sáu chứng minh làm rõ
-cơ sở của các thuật toán này; bốn bài tính kiểm tra kết quả trên ví dụ cụ thể.
-Mô hình ngôn ngữ ký tự trên bản \emph{Truyện Kiều} Trương Vĩnh Ký 1911 đạt PPL
-kiểm định $10{,}1948\pm0{,}0628$ (trung bình và độ lệch chuẩn mẫu của năm lượt
-huấn luyện độc lập).
+Báo cáo tìm hiểu cách Transformer dự đoán văn bản và cách tinh chỉnh mô hình
+ngôn ngữ để trả lời câu hỏi về thủ tục hộ tịch, chứng thực tại Hà Nội
+\cite{de}. Nhóm tự cài đặt các thành phần của Transformer, lớp LoRA và hàm
+mất mát DPO. Sáu chứng minh và bốn bài tính giải thích cơ sở của các phương pháp
+này. Mô hình dự đoán ký tự được huấn luyện trên \emph{Truyện Kiều}, bản
+Trương Vĩnh Ký năm 1911, đạt độ bối rối (PPL) $10{,}1948\pm0{,}0628$ trên tập
+kiểm định.
 
-Với ứng dụng hỏi đáp, nhóm tinh chỉnh thí điểm Qwen2.5-1.5B-Instruct bằng QLoRA
-trên bộ 24 cặp hỏi--đáp đã duyệt (18 huấn luyện, 6 kiểm định).
-Sau khi so bốn cấu hình trên tập kiểm định, nhóm chạy lặp cấu hình được chọn
-với năm seed độc lập và đạt PPL kiểm định $3{,}0983\pm0{,}0088$ (độ lệch chuẩn mẫu).
-Ở lượt hỏi thử ban đầu, mô hình trả sai thời hạn và không từ chối câu ngoài
-phạm vi. Số đo PPL không thay thế đánh giá độ chính xác
-và căn cứ pháp lý. Báo cáo chưa có kết quả DPO hoặc đánh giá mù ba mô hình
-trên tập kiểm thử khảo sát.
+Trong thử nghiệm hỏi đáp, nhóm tinh chỉnh có giám sát (SFT) mô hình
+Qwen2.5-1.5B-Instruct bằng 18 cặp hỏi--đáp có dẫn nguồn và dùng 6 cặp khác để
+kiểm định. Kết quả PPL là $3{,}0983\pm0{,}0088$. Cả hai giá trị PPL trong tóm tắt
+được báo cáo dưới dạng trung bình $\pm$ độ lệch chuẩn mẫu của năm lượt huấn
+luyện độc lập. PPL đo khả năng dự đoán văn bản, không đo câu trả lời có đúng
+với văn bản nguồn hay không.
+
+Khi so sánh trên tám câu hỏi minh họa, mô hình sau SFT chưa cho thấy cải thiện
+nhất quán so với mô hình nền. Để chuẩn bị cho bước tinh chỉnh theo ưu tiên
+(DPO), nhóm lọc tự động và giữ 16 trong 24 cặp câu trả lời. Các cặp này chưa
+được người chấm đánh giá và chưa có kết quả xác nhận huấn luyện DPO hoàn tất.
+Kết quả ứng dụng ở mức thí điểm, chưa thay thế đánh giá trên tập câu hỏi khảo sát.
 
 \textbf{Từ khóa:} Transformer, LoRA, SFT, DPO, hỏi đáp thủ tục hành chính.
-
-\smallskip
-Nhóm đã duyệt nội dung các phần A, B và C.

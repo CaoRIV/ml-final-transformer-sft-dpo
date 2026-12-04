@@ -72,7 +72,7 @@ Chọn **một** bài, giải lại rồi so với notebook.
 | 4.1 | C.2 (dễ nhất) | Tự đếm tham số 1 khối với `d=64, f=128`. Phải ra **33.472** | | |
 
 Công thức để tự đếm: `4d² + 2df + 9d + f`. Notebook đối chiếu:
-[05_transformer_block_cost.ipynb](../../notebooks/05_transformer_block_cost.ipynb).
+[05_c2_transformer_block_complexity.ipynb](../../notebooks/05_c2_transformer_block_complexity.ipynb).
 
 ---
 

@@ -4,7 +4,7 @@
 
 AI đối chiếu văn bản gốc, ghi URL, phiên bản, SHA-256 và trang cho 47 mã thủ tục. AI phân loại theo phạm vi dữ liệu và đề xuất phân bổ 2.000 câu theo tám nhóm. Việc kiểm trang nguồn và dựng lại lô b03 là kiểm bằng phần mềm. Phiên này chỉ bổ sung chứng cứ và tài liệu D.1. [Bảng bàn giao và giới hạn](../data/source-audit.md#6-bản-chốt-nguồn-ngày-02122026).
 
-Đây là ghi nhận hỗ trợ, không phải xác nhận nhóm đã đáp ứng quy định tài khoản AI. Đề gốc phần II trang2 ghi: “Không dùng bản AI miễn phí”. Nhóm cần bảo đảm công cụ sử dụng phù hợp; không diễn giải quy định này thành cấm Colab miễn phí.
+Đề gốc, mục II, tr. 2 yêu cầu khai báo phạm vi và ghi rõ “Không dùng bản AI miễn phí”. Các ghi chú về gói tài khoản dưới đây phản ánh thông tin có tại từng phiên; xem xác nhận của nhóm ở mục rà soát hồ sơ cuối kỳ. Quy định này không phải lệnh cấm dùng Colab miễn phí.
 
 ## Phiên chuẩn bị hồ sơ tuần1
 
@@ -155,6 +155,7 @@ Khi lập báo cáo cuối, chuyển nhật ký này thành phụ lục khai bá
 - Nhóm chạy resume trên Kaggle và gửi nội dung `resumed_from.json` cùng dòng metrics epoch 2. AI đối chiếu với log lần chạy liên tục đã lưu; chỉ hai trường bộ nhớ đỉnh khác. AI không chạy GPU, mở trọng số hay thực hiện đánh giá độc lập trên người dùng.
 - AI triển khai notebook hỏi thử riêng cho Kaggle (suy luận từ `best_adapter/`, không tái huấn luyện), viết hai câu minh họa, dùng lại prompt SFT và kiểm đường sinh trên CPU với Qwen2 thu nhỏ cùng adapter thử. Không dùng `USER_TEST`, không ghi đáp án mô hình thử thành kết quả pilot và chưa chạy adapter thật trên Kaggle.
 - AI đọc ảnh hai đầu ra hỏi thử do nhóm gửi, đối chiếu câu thời hạn với đoạn chính văn 1852 đã lưu và nhận diện lỗi không từ chối câu ngoài phạm vi. Không chấm thay người đánh giá D.5 hoặc tạo cặp DPO.
+- AI biên tập các ô Markdown của notebook hỏi thử cho bản trình diễn: tách cấu hình Kaggle, tình huống trên slide và phụ lục hiệu chuẩn. Không đổi ô Python, checkpoint hoặc kết quả đã lưu; không chạy lại suy luận.
 
 ## D.2 — mở rộng tập chính, lô b01
 
@@ -267,3 +268,36 @@ Khi lập báo cáo cuối, chuyển nhật ký này thành phụ lục khai bá
 
 - AI hỗ trợ nối notebook và CLI với đúng release-01, tái dùng luồng sinh và tự chấm A/B hai thứ tự. Hồ sơ phân biệt nhãn mô hình với phiếu người thật, không gán số cặp đạt trước khi chạy và không tính vào 500 cặp của đề.
 - AI đóng bản notebook nhập thẳng vào Kaggle, nhúng ZIP chỉ chứa mã có SHA-256 và cấu hình sẵn chế độ pilot. Không nhúng QA, checkpoint hoặc thông tin đăng nhập; không tự đăng tải hay chạy GPU khi chưa có phiên Kaggle truy cập được.
+- Từ log Kaggle giữ 0/24, AI tăng ngân sách sinh và thay chấm tự do bằng so logit A/B/T của mô hình nền ở hai thứ tự, ghi lý do loại chi tiết và đóng notebook v2. Không tự gán nhãn người thật hoặc khẳng định kết quả GPU chưa chạy.
+- Sau khi v2 giữ 0/24 vì thiên lệch vị trí, AI cài quy tắc chấm từng đáp án theo tham chiếu, lọc điểm gần nhau, thêm phép kiểm tái dùng đáp án và đóng notebook v3. Không tự tạo số đo huấn luyện, không tính nhãn tự động là phiếu người thật.
+- AI tổng hợp `label-summary.json` v1 và ảnh log v2 do nhóm gửi để cập nhật phần D.4 trong báo cáo. Chỉ ghi kết quả sinh/lọc đã có bằng chứng; không suy diễn lượt v3, nhãn người thật hay kết quả huấn luyện.
+
+## D.5 — minh họa tự động Base và SFT pilot
+
+- AI soạn câu minh họa dựa trên phụ lục đã ghim và tình huống ngoài phạm vi, cài quy tắc nhận diện tín hiệu cùng notebook Kaggle. Không thu câu khảo sát, không gán nhãn người chấm, không tạo kết quả suy luận GPU.
+- AI ghép notebook chạy D.4/D.5 theo thứ tự, tự tổng hợp số cặp và tín hiệu từ mô hình thực sự được chạy; không công nhận nhãn tự động là nhãn người thật và không tạo số liệu GPU.
+- AI đối chiếu JSON và 16 đáp án Kaggle nhóm gửi, tổng hợp mẫu số tín hiệu và rà ví dụ phí theo phụ lục chính thức. Báo lỗi D.4 đúng mã thoát, không suy diễn nguyên nhân hay gán đây là kết quả chấm mù.
+
+## 02/12/2026 — Tài liệu ôn vấn đáp Phần B
+
+- AI đối chiếu sáu câu với đề gốc ngày 12/11/2026, tr. 18–19, và bản chứng minh của nhóm. AI soạn tài liệu ôn bằng LaTeX gồm bảng ký hiệu, chứng minh từng bước, ví dụ minh họa, câu hỏi tự kiểm và liên hệ với D.3–D.5. Liên hệ dựa trên hồ sơ và mã dự án, phân biệt kiến trúc, pilot, quy trình dự kiến và yêu cầu của đề. Tài liệu ôn không tạo nhãn, số đo huấn luyện hay kết quả đánh giá.
+- AI biên dịch hai lượt bằng XeLaTeX (MiKTeX 25.12 Portable), đối chiếu ví dụ số, kiểm liên kết mục lục và rà hiển thị đủ 16 trang trước khi bàn giao.
+
+## Rà soát hồ sơ cuối kỳ
+
+- AI biên tập báo cáo, đối chiếu phạm vi và kết quả D với hiện vật trong kho, dọn bản LaTeX/PDF trung gian có thể tái tạo và biên dịch lại. Không suy từ việc hoàn thành mã sang kết quả thực nghiệm không có hiện vật.
+- AI điều chỉnh dàn trang bìa báo cáo: bỏ nhãn vai trò, thêm khung viền và hoa văn góc.
+- AI soạn lời cảm ơn theo thông tin nhóm cung cấp và đưa vào phần đầu báo cáo.
+- Nhóm xác nhận sử dụng Codex qua ChatGPT Plus và Claude Code qua Claude Pro. Phụ lục ghi theo thông tin này và phân biệt việc AI hỗ trợ xây dựng quy trình SFT/DPO với kết quả huấn luyện.
+- AI viết lại phần tóm tắt để phân biệt nội dung lý thuyết, kết quả tinh chỉnh thí điểm và giới hạn đánh giá; giữ nguyên số liệu đã đối chiếu.
+- AI biên tập Chương 1, bổ sung ví dụ minh họa và làm rõ phạm vi, đầu vào, đầu ra, hai nhánh nghiên cứu và cấu trúc báo cáo.
+
+## 02/12/2026 — Bộ đề luyện kiểm tra Học máy
+
+- AI đối chiếu hai tập bài tập, đề kiểm tra mẫu và đáp án mẫu do người dùng cung cấp. AI tạo dữ kiện cho 20 đề luyện, tính đáp số, soạn lời giải và biểu điểm, rồi kiểm tra cấu trúc và hiển thị PDF. Các kịch bản cấu trúc là dự đoán phục vụ ôn tập dựa trên tài liệu đã cho. Bộ đề ôn tập được lưu riêng khỏi báo cáo Đề tài 9.
+
+- Sau khi người dùng cung cấp phạm vi kiểm tra do thầy thông báo, AI biên soạn một bộ 20 đề mới dành riêng cho bảy chủ đề học máy cơ bản. Bộ mới bám thứ tự 10 câu và điểm từng ô của đề mẫu. AI rà đối chiếu dữ kiện với bộ trước, kiểm số học các đáp án và kiểm hiển thị PDF. Dự đoán về cấu trúc đề chính thức được ghi là giả định luyện tập.
+
+## Chuẩn hóa bộ notebook
+
+- AI biên tập Markdown và chuẩn hóa tên tệp của bộ notebook trong `notebooks/`, giữ các số thứ tự hiện có, cập nhật liên kết trong tài liệu. Không đổi mã Python, đầu vào, checkpoint hay kết quả thí nghiệm; không chạy lại huấn luyện hoặc suy luận trên GPU.

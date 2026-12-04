@@ -48,7 +48,7 @@ Git ban đầu sạch trên nhánh `main`, có upstream `origin/main`; remote c�
 ## Bằng chứng kiểm tra giai đoạn khởi tạo (lịch sử)
 
 - Đã kiểm kê và đọc tài liệu gốc nêu trên; chưa thu thập thủ tục, khảo sát, QA, cặp ưu tiên hoặc chạy huấn luyện.
-- Đã chạy tuần tự tất cả ô code của `00_environment_check.ipynb` trong một namespace sạch bằng Python3.11.6 trên máy hiện tại; output ghi JSON môi trường và danh sách gói vào thư mục tạm, đọc lại JSON xác nhận tách nguồn bằng chứng. Đã xóa thư mục tạm sau kiểm tra.
+- Đã chạy tuần tự tất cả ô code của `00_colab_runtime_check.ipynb` trong một namespace sạch bằng Python3.11.6 trên máy hiện tại; output ghi JSON môi trường và danh sách gói vào thư mục tạm, đọc lại JSON xác nhận tách nguồn bằng chứng. Đã xóa thư mục tạm sau kiểm tra.
 - Lần kiểm tra đầu phát hiện lỗi escape xuống dòng trong ô lưu báo cáo; đã sửa và chạy lại thành công.
 - Máy hiện tại không có PyTorch trong interpreter kiểm tra; `nvidia-smi` không tìm thấy. Notebook báo `gpu_smoke.status = not_run`, lý do `PyTorch is not installed`; **không có bằng chứng GPU chạy tại máy này**.
 - Chưa chạy giao diện Colab, nhánh mount Drive, CUDA hay SFT/DPO. Người dùng cần chạy notebook trong phiên Colab mới. Không cài lại PyTorch trong phiên này.
@@ -115,24 +115,24 @@ Git ban đầu sạch trên nhánh `main`, có upstream `origin/main`; remote c�
 
 ## A.1 — bằng chứng triển khai trên CPU
 
-- [Mã](../../src/attention.py), [notebook dẫn xuất và minh họa](../../notebooks/01_attention_decoder.ipynb), [kiểm số học](../../tests/test_attention.py). Đầu vào tensor tự tạo; seed 42, cấu hình minh họa B=2, T=5, D=12, H=3, D_ff=24. Không dùng dữ liệu hành chính hoặc bản văn ký tự.
+- [Mã](../../src/attention.py), [notebook dẫn xuất và minh họa](../../notebooks/01_a1_causal_transformer_decoder.ipynb), [kiểm số học](../../tests/test_attention.py). Đầu vào tensor tự tạo; seed 42, cấu hình minh họa B=2, T=5, D=12, H=3, D_ff=24. Không dùng dữ liệu hành chính hoặc bản văn ký tự.
 - AI đã thực thi tuần tự các ô code trong tiến trình Python 3.12.0 sạch, PyTorch 2.15.0+cpu trong môi trường riêng `.cache/a1-cpu` trên Windows. Trọng số ví dụ cho đầu ra `[2, 3, 6]`; đổi giá trị cuối thành 120 cho `[2, 3, 42]`. Đầu ra block `(2, 5, 12)`, sai khác tiền tố lớn nhất khi đổi token cuối: `0.0`. Cả 5 kiểm thử CPU đạt, gồm đối chiếu đầu ra/gradient MHA và PE. PyTorch cảnh báo không có NumPy; các phép kiểm chạy hoàn toàn bằng tensor PyTorch.
 - Tái lập trong môi trường đã tạo từ thư mục gốc: `.cache\a1-cpu\Scripts\python.exe -m unittest discover -s tests -p "test_attention.py" -v`. Chưa chạy giao diện Colab hoặc đo GPU. Đây không phải A.2–A.4, PPL hay 5 lần huấn luyện; nếu bước sau cần GPU thì bàn giao notebook để Hà chạy trên Colab.
 
 ## A.4 — bằng chứng kiểm loss DPO trên CPU
 
-- [Hàm loss](../../src/dpo.py), [dẫn xuất và ví dụ](../../notebooks/02_dpo_loss.ipynb), [bộ kiểm](../../tests/test_dpo.py). Đã thực thi tuần tự các ô code trong tiến trình sạch của môi trường A.1 (Python 3.12.0, PyTorch 2.15.0+cpu); không cài thêm gói, không dùng số ngẫu nhiên. Cảnh báo thiếu NumPy không ảnh hưởng các phép kiểm tensor.
+- [Hàm loss](../../src/dpo.py), [dẫn xuất và ví dụ](../../notebooks/02_a4_dpo_objective.ipynb), [bộ kiểm](../../tests/test_dpo.py). Đã thực thi tuần tự các ô code trong tiến trình sạch của môi trường A.1 (Python 3.12.0, PyTorch 2.15.0+cpu); không cài thêm gói, không dùng số ngẫu nhiên. Cảnh báo thiếu NumPy không ảnh hưởng các phép kiểm tensor.
 - Với một cặp minh họa, beta 0,5 và độ chênh policy bằng reference: loss 0,69314718, gradient theo hai log-xác suất policy là −0,25 và +0,25. Tăng log-xác suất chosen thêm 1 thì loss còn 0,47407698. Cả 4 kiểm thử CPU đạt, gồm so loss/gradient với cross-entropy hai lớp trên minibatch và kiểm biên ±1000.
 - A.4 đã chốt theo yêu cầu cài đặt và đối chiếu trên CPU. Mã D.4 gọi trực tiếp loss A.4, nhưng chưa có kết quả đối chiếu trên minibatch ưu tiên thật để chốt G5.
 
 ## A.3 — bằng chứng kiểm LoRA trên CPU
 
-- [Lớp LoRALinear](../../src/lora.py), [notebook dẫn xuất](../../notebooks/03_lora_linear.ipynb) và [bộ kiểm](../../tests/test_lora.py). AI chạy các ô code tuần tự trong tiến trình sạch của môi trường A.1: Python 3.12.0, PyTorch 2.15.0+cpu, float64, seed 42. Không cài thêm gói. Có cảnh báo thiếu NumPy; các phép tính chỉ dùng tensor PyTorch.
+- [Lớp LoRALinear](../../src/lora.py), [notebook dẫn xuất](../../notebooks/03_a3_lora_linear_adapter.ipynb) và [bộ kiểm](../../tests/test_lora.py). AI chạy các ô code tuần tự trong tiến trình sạch của môi trường A.1: Python 3.12.0, PyTorch 2.15.0+cpu, float64, seed 42. Không cài thêm gói. Có cảnh báo thiếu NumPy; các phép tính chỉ dùng tensor PyTorch.
 - Với k=12, d=8, r=2, alpha=6: 40 tham số học, 96 trọng số nền và 8 phần tử bias đóng băng. Sau hai bước SGD trên tensor minh họa, cập nhật có hạng 2; đầu ra khác lớp nền tối đa 0,334292. Sai khác lớn nhất trước/sau gộp là 4,44 × 10⁻¹⁶. Cả 3 kiểm thử đạt, gồm lớp có/không có bias, nhiều rank, gradient và đối chiếu `linear` với trọng số gộp tường minh. Không phải kết quả tinh chỉnh phần D hoặc đo tốc độ/VRAM.
 
 ## A.2 — đã có PPL validation do nhóm chạy
 
-- [Notebook A.2](../../notebooks/04_char_lm.ipynb) dùng [LM ký tự](../../src/char_lm.py) với decoder A.1; [lệnh huấn luyện](../../scripts/train_char_lm.py) chạy độc lập seed 41–45, tổng hợp PPL trung bình và SD mẫu. Mỗi seed lưu cấu hình, danh tính dữ liệu, trạng thái model/optimizer/RNG và kết quả validation vào checkpoint cuối từng epoch.
+- [Notebook A.2](../../notebooks/04_a2_character_language_model.ipynb) dùng [LM ký tự](../../src/char_lm.py) với decoder A.1; [lệnh huấn luyện](../../scripts/train_char_lm.py) chạy độc lập seed 41–45, tổng hợp PPL trung bình và SD mẫu. Mỗi seed lưu cấu hình, danh tính dữ liệu, trạng thái model/optimizer/RNG và kết quả validation vào checkpoint cuối từng epoch.
 - AI đã chạy tuần tự các ô notebook từ tiến trình sạch: Python 3.12.0, PyTorch 2.15.0+cpu, CUDA không khả dụng. `abc → bcd`: NLL tính từ logits và cross-entropy đều là 1,967676. Trên **chuỗi minh họa tự tạo**, 2 epoch, 9 target validation mỗi seed: PPL trung bình 3,7951 ± 0,5770 (SD mẫu, 5 seed). Không phải kết quả của văn bản tiếng Việt được chọn.
 - 7 kiểm thử CPU đạt, gồm: không nhìn ký tự tương lai; PPL khi minibatch cuối ngắn và có UNK; cửa sổ không vượt split; nạp fixture qua pipeline thật và từ chối khi artifact bị sửa; chặn thiếu quyền huấn luyện; ngắt rồi resume trùng trọng số khi chạy liên tục trên CPU; từ chối resume nhầm seed.
 - [Rà soát quyền ngày 25/11/2026](../data/char-corpus.md#22-rà-soát-quyền-revision-206607--chưa-đủ-căn-cứ) không xác lập được quyền cho phần Quốc ngữ của `206607`. Revision cũ được giữ dưới dạng audit, không dùng cho Colab hoặc huấn luyện.
@@ -159,21 +159,21 @@ Theo Hà, giảng viên không cung cấp Q/K/V; nhóm chốt C.1 với bộ t�
 
 Mốc đối chiếu: $QK^\top$ có ba hàng `(2, −4, 0)`, `(3, −4, −4)`, `(1, 0, −4)`. Sau khi chia cho $\sqrt{2}$, che các cột $j>i$ trước softmax theo hàng rồi nhân V, đầu ra làm tròn 6 chữ số là `(−1, 0)`, `(−1, 0.007035)`, `(−0.980855, 0.304771)`. Đã đối chiếu phép tính vô hướng với A.1 trên CPU, float64.
 
-[Lời giải C.1 từng token](../../notebooks/08_causal_attention_example.ipynb) trình bày ma trận điểm sau scale/mask, cách chuẩn hóa từng hàng và tổng có trọng số trên V. Đã chạy notebook trên CPU, xác nhận đúng bộ số theo seed và đối chiếu cả trọng số attention lẫn đầu ra với A.1. Sai khác tuyệt đối lớn nhất của đầu ra so với biểu thức tính tay: $1,30\times10^{-17}$.
+[Lời giải C.1 từng token](../../notebooks/08_c1_causal_attention_calculation.ipynb) trình bày ma trận điểm sau scale/mask, cách chuẩn hóa từng hàng và tổng có trọng số trên V. Đã chạy notebook trên CPU, xác nhận đúng bộ số theo seed và đối chiếu cả trọng số attention lẫn đầu ra với A.1. Sai khác tuyệt đối lớn nhất của đầu ra so với biểu thức tính tay: $1,30\times10^{-17}$.
 
 ## C.2 — số tham số và phép tính một block
 
-- [Lời giải và kiểm CPU](../../notebooks/05_transformer_block_cost.ipynb), theo đề tr. 19, dùng đúng `DecoderBlock` A.1. Một khối có $4d^2+2df+9d+f$ tham số; một forward dense trên một chuỗi dùng $4nd^2+2ndf+2n^2d$ MAC ở các tích ma trận, với $d=d_{model}$, $f=d_{ff}$. Mask không giảm kích thước tích dense.
+- [Lời giải và kiểm CPU](../../notebooks/05_c2_transformer_block_complexity.ipynb), theo đề tr. 19, dùng đúng `DecoderBlock` A.1. Một khối có $4d^2+2df+9d+f$ tham số; một forward dense trên một chuỗi dùng $4nd^2+2ndf+2n^2d$ MAC ở các tích ma trận, với $d=d_{model}$, $f=d_{ff}$. Mask không giảm kích thước tích dense.
 - AI chạy hai ô code tuần tự với Python 3.12.0, PyTorch 2.15.0+cpu. `numel()` khớp từng lớp và tổng; `aten::addmm` và `aten::bmm` khớp công thức ở $n=64,128,256$ và khi đổi 4 sang 8 head mà giữ $d$ cố định. Ở cấu hình A.2 ($d=64$, $f=128$, $h=4$, $n=128$): **33.472 tham số, 6.291.456 MAC = 12.582.912 FLOP matmul**. Không phải FLOP toàn mô hình, chi phí backward hay đo thời gian thực tế.
 
 ## C.3 — tham số LoRA Q/V và bộ nhớ 4 bit
 
-- [Notebook C.3](../../notebooks/06_lora_qlora_cost.ipynb) dùng Qwen2.5-1.5B-Instruct revision `989aa7980e4cf806f80c7fef2b1adb7bc71aa306`. Do GQA, V chỉ có 256 chiều ra, Q có 1.536. Tổng tham số học cả 28 khối là `136192 × r`; `numel()` của `LoRALinear` A.3 trên tensor meta khớp cho cả ba rank. Tổng tham số nền trước lượng tử hóa khớp metadata safetensors: 1.543.714.304.
+- [Notebook C.3](../../notebooks/06_c3_lora_qlora_memory_estimate.ipynb) dùng Qwen2.5-1.5B-Instruct revision `989aa7980e4cf806f80c7fef2b1adb7bc71aa306`. Do GQA, V chỉ có 256 chiều ra, Q có 1.536. Tổng tham số học cả 28 khối là `136192 × r`; `numel()` của `LoRALinear` A.3 trên tensor meta khớp cho cả ba rank. Tổng tham số nền trước lượng tử hóa khớp metadata safetensors: 1.543.714.304.
 - Đã chạy tuần tự bằng Python 3.12.0, PyTorch 2.15.0+cpu. Kịch bản không offload, NF4 + double quantization, phần nền còn lại 16 bit, adapter/grad/hai moment FP32: tổng thường trú lần lượt 1,0726 / 1,0807 / 1,0969 GiB. Với microbatch 1, chuỗi 512, cộng các đầu vào khối được checkpoint và hai tensor FP32 cỡ logits: 1,6932 / 1,7013 / 1,7175 GiB. Không phải peak thực đo hoặc bằng chứng T4 chạy vừa; không huấn luyện hay chọn mô hình D.3.
 
 ## C.4 — loss và gradient của một cặp DPO
 
-- [Notebook C.4](../../notebooks/07_dpo_loss_gradient.ipynb) dẫn từ logit B.5 đến hai gradient theo log-xác suất policy và công thức gradient theo tham số mô hình. Với **số minh họa**, tỷ số xác suất chosen/rejected là 2 ở policy và 4 ở reference. Tại β = 1: margin = −ln 2, loss = ln 3 và gradient theo hai log-xác suất policy là (−2/3, +2/3). PDF tr. 19 không kèm bộ số.
+- [Notebook C.4](../../notebooks/07_c4_dpo_loss_and_gradients.ipynb) dẫn từ logit B.5 đến hai gradient theo log-xác suất policy và công thức gradient theo tham số mô hình. Với **số minh họa**, tỷ số xác suất chosen/rejected là 2 ở policy và 4 ở reference. Tại β = 1: margin = −ln 2, loss = ln 3 và gradient theo hai log-xác suất policy là (−2/3, +2/3). PDF tr. 19 không kèm bộ số.
 - Đã chạy toàn bộ ô bằng Python 3.12.0, PyTorch 2.15.0+cpu, float64. So công thức vô hướng với A.4/autograd cho margin âm, bằng 0 và dương ở β = 0,1; 1; 2; 8. Reference không nhận gradient. Đây là bài tính, không huấn luyện hay chọn β cho D.4.
 
 ## D.1 — đối chiếu nguồn ngày 25/11/2026
@@ -212,6 +212,19 @@ Mốc đối chiếu: $QK^\top$ có ba hàng `(2, −4, 0)`, `(3, −4, −4)`, 
 - `USER_TEST`: Thế đề nghị mời lớp và người thân. Hà phụ trách xác nhận G-01–G-06 và quyền truy cập trước khi mời; Thế chỉ chuyển lời mời tới người từ đủ 18 tuổi, không nhận phiếu hoặc xem câu hỏi. Người thu/kiểm ẩn danh được chỉ định riêng; nếu chưa bố trí được vai trò tách khỏi soạn QA, tune và chấm DPO thì chưa thu. Dùng [phiếu consent và khảo sát tách riêng](../data/consent-and-survey.md); không phát Google Forms hay nhận câu trả lời qua chat.
 - **Quyết định lịch đề xuất:** ngay sau hiệu chuẩn, so thời gian còn trống của từng người với số cặp thực sự có thể hoàn thành, kể cả cặp hòa/loại và thời gian GPU cho DPO, D.5. Nếu không khả thi, Hà xin gia hạn ngay; nếu chưa được chấp thuận, giữ hạn 23h59 ngày 01/12 và nộp số liệu thực, nêu rõ phần thiếu. Không đợi đủ 394 phiếu mới tổ chức các việc độc lập này.
 
-## D.4 — thí điểm minh chứng trên release-01
+## D.4 — chốt phạm vi sinh và lọc cặp trên release-01
 
-- Theo phạm vi minh chứng người dùng chốt, ưu tiên [một lượt DPO với nhãn mô hình](../data/d4-dpo.md#thí-điểm-dpo-tối-đa-24-cặp-trên-kaggle-private), không chờ đủ phiếu và không lấy b03/b05 lên Kaggle. Lượt này thử tối đa 18 cặp train + 6 cặp validation, bỏ cặp lỗi hoặc không có lựa chọn nhất quán. Giữ cổng D.4 chính nguyên trạng. Chưa có số cặp giữ lại hay số đo DPO trên GPU.
+- Thí điểm chỉ dùng `release-01`, tối đa 18 train + 6 validation; không tải b03/b05. Theo `label-summary.json` nhóm gửi, lượt v1 giữ **0/24**: 11 cặp rỗng hoặc bị cắt, 13 không có quyết định đủ điều kiện; chưa huấn luyện DPO. Chưa có log từng cặp để tách nguyên nhân chi tiết của v1.
+- Ảnh Kaggle v2 do nhóm gửi: 23/23 cặp được chấm chọn cùng vị trí A/B khi đổi thứ tự (18 train, 5 validation); 1 cặp validation bị cắt. Giữ 0/24, chưa huấn luyện DPO.
+- [Bản v3](../data/d4-dpo.md#thí-điểm-dpo-tối-đa-24-cặp-trên-kaggle-private) chấm riêng từng đáp án theo khớp tham chiếu. JSON Kaggle do nhóm gửi: giữ **14/18 train, 2/6 validation**, 0 phiếu người thật. Lọc bỏ 4 cặp khớp thấp, 3 cặp điểm gần nhau, 1 cặp bị cắt. `dpo_input_ready=true` nhưng `stage_failed`, mã thoát 1; chưa có traceback để xác định lỗi và chưa xác nhận DPO hoàn tất. Không tính vào 500 cặp có hai người chấm.
+
+## D.5 — kết quả minh họa Base và SFT pilot
+
+- Đã soạn 8 câu minh họa cố định không dùng dữ liệu người: 4 câu chứng thực bản sao thuộc họ holdout, 2 câu thiếu điều kiện và 2 câu ngoài phạm vi. Căn cứ câu trong phạm vi là QĐ 387/QĐ-TTPVHCC, PL VII, mục 2, tr. 7–8; không đưa đáp án hoặc đoạn dẫn vào prompt suy luận.
+- Theo `demo-summary.json` và 16 đáp án nhóm gửi từ Kaggle, hai mô hình dùng cùng prompt greedy, tối đa 256 token trên Tesla T4. Base/SFT bị cắt lần lượt **2/8 và 4/8**. Số khớp tín hiệu trên đáp án hoàn chỉnh: trong phạm vi **0/3 và 0/1**; thiếu điều kiện **2/2 và 1/2**; ngoài phạm vi **1/1 và 0/1** (hai mẫu số ngoài phạm vi thuộc hai câu khác nhau).
+- Chưa thấy lợi ích nhất quán của SFT. Ví dụ: SFT nêu trần phí 1.000 đồng ngoài căn cứ của câu hỏi, trong khi QĐ 387 PL VII, mục 2 §3.6, tr. 8 ghi 200.000 đồng/bản; bộ dò số bỏ sót. Đã lưu JSON nhóm cung cấp tại `.cache/d3-kaggle/received-d-auto-demo/`. Không có DPO, `USER_TEST`, chấm mù hoặc chỉ số D.5 theo đề.
+
+## Rà soát hồ sơ cuối kỳ
+
+- Nhóm xác nhận đã hoàn thành phạm vi công việc A–D. Báo cáo phân biệt xác nhận này với việc đạt từng tiêu chí của đề: hiện vật D vẫn là dữ liệu ứng viên, kết quả SFT thí điểm, lượt lọc cặp tự động và so sánh minh họa.
+- Dọn bản biên dịch trung gian có thể tái tạo; giữ mã, notebook, tài liệu ôn, hồ sơ nguồn và hiện vật thực nghiệm.

@@ -1,31 +1,75 @@
 \chapter{Giới thiệu}
 \label{sec:gioi-thieu}
 
-\section{Bài toán}
+\section{Bối cảnh và mục tiêu}
 
-Thông tin về hồ sơ, thời hạn và lệ phí của thủ tục hộ tịch, chứng thực tại Hà
-Nội nằm ở nhiều văn bản và thay đổi theo thời gian. Đề tài xây dựng trợ lý nhận
-câu hỏi tiếng Việt, trả lời theo đúng điều kiện áp dụng và dẫn văn bản để người
-dùng tra cứu. Khi câu hỏi ngoài phạm vi hoặc chưa đủ căn cứ, trợ lý cần nêu giới
-hạn thay vì dự đoán câu trả lời.
+Khi chuẩn bị hồ sơ hộ tịch hoặc chứng thực, người dân thường cần biết phải nộp
+giấy tờ gì, chờ bao lâu và đóng khoản phí nào. Các thông tin này có thể nằm ở
+nhiều văn bản; câu trả lời còn phụ thuộc vào cấp giải quyết, kênh nộp và phiên
+bản quy định. Chẳng hạn, câu hỏi ``Xin bản sao thì mất bao lâu?'' chưa cho biết
+người hỏi cần bản sao trích lục hộ tịch hay chứng thực bản sao từ bản chính.
+Đưa ra ngay một thời hạn có thể dẫn đến trả lời nhầm thủ tục.
 
-\section{Phương pháp và phạm vi}
+Đề tài 9 kết hợp hai mục tiêu: tìm hiểu cách Transformer dự đoán văn bản và
+khảo sát cách tinh chỉnh mô hình ngôn ngữ cho bài toán hỏi đáp thủ tục hành
+chính \cite[tr.~18--19]{de}. Trong bài toán này, một câu trả lời hữu ích không
+chỉ dễ đọc mà còn phải nêu đúng điều kiện và dẫn được văn bản để người dùng
+tự đối chiếu.
 
-Theo Đề tài 9 \cite[tr.~18--19]{de}, nhóm tự cài đặt các thành phần Transformer,
-LoRA và hàm mất mát DPO (Phần~A), chứng minh các tính chất nền tảng (Phần~B), rồi
-đối chiếu công thức với bài tính cụ thể (Phần~C). Mô hình ký tự ở A.2 kiểm tra
-khả năng huấn luyện của decoder tự cài đặt; nó không phải mô hình nền của trợ lý.
+\section{Phạm vi, đầu vào và đầu ra}
 
-Trong Phần~D, tinh chỉnh có giám sát (SFT) học từ đáp án mẫu có dẫn nguồn.
-Tối ưu theo ưu tiên (DPO) dùng các cặp đáp án cùng câu hỏi, xếp hạng theo độ
-chính xác, độ đầy đủ và trích dẫn. Hàm mất mát tự cài ở A.4 được tích hợp vào mã
-D.4; việc kiểm trên minibatch ưu tiên thật được báo cáo riêng ở Mục~\ref{sec:d4}.
-Các thuật ngữ chính được giải thích ở bảng đầu báo cáo. Mọi logarit là logarit
-tự nhiên; đầu vào minh họa được ghi riêng với kết quả thực nghiệm.
+Nhóm giới hạn nguồn nghiên cứu ở các thủ tục hộ tịch và chứng thực trong
+nước do cấp xã giải quyết tại Hà Nội (Mục~\ref{sec:d1}). Đầu vào là câu hỏi
+tiếng Việt diễn đạt tự nhiên; người hỏi không cần biết trước mã thủ tục hay
+số hiệu văn bản. Đầu ra mong muốn phụ thuộc vào thông tin có thể xác định:
 
-\section{Phân công}
+\begin{itemize}[leftmargin=2em]
+\item \textbf{Đủ thông tin và có căn cứ:} trả lời nội dung được hỏi, nêu điều
+kiện áp dụng và dẫn văn bản, điều hoặc mục tương ứng.
+\item \textbf{Thiếu điều kiện hoặc nguồn chưa rõ:} hỏi lại chi tiết làm thay
+đổi đáp án, hoặc nói rõ chưa đủ căn cứ để kết luận.
+\item \textbf{Ngoài phạm vi:} nêu giới hạn, không suy rộng quy định của Hà
+Nội sang địa phương hoặc cấp giải quyết khác.
+\end{itemize}
 
-Cao Văn Hà thực hiện bản đầu, tổng hợp và nộp báo cáo. Hà Mạnh Thế và Trần Duy
-Hưng luân phiên rà soát A--D. Riêng D.4, theo quy trình đã thống nhất, Thế và
-Hưng chấm độc lập toàn bộ các cặp được giao; Hà phân xử sau khi khóa nhãn và
-tính mức đồng thuận.
+Trợ lý được thiết kế để hỗ trợ tra cứu, không dùng để quyết định hồ sơ hay
+thay thế hướng dẫn chính thức của cơ quan có thẩm quyền.
+
+\section{Phương pháp nghiên cứu}
+
+\textbf{Kiểm chứng phương pháp.} Nhóm tự cài đặt các thành phần của
+Transformer bằng PyTorch và huấn luyện một mô hình nhỏ dự đoán ký tự tiếp
+theo trên \emph{Truyện Kiều}. Nhóm cũng cài đặt LoRA và hàm mất mát DPO,
+đối chiếu với công thức và các phép tính tham chiếu. Mô hình ký tự dùng
+để kiểm tra bộ giải mã tự cài, không phải mô hình nền của trợ lý.
+
+\textbf{Áp dụng vào hỏi đáp.} Nhóm dùng Qwen2.5-1.5B-Instruct cho thử nghiệm
+tinh chỉnh có giám sát (SFT): mô hình học từ câu hỏi và đáp án mẫu có dẫn
+nguồn. DPO sử dụng một loại dữ liệu khác: hai đáp án cho cùng một câu hỏi,
+kèm nhãn cho biết đáp án nào được ưu tiên. Quy trình D.4 tích hợp hàm mất mát
+tự cài ở A.4; kết quả thử nghiệm và giới hạn kiểm chứng được trình bày ở
+Mục~\ref{sec:d4}.
+
+\section{Cấu trúc báo cáo và phân công}
+
+Chương~\ref{sec:phan-a} trình bày cài đặt; Chương~\ref{sec:phan-b} giải thích
+cơ sở lý thuyết qua sáu chứng minh; Chương~\ref{sec:phan-c} kiểm tra các
+công thức bằng bài tính cụ thể. Chương~\ref{sec:phan-d} trình bày dữ liệu,
+tinh chỉnh mô hình và các thử nghiệm hỏi đáp. Báo cáo dùng logarit tự nhiên
+và phân biệt ví dụ minh họa với số liệu thực nghiệm.
+
+\begin{center}
+\small
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{0.34\textwidth}>{\raggedright\arraybackslash}p{0.39\textwidth}@{}}
+\toprule
+\textbf{Thành viên} & \textbf{Công việc chung} & \textbf{Phân công ở D.4}\\
+\midrule
+Cao Văn Hà & Thực hiện bản đầu, tổng hợp và phụ trách nộp báo cáo. &
+Tổng hợp nhãn đã khóa, tính mức đồng thuận và phân xử bất đồng.\\
+Hà Mạnh Thế & Luân phiên rà soát các phần A--D. &
+Chấm độc lập các cặp được giao.\\
+Trần Duy Hưng & Luân phiên rà soát các phần A--D. &
+Chấm độc lập các cặp được giao.\\
+\bottomrule
+\end{tabular}
+\end{center}

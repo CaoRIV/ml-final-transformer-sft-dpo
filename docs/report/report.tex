@@ -71,11 +71,38 @@
 \newcommand{\chualam}{\textbf{[chưa thực hiện]}}
 \newcommand{\motphan}{\textbf{[một phần]}}
 
+% Vẽ khung từ mép giấy, không thay đổi lề hay vị trí nội dung bìa.
+\newcommand{\coverborder}[2]{%
+  \linethickness{#2}%
+  \put(#1,-\dimexpr\paperheight-#1\relax){%
+    \framebox(\dimexpr\paperwidth-#1-#1\relax,
+              \dimexpr\paperheight-#1-#1\relax){}%
+  }%
+}
+
+\newcommand{\covercorner}[4]{%
+  \linethickness{0.35pt}%
+  \put(#1,#2){\line(#3,0){9mm}}%
+  \put(#1,#2){\line(0,#4){9mm}}%
+  \put(#1,#2){\makebox(0,0){\rotatebox[origin=c]{45}{\rule{1.4mm}{1.4mm}}}}%
+  \put(\dimexpr#1+3mm*#3\relax,\dimexpr#2+3mm*#4\relax){%
+    \makebox(0,0){\rotatebox[origin=c]{45}{\rule{0.8mm}{0.8mm}}}%
+  }%
+}
+
 \begin{document}
 
 %====================================================================
 \hypersetup{pageanchor=false}
 \begin{titlepage}
+\AddToHookNext{shipout/background}{%
+  \coverborder{13mm}{0.9pt}%
+  \coverborder{15mm}{0.35pt}%
+  \covercorner{18mm}{-18mm}{1}{-1}%
+  \covercorner{\dimexpr\paperwidth-18mm\relax}{-18mm}{-1}{-1}%
+  \covercorner{18mm}{-\dimexpr\paperheight-18mm\relax}{1}{1}%
+  \covercorner{\dimexpr\paperwidth-18mm\relax}{-\dimexpr\paperheight-18mm\relax}{-1}{1}%
+}
 \centering
 \vspace*{12mm}
 {\large\bfseries TRƯỜNG ĐẠI HỌC GIAO THÔNG VẬN TẢI\par}
@@ -108,7 +135,7 @@ TINH CHỈNH MÔ HÌNH NGÔN NGỮ\par}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}
 \textbf{Sinh viên thực hiện} & \ifdefined\CoverHaId\textbf{Mã sinh viên}\fi\\
 \midrule
-Cao Văn Hà (trưởng nhóm) & \ifdefined\CoverHaId\CoverHaId\fi\\
+Cao Văn Hà & \ifdefined\CoverHaId\CoverHaId\fi\\
 Trần Duy Hưng & \ifdefined\CoverHungId\CoverHungId\fi\\
 Hà Mạnh Thế & \ifdefined\CoverTheId\CoverTheId\fi\\
 \end{tabular*}
@@ -122,6 +149,8 @@ Hà Mạnh Thế & \ifdefined\CoverTheId\CoverTheId\fi\\
 %====================================================================
 \pagenumbering{roman}
 \hypersetup{pageanchor=true}
+\input{sections/00-loi-cam-on}
+\clearpage
 \input{sections/00-tom-tat}
 \clearpage
 \begingroup
