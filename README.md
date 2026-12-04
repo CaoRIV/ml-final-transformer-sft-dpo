@@ -42,7 +42,7 @@ Trên Tesla T4, nhóm so bốn cấu hình QLoRA cho Qwen2.5-1.5B-Instruct bằn
 ### D.3 — chuẩn bị SFT trên Kaggle
 
 - **Chọn cấu hình pilot và chạy lặp:** dùng [notebook tinh chỉnh QLoRA](notebooks/09_d3_sft_qlora_kaggle.ipynb), gói mã từ `python scripts/package_d3_kaggle.py` và dataset Private **D3-Release release-01**. Giữ `MODE='pilot-study'`, `INSTALL_PACKAGES=False`, `RUN_TRAIN=False` khi kiểm CPU. Sau `release-valid` (18 train + 6 validation), bật một T4 và `RUN_TRAIN=True`; chỉ bật `INSTALL_PACKAGES` khi thiếu phiên bản và được phép tải. Lưu version riêng tư rồi lấy `d3-pilot-study-release-01/pilot-study.json`. Lượt đơn hoặc resume dùng `MODE='single'`. Không đưa b05 vào notebook.
-- **Hỏi thử mà không huấn luyện lại:** mở [notebook suy luận SFT](notebooks/10_d3_sft_inference_kaggle.ipynb). `CODE_DIR` trỏ tới gói mã chứa `src/`; `RUN_DIR` trỏ tới thư mục kết quả chứa `run_manifest.json`, `summary.json` và `best_adapter/`. Chạy tuần tự rồi nhập câu hỏi vào `hoi(...)`.
+- **Hỏi thử mà không huấn luyện lại:** mở [notebook suy luận SFT](notebooks/10_d3_sft_inference_kaggle.ipynb). `CODE_DIR` trỏ tới gói mã chứa `src/`; `RUN_DIR` trỏ tới thư mục kết quả chứa `run_manifest.json`, `summary.json` và `best_adapter/`. Chạy tuần tự rồi nhập câu hỏi vào `question(...)`.
 
 Dữ liệu phát hành nội bộ và checkpoint không đi kèm bản clone. Quyền dùng `release-01` trên Kaggle Private không áp dụng cho các bộ ứng viên tập chính. Phiếu đã điền, văn bản đồng ý và dữ liệu khảo sát không đưa lên Git; xem [quy trình bảo vệ dữ liệu](docs/data/privacy-workflow.md).
 
